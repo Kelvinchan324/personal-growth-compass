@@ -1,0 +1,5084 @@
+{
+  "unit": 5,
+  "lessons": [
+    {
+      "day": 161,
+      "unit": 5,
+      "title": {
+        "zh": "小隊任務：先知道誰做甚麼",
+        "en": "Team mission: who is doing what?"
+      },
+      "story": {
+        "zh": "四人小組要在星期五交模型。每人都以為有人買膠水，結果全組沒有人準備。耀責怪大家不用心。糯米拿出一張空白任務表：這次可能不是沒有人在意，而是責任、期限和確認方式都沒有說清楚。",
+        "en": "A team of four must submit a model on Friday. Everyone assumes someone else will get glue, so nobody does. Yiu accuses the team of not caring. Mochi offers a blank task board: perhaps the problem is not a lack of care, but unclear ownership, deadlines and confirmation."
+      },
+      "concept": {
+        "zh": "合作不只分配工作，還包括確認時間、資源和求助方式。公平不一定是每人做相同工作，而是考慮負擔、能力、意願和學習機會，再共同同意。",
+        "en": "Cooperation includes timing, resources and ways to ask for help. Fairness does not always mean identical tasks; discuss workload, skills, preferences and learning opportunities, then agree together."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪個安排較容易被全組確認？",
+            "en": "Which arrangement is easiest for the team to check?"
+          },
+          "options": [
+            {
+              "zh": "有人買膠水就可以",
+              "en": "Someone should get glue"
+            },
+            {
+              "zh": "欣先確認有沒有現成膠水，星期三回覆；沒有就一起找替代物",
+              "en": "Yan checks existing glue by Wednesday; if none is available, the team finds an alternative"
+            },
+            {
+              "zh": "最快的人做全部工作",
+              "en": "The fastest person does everything"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "「有人」沒有指出負責人或時間，容易再次遺漏。",
+              "en": "“Someone” names neither an owner nor a time, so the task can be missed again."
+            },
+            {
+              "zh": "負責人、期限和替代安排都清楚，而且沒有假設每人能自費購買。",
+              "en": "The owner, deadline and fallback are clear, without assuming everyone can pay."
+            },
+            {
+              "zh": "短期可能快，但負擔不平衡，也減少其他人的參與機會。",
+              "en": "It may be fast briefly, but overloads one person and reduces others’ participation."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "為新任務安排合作次序。",
+            "en": "Arrange a team planning sequence."
+          },
+          "items": [
+            {
+              "zh": "列出工作和現有資源",
+              "en": "List tasks and available resources"
+            },
+            {
+              "zh": "共同確認負責人及期限",
+              "en": "Agree on owners and deadlines"
+            },
+            {
+              "zh": "中途檢查並調整分工",
+              "en": "Check in midway and adjust roles"
+            }
+          ],
+          "explanation": {
+            "zh": "中途檢查不是捉錯，而是及早知道誰需要支援。",
+            "en": "A midway check is not about catching mistakes; it identifies support needs early."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想在團隊練習哪一項？",
+          "en": "What would I like to practise in a team?"
+        },
+        "options": [
+          {
+            "zh": "確認而不只是假設",
+            "en": "Checking rather than assuming"
+          },
+          {
+            "zh": "及早說明需要幫忙",
+            "en": "Asking for help early"
+          },
+          {
+            "zh": "留空間讓別人參與",
+            "en": "Making room for others to contribute"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選一項低風險的共同任務。",
+          "en": "Choose a low-risk shared task."
+        },
+        {
+          "zh": "問清楚「誰、何時、如何確認」。",
+          "en": "Clarify who, when and how to check."
+        },
+        {
+          "zh": "約一個短短的中途確認，不需追蹤私人生活。",
+          "en": "Arrange a brief midway check without tracking private lives."
+        }
+      ],
+      "home": {
+        "zh": "家中有哪件事，說清楚分工會更輕鬆？",
+        "en": "Which shared task at home could feel easier with clearer roles?"
+      }
+    },
+    {
+      "day": 162,
+      "unit": 5,
+      "title": {
+        "zh": "解難實驗室：同一目標，多種方法",
+        "en": "Problem lab: one goal, several methods"
+      },
+      "story": {
+        "zh": "學校攤位只有一張桌，卻想同時展示作品和玩遊戲。隊友爭論要取消哪一項。陽陽問：「我們共同想達到甚麼？」原來大家都想讓訪客看懂作品並願意停留。他們想到輪流展示、把說明直立擺放，或把遊戲縮成一分鐘版本。",
+        "en": "A school stall has one table but wants both a display and a game. Teammates argue about which to cancel. Sunny asks, “What do we want visitors to experience?” They want visitors to understand the work and stay awhile. Ideas include alternating activities, standing the information upright or shortening the game to one minute."
+      },
+      "concept": {
+        "zh": "先定義共同目標，再比較方案的空間、時間、材料和參與程度。解難不是找出最聰明的人，而是用小測試看哪個方法較適合現有條件。",
+        "en": "Define a shared goal, then compare space, time, materials and participation. Problem-solving is not identifying the cleverest person; small trials reveal which approach fits the conditions."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "下一步如何最有效收集證據？",
+            "en": "Which next step gathers useful evidence?"
+          },
+          "options": [
+            {
+              "zh": "用紙模型試兩個桌面擺法",
+              "en": "Test two layouts with a paper model"
+            },
+            {
+              "zh": "一直辯論誰最有創意",
+              "en": "Keep debating who is most creative"
+            },
+            {
+              "zh": "未試過就買更多昂貴器材",
+              "en": "Buy expensive equipment before testing"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這個低成本試驗能看見空間和流程問題，再決定是否修改。",
+              "en": "This low-cost trial reveals space and flow issues before revisions."
+            },
+            {
+              "zh": "評價人不會顯示方案在桌面上是否可行。",
+              "en": "Judging people does not show whether a layout works on the table."
+            },
+            {
+              "zh": "購物未必解決空間限制；先用現有材料試驗。",
+              "en": "Spending may not solve limited space. Test with available materials first."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "安排一輪解難實驗。",
+            "en": "Arrange a problem-solving experiment."
+          },
+          "items": [
+            {
+              "zh": "說清楚目標與限制",
+              "en": "Clarify the goal and constraints"
+            },
+            {
+              "zh": "提出至少兩個方法",
+              "en": "Generate at least two approaches"
+            },
+            {
+              "zh": "小規模測試，再比較調整",
+              "en": "Test on a small scale, compare and adjust"
+            }
+          ],
+          "explanation": {
+            "zh": "先測試再判斷，能讓意見不同的人一起看證據。",
+            "en": "Testing before judging gives people with different views shared evidence to discuss."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "遇到問題時，我想多試哪一種做法？",
+          "en": "What would I like to try more when facing a problem?"
+        },
+        "options": [
+          {
+            "zh": "先問真正目標",
+            "en": "Ask about the real goal first"
+          },
+          {
+            "zh": "多想一個替代方案",
+            "en": "Generate one more alternative"
+          },
+          {
+            "zh": "用小測試代替猜測",
+            "en": "Use a small test instead of guessing"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選一個普通問題，例如書包太難整理。",
+          "en": "Choose an ordinary problem, such as a hard-to-organise bag."
+        },
+        {
+          "zh": "想兩個不用購物的方法。",
+          "en": "Think of two approaches that need no purchase."
+        },
+        {
+          "zh": "各試一次，觀察哪個條件較適合你。",
+          "en": "Try each once and notice which conditions suit you."
+        }
+      ],
+      "home": {
+        "zh": "我們可否一起試一個方法，再決定它是否有用？",
+        "en": "Could we try a method together before deciding whether it helps?"
+      }
+    },
+    {
+      "day": 163,
+      "unit": 5,
+      "title": {
+        "zh": "讓安靜的想法也被看見",
+        "en": "Make room for quiet ideas"
+      },
+      "story": {
+        "zh": "小組腦震盪很熱鬧，思一直沒有開口。有人以為她沒有想法。糯米看到思在紙上畫了幾個草圖，便建議大家先各寫一個提案，再輪流解釋，也可以由隊友代讀。思的設計終於進入討論。小組發現，參與不只一種樣子，發言快慢也不等於想法好壞。",
+        "en": "The group brainstorm is lively, but Sze has not spoken. Someone assumes she has no ideas. Mochi notices several sketches on her paper and suggests each person write an idea before taking turns, with a teammate reading it aloud if preferred. Sze’s design enters the discussion. The group learns that participation has more than one form; speaking speed does not determine idea quality."
+      },
+      "concept": {
+        "zh": "合作需要可參與的方式，而不只是叫每個人更大聲。可以用圖畫、便條、輪流發言或先準備。安排應由大家商量，不把任何同學永久定義為「安靜型」或「領袖型」。",
+        "en": "Cooperation needs accessible ways to contribute, not simply louder voices. Drawing, notes, turn-taking or preparation can help. Agree on arrangements together rather than permanently labelling classmates “quiet types” or “leaders.”"
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪個改變較能容納不同參與方式？",
+            "en": "Which change makes room for different ways to contribute?"
+          },
+          "options": [
+            {
+              "zh": "只有最快舉手的人可以說",
+              "en": "Only the fastest hand gets a turn"
+            },
+            {
+              "zh": "先各自寫或畫，再提供輪流分享的選擇",
+              "en": "Write or draw first, then offer turns to share"
+            },
+            {
+              "zh": "逼思立刻站起來演講",
+              "en": "Force Sze to give an immediate speech"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這容易重複同一種參與方式，其他想法仍可能被漏掉。",
+              "en": "This favours one participation style and may miss other ideas."
+            },
+            {
+              "zh": "它提供準備時間和多種表達方式，不必要求每個人相同。",
+              "en": "This offers preparation time and different forms of expression without requiring everyone to be alike."
+            },
+            {
+              "zh": "突然被迫表演可能增加壓力。可以先問甚麼方式較方便。",
+              "en": "Unexpected forced performance may add pressure. Ask which approach would be easier."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "為不同參與需要找一個安排。",
+            "en": "Match a participation need with a possible arrangement."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "想先整理想法才發言",
+                "en": "Wants time to organise an idea before speaking"
+              },
+              "right": {
+                "zh": "先給短短的個人準備時間",
+                "en": "Offer brief individual preparation time"
+              }
+            },
+            {
+              "left": {
+                "zh": "用圖畫比口述更容易表達",
+                "en": "Finds drawing easier than speaking"
+              },
+              "right": {
+                "zh": "允許草圖或便條參與",
+                "en": "Allow sketches or notes"
+              }
+            },
+            {
+              "left": {
+                "zh": "討論常被同一人佔用",
+                "en": "One person often dominates the discussion"
+              },
+              "right": {
+                "zh": "共同約定輪流及時間提醒",
+                "en": "Agree on turns and gentle time reminders"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "先問當事人的偏好，不替他決定。安排可以試用和修改，每個人也可以選擇不同方式。",
+            "en": "Ask the person’s preference rather than deciding for them. Trial and revise arrangements; a person may choose different methods at different times."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "哪種參與空間我想為自己或別人保留？",
+          "en": "Which participation space would I like to make for myself or others?"
+        },
+        "options": [
+          {
+            "zh": "準備一下才回應",
+            "en": "Time to prepare before responding"
+          },
+          {
+            "zh": "可以畫、寫或說",
+            "en": "The option to draw, write or speak"
+          },
+          {
+            "zh": "不被打斷的短短一輪",
+            "en": "A brief uninterrupted turn"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "在一次普通合作中提出一個小安排。",
+          "en": "Suggest one small arrangement in an ordinary shared task."
+        },
+        {
+          "zh": "詢問大家是否願意試用，不強迫分享私人想法。",
+          "en": "Ask whether others want to try it; do not force private disclosures."
+        },
+        {
+          "zh": "留意是否多了一個原本未聽見的想法。",
+          "en": "Notice whether an idea you had not heard before becomes visible."
+        }
+      ],
+      "home": {
+        "zh": "除了說出來，你還喜歡怎樣表達自己的想法？",
+        "en": "Besides speaking, how do you like expressing your ideas?"
+      }
+    },
+    {
+      "day": 164,
+      "unit": 5,
+      "title": {
+        "zh": "公平不只是一人一份",
+        "en": "Fair does not always mean identical"
+      },
+      "story": {
+        "zh": "小組決定每人錄一分鐘旁白，但一位同學的家中不方便錄音，另一位則很想練習剪片。有人說改分工就是不公平。糯米讓大家先列出整項工作的時間、難度和資源，再共同商量：錄音、剪接、資料核對和字幕都需要投入，負擔可以比較，角色也可以輪換。",
+        "en": "A group decides everyone must record one minute of narration. One student has no suitable recording space at home, while another wants editing practice. Someone calls changing roles unfair. Mochi helps list time, difficulty and resources across recording, editing, fact-checking and subtitles. The team can compare workload, negotiate tasks and rotate roles rather than requiring identical contributions."
+      },
+      "concept": {
+        "zh": "公平可以同時考慮負擔、可用資源和學習機會。不要迫別人公開私人家庭情況來證明需要；可以提供選擇，再共同確認安排是否可行。",
+        "en": "Fairness can consider workload, resources and learning opportunities together. Do not require private family disclosures to prove a need. Offer choices and agree on whether the arrangement works."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪個提問較能公平地重新分工？",
+            "en": "Which question best supports a fairer allocation?"
+          },
+          "options": [
+            {
+              "zh": "誰家裏最有錢就負責買器材",
+              "en": "Whoever has the richest family should buy equipment"
+            },
+            {
+              "zh": "各項任務要多少時間？大家能用甚麼資源、想練習甚麼？",
+              "en": "How much time do tasks need? What resources are available and what would people like to practise?"
+            },
+            {
+              "zh": "全部一樣才叫公平，不用再談",
+              "en": "Only identical work is fair; no discussion needed"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這要求私人比較，也假設某人應承擔費用。先看共用資源。",
+              "en": "This invites private comparison and assumes someone should pay. Consider shared resources first."
+            },
+            {
+              "zh": "它檢查實際負擔和機會，不用比較家庭背景。",
+              "en": "This examines workload and opportunity without comparing family backgrounds."
+            },
+            {
+              "zh": "相同安排在不同條件下可能帶來不同負擔，值得一起確認。",
+              "en": "Identical arrangements can create different burdens under different conditions. Check together."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把分工問題配到要檢查的面向。",
+            "en": "Match each planning question to what it checks."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "剪接會不會比其他工作花更多時間？",
+                "en": "Will editing take more time than other tasks?"
+              },
+              "right": {
+                "zh": "實際負擔",
+                "en": "Actual workload"
+              }
+            },
+            {
+              "left": {
+                "zh": "學校有沒有可借用的器材？",
+                "en": "Does the school have equipment we can borrow?"
+              },
+              "right": {
+                "zh": "可用資源",
+                "en": "Available resources"
+              }
+            },
+            {
+              "left": {
+                "zh": "有人想在支援下試一個新角色嗎？",
+                "en": "Would anyone like to try a new role with support?"
+              },
+              "right": {
+                "zh": "學習機會",
+                "en": "Learning opportunities"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "沒有公式可以自動保證公平。把條件說清楚、容許調整，並尊重私人空間，比替人貼標籤更實際。",
+            "en": "No formula automatically guarantees fairness. Clarifying conditions, allowing adjustments and respecting privacy is more practical than labelling people."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想在分工時多問甚麼？",
+          "en": "What would I like to ask more during task allocation?"
+        },
+        "options": [
+          {
+            "zh": "每項工作的實際負擔",
+            "en": "The actual workload of each task"
+          },
+          {
+            "zh": "有哪些可共用的資源",
+            "en": "Which resources can be shared"
+          },
+          {
+            "zh": "怎樣保留嘗試新角色的機會",
+            "en": "How to keep opportunities to try new roles"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用一個虛構影片小組列出三項工作。",
+          "en": "List three tasks for a fictional video project."
+        },
+        {
+          "zh": "比較時間、資源和學習機會，不涉及真實家庭收入。",
+          "en": "Compare time, resources and learning opportunities without real family-income details."
+        },
+        {
+          "zh": "提出一個可以中途再調整的分工。",
+          "en": "Suggest a division that can be adjusted midway."
+        }
+      ],
+      "home": {
+        "zh": "家務或合作中，相同份量是否永遠代表相同負擔？",
+        "en": "In chores or teamwork, does an identical amount always mean an identical burden?"
+      }
+    },
+    {
+      "day": 165,
+      "unit": 5,
+      "title": {
+        "zh": "小小資源遊戲：預留空間",
+        "en": "The small-resource game: leave some room"
+      },
+      "story": {
+        "zh": "虛構的學校攤位有港幣200元材料預算。隊友想花120元買裝飾、70元買獎品，剩下10元。瑜發現還未計算標示紙和膠紙。陽陽把桌面分成必需、可選和預留三區。小組先查看學校可借的物品，再討論要不要減少裝飾，而不是假設誰可以自行補錢。",
+        "en": "A fictional school stall has a HK$200 materials budget. The team proposes HK$120 for decorations and HK$70 for prizes, leaving HK$10. Yu notices that signs and tape have not been included. Sunny creates spaces for essentials, optional items and a reserve. The group first checks what the school can lend, then considers reducing decorations rather than assuming someone can pay the shortfall."
+      },
+      "concept": {
+        "zh": "資源規劃包括列齊需要、分辨必需和可選、預留變化空間。這裏的價錢只是遊戲設定，不是購物建議；不用公開自己家庭的收入或支出。",
+        "en": "Resource planning includes listing needs, distinguishing essentials from options and leaving room for change. Prices here are fictional game settings, not shopping advice. No family income or spending disclosure is needed."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "按原來方案，200－120－70等於多少？這告訴小組甚麼？",
+            "en": "In the original plan, what is 200−120−70, and what does it tell the group?"
+          },
+          "options": [
+            {
+              "zh": "餘下10元，還要檢查未列出的必需品",
+              "en": "HK$10 remains; unlisted essentials still need checking"
+            },
+            {
+              "zh": "餘下30元，所以一定足夠",
+              "en": "HK$30 remains, so it is definitely enough"
+            },
+            {
+              "zh": "只要不計膠紙就沒有問題",
+              "en": "There is no problem if tape is not counted"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "計算正確。餘額只是起點，還要確認完整清單和可借資源。",
+              "en": "Correct calculation. The balance is only a starting point; check the full list and available loans."
+            },
+            {
+              "zh": "再算一次：200減120是80，再減70是10；是否足夠仍需看清單。",
+              "en": "Try again: 200−120 is 80, then −70 is 10. Adequacy still depends on the list."
+            },
+            {
+              "zh": "未計算的需要不會消失。先把清單補齊更能避免臨時壓力。",
+              "en": "An omitted need does not disappear. A fuller list reduces last-minute pressure."
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "查到標示與膠紙合共30元後，哪個方案符合200元並留有餘額？",
+            "en": "Signs and tape cost HK$30 in this game. Which plan fits HK$200 and leaves a reserve?"
+          },
+          "options": [
+            {
+              "zh": "裝飾120＋獎品70＋標示30",
+              "en": "Decorations 120 + prizes 70 + signs 30"
+            },
+            {
+              "zh": "裝飾80＋獎品70＋標示30，預留20",
+              "en": "Decorations 80 + prizes 70 + signs 30, reserve 20"
+            },
+            {
+              "zh": "沿用原方案，再要求一位同學補錢",
+              "en": "Keep the original plan and require one classmate to pay extra"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "合共220元，超出設定20元。要調整數量、選項或查找可借物品。",
+              "en": "That totals HK$220, exceeding the limit by HK$20. Adjust quantities or options, or check for borrowable items."
+            },
+            {
+              "zh": "支出180元，預留20元。這只是其中一個可行方案，仍可討論效果和需要。",
+              "en": "Spending is HK$180 with HK$20 reserved. This is one feasible option; discuss its effect and needs too."
+            },
+            {
+              "zh": "不能假設同學有能力或願意補錢。共同預算應共同商量。",
+              "en": "Do not assume a classmate can or wants to pay. Discuss the shared budget together."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想在規劃資源時留意甚麼？",
+          "en": "What would I like to notice in resource planning?"
+        },
+        "options": [
+          {
+            "zh": "有沒有漏掉必需項目",
+            "en": "Whether essential items are missing"
+          },
+          {
+            "zh": "可借、可重用的東西",
+            "en": "What can be borrowed or reused"
+          },
+          {
+            "zh": "是否有預留調整空間",
+            "en": "Whether there is room for adjustments"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "只用故事的200元，不需要真實購物。",
+          "en": "Use only the fictional HK$200; no real purchase is needed."
+        },
+        {
+          "zh": "重新分配三項支出並留下合理餘額。",
+          "en": "Reallocate the three expenses and leave some reserve."
+        },
+        {
+          "zh": "說明保留了甚麼、放下了甚麼，以及原因。",
+          "en": "Explain what you kept, what you reduced and why."
+        }
+      ],
+      "home": {
+        "zh": "在不用花錢的情況下，我們可以重用甚麼現有資源？",
+        "en": "Which existing resources could we reuse without spending?"
+      }
+    },
+    {
+      "day": 166,
+      "unit": 5,
+      "title": {
+        "zh": "紙橋倒了，資料留下了",
+        "en": "The bridge fell; the clues remain"
+      },
+      "story": {
+        "zh": "三位同學用紙和膠紙造橋，第一次放上三枚棋子就塌了。有人說「我們完全失敗」，有人想立刻換掉所有材料。陽陽提議先看一看：橋面中間彎了，兩端仍然穩固，棋子集中在中央。小組決定保留材料，只把紙摺成不同形狀，再用相同棋子測試。他們不保證第二次一定成功，但終於知道自己在比較甚麼。倒下的紙橋變成一條線索，而不是某位同學能力不足的證據。",
+        "en": "Three classmates build a bridge from paper and tape. It collapses under three counters. One calls it a total failure; another wants to replace every material at once. Sunny suggests looking first: the middle bent, the ends stayed in place and the counters were clustered centrally. The group keeps the materials and changes only the paper’s fold before testing with the same counters. They cannot guarantee success, but now know what they are comparing. A fallen bridge becomes information rather than proof that one teammate lacks ability."
+      },
+      "concept": {
+        "zh": "解難時，一次改一個主要條件，較容易了解影響。先描述看見甚麼，再提出猜想；不把測試結果變成人身評價。",
+        "en": "Changing one main condition at a time makes effects easier to interpret. Describe observations before explanations, without turning results into judgements about people."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪個下一步最容易看清改動效果？",
+            "en": "Which next step makes the change easiest to understand?"
+          },
+          "options": [
+            {
+              "zh": "材料、形狀和負重一起換",
+              "en": "Change materials, shape and load together"
+            },
+            {
+              "zh": "保留其他條件，先改摺法",
+              "en": "Keep other conditions and change the fold"
+            },
+            {
+              "zh": "找一個人承認自己不擅長",
+              "en": "Make someone admit they are not good at it"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "如果結果不同，便難知道是哪項改動造成。",
+              "en": "A different result would be hard to link to a particular change."
+            },
+            {
+              "zh": "較能比較這項改動；仍要注意測試是否一致。",
+              "en": "This supports comparison, while still checking that the test is consistent."
+            },
+            {
+              "zh": "責怪人不能解釋橋為甚麼彎，也不能幫助下一次測試。",
+              "en": "Blame explains neither the bend nor a useful next test."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把小組句子配到它的角色。",
+            "en": "Match each team statement to its role."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "橋面中間向下彎",
+                "en": "The middle of the bridge bent down"
+              },
+              "right": {
+                "zh": "觀察",
+                "en": "Observation"
+              }
+            },
+            {
+              "left": {
+                "zh": "摺紙可能令橋面更穩",
+                "en": "A fold might make the deck more stable"
+              },
+              "right": {
+                "zh": "待測試的猜想",
+                "en": "A hypothesis to test"
+              }
+            },
+            {
+              "left": {
+                "zh": "只改摺法，再放相同棋子",
+                "en": "Change only the fold and use the same counters"
+              },
+              "right": {
+                "zh": "比較方法",
+                "en": "A comparison method"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "猜想未經測試不等於事實。練習用紙和輕物件即可，不站上模型或測試危險重量。",
+            "en": "An untested hypothesis is not a fact. Use paper and light objects only; do not stand on a model or test dangerous loads."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "小組遇到不如預期時，我想帶來甚麼？",
+          "en": "What could I bring when a team result is unexpected?"
+        },
+        "options": [
+          {
+            "zh": "先描述現象",
+            "en": "Describing what happened first"
+          },
+          {
+            "zh": "幫忙保持比較條件一致",
+            "en": "Keeping comparison conditions consistent"
+          },
+          {
+            "zh": "避免責怪人的提醒",
+            "en": "A reminder not to blame people"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一座虛構紙橋，圈出想改的一個地方。",
+          "en": "Draw an imaginary paper bridge and circle one change."
+        },
+        {
+          "zh": "寫下其餘要保持一樣的條件。",
+          "en": "List what should stay the same."
+        },
+        {
+          "zh": "設計一句回顧問題；想實作時只用安全輕物件並遵守課室安排。",
+          "en": "Write a review question; any real trial should use safe light objects and follow classroom arrangements."
+        }
+      ],
+      "home": {
+        "zh": "結果不如預期時，我們可先問甚麼，而不是先問誰做錯？",
+        "en": "What can we ask before asking who was wrong?"
+      }
+    },
+    {
+      "day": 167,
+      "unit": 5,
+      "title": {
+        "zh": "換角色，不甩責任",
+        "en": "Changing roles with a handover"
+      },
+      "story": {
+        "zh": "準備班會時，樂怡負責主持，浩然負責器材。浩然想練習說話，樂怡也想試控制音效；但活動明天就開始，直接交換可能漏掉準備。糯米拿來交接卡：已完成、待完成、要注意。兩人先跟老師確認可調整，再互相示範一次流程，把未知的地方寫下來。最後他們交換一小段，而不是整場。公平的合作不只是永遠做最擅長的事，也可以安排安全而清楚的學習機會。",
+        "en": "For a class meeting, Lok Yi is presenting and Ho Yin manages equipment. Ho Yin wants speaking practice, and Lok Yi wants to try sound cues. The event is tomorrow, so swapping immediately could leave gaps. Mochi brings a handover card: completed, remaining and watch-outs. They check the adjustment with their teacher, demonstrate the process to each other and note what is still unknown. They swap one short section rather than the entire event. Fair teamwork can create clear, supported learning opportunities instead of keeping everyone in their strongest role forever."
+      },
+      "concept": {
+        "zh": "角色可以協商和輪換，但要有交接、時間與支援。想學新事物與對團隊負責可以同時存在。",
+        "en": "Roles can be negotiated and rotated with handover, time and support. Learning something new can coexist with responsibility to the team."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪種交換較能兼顧學習與活動準備？",
+            "en": "Which swap balances learning with preparation?"
+          },
+          "options": [
+            {
+              "zh": "活動開始前突然整場交換",
+              "en": "Swap everything just as the event starts"
+            },
+            {
+              "zh": "永遠不准換，以免有人學得慢",
+              "en": "Never swap in case someone learns slowly"
+            },
+            {
+              "zh": "先示範和交接，試換一個小環節",
+              "en": "Demonstrate, hand over and swap a small section"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "沒有交接容易遺漏工作，也增加臨場壓力。",
+              "en": "Without handover, tasks can be missed and pressure rises."
+            },
+            {
+              "zh": "永久固定角色會失去練習機會；可以調整範圍和支援。",
+              "en": "Permanent roles remove practice opportunities; scope and support can be adjusted."
+            },
+            {
+              "zh": "小範圍試做讓風險和準備較可管理。",
+              "en": "A small supported trial makes preparation and risks more manageable."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "替角色交換排出清楚的交接。",
+            "en": "Arrange a clear role handover."
+          },
+          "items": [
+            {
+              "zh": "確認可調整範圍、時間和協助者",
+              "en": "Confirm scope, timing and available support"
+            },
+            {
+              "zh": "分享已完成、待完成及注意事項",
+              "en": "Share completed work, remaining work and watch-outs"
+            },
+            {
+              "zh": "練一次小環節，再一起回顧",
+              "en": "Practise one small section and review together"
+            }
+          ],
+          "explanation": {
+            "zh": "交接不是把所有責任推給接手的人；仍需要清楚分工和可以求助的安排。",
+            "en": "A handover is not dumping responsibility on the next person; ownership and support must remain clear."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想嘗試哪種合作練習？",
+          "en": "Which teamwork practice would I like to try?"
+        },
+        "options": [
+          {
+            "zh": "向別人說明我的工作步驟",
+            "en": "Explaining my work steps to someone"
+          },
+          {
+            "zh": "在支援下試一個新角色",
+            "en": "Trying a new role with support"
+          },
+          {
+            "zh": "把交接事項整理清楚",
+            "en": "Making a clear handover"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替故事中的音效工作寫三欄交接卡。",
+          "en": "Make a three-column handover card for the story’s sound task."
+        },
+        {
+          "zh": "加一個「不清楚時找誰」的角色，不用私人姓名。",
+          "en": "Add a helper role for unclear steps, without private names."
+        },
+        {
+          "zh": "選一個可短時間練習的小環節。",
+          "en": "Choose one short section that could be practised."
+        }
+      ],
+      "home": {
+        "zh": "家務或活動分工可否輪換一小部分，讓大家學新技能？",
+        "en": "Could a small part of a shared task rotate so people learn something new?"
+      }
+    },
+    {
+      "day": 168,
+      "unit": 5,
+      "title": {
+        "zh": "任務板上的三個籃子",
+        "en": "Three baskets on the task board"
+      },
+      "story": {
+        "zh": "班級攤位還有二十分鐘準備，小隊想完成規則卡、檢查通道和加上彩帶。大家最想做漂亮裝飾，卻發現出入口放滿紙箱。糯米把任務板分成三籃：先確保安全與基本運作、有時間才加、需要請人協助。小隊按老師安排先清理通道，再測試規則卡是否看得懂，彩帶留到最後。少一點裝飾不代表活動沒有價值；有限時間下，先後次序影響大家能否安心參與。",
+        "en": "The class stall has twenty minutes left for setup. The team wants a rule card, a clear walkway and ribbons. Everyone is keen on decoration, but boxes block the entrance. Mochi divides the task board into three baskets: safety and basic operation first, additions if time remains, and tasks needing help. Following the teacher’s arrangements, the team clears the route and checks whether the rules are understandable before adding ribbons. Fewer decorations do not make the activity worthless; priorities affect whether people can participate comfortably."
+      },
+      "concept": {
+        "zh": "排序不是只挑最喜歡的工作。先辨認安全、基本功能、時間限制和需要協助的部分，再決定可選加項。",
+        "en": "Prioritising is more than choosing favourite jobs. Identify safety, basic function, time limits and support needs before optional extras."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "清理通道時發現一個搬不動的大箱，下一步呢？",
+            "en": "A heavy box cannot be moved easily. What next?"
+          },
+          "options": [
+            {
+              "zh": "請老師安排合適協助，其他人先做安全可做的工作",
+              "en": "Ask the teacher to arrange suitable help while others do safe tasks"
+            },
+            {
+              "zh": "把困難告訴活動負責人，確認可用的替代通道",
+              "en": "Tell the event lead and confirm an approved alternative route"
+            },
+            {
+              "zh": "暫停該位置的布置，等成人確認處理方法",
+              "en": "Pause setup in that area until an adult confirms the approach"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "分工可以繼續，但不應讓學生為趕時間搬危險重物。",
+              "en": "Work can continue without students lifting unsafe loads to save time."
+            },
+            {
+              "zh": "通道安排需負責人確認，不能自行把危險轉到別處。",
+              "en": "The responsible adult should approve routes rather than moving the hazard elsewhere."
+            },
+            {
+              "zh": "暫停局部工作是合理的安全選擇，不等於整隊沒有能力。",
+              "en": "Pausing part of the work is a reasonable safety choice, not proof of inability."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把任務放進最合適的籃子。",
+            "en": "Place the tasks in suitable baskets."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "按老師安排保持出入口暢通",
+                "en": "Keep the entrance clear as directed"
+              },
+              "right": {
+                "zh": "安全與基本運作",
+                "en": "Safety and basic operation"
+              }
+            },
+            {
+              "left": {
+                "zh": "在已可用的招牌旁加彩帶",
+                "en": "Add ribbons to a usable sign"
+              },
+              "right": {
+                "zh": "有時間才加的裝飾",
+                "en": "An optional extra"
+              }
+            },
+            {
+              "left": {
+                "zh": "搬動超出能力的重物",
+                "en": "Move an object beyond safe capability"
+              },
+              "right": {
+                "zh": "需成人安排協助",
+                "en": "Adult-arranged assistance needed"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "真實活動須遵守學校安全安排；這是任務排序練習，不是搬運或場地安全操作指引。",
+            "en": "Follow school arrangements in real events. This is a prioritisation exercise, not a manual-handling or venue-safety guide."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "小隊趕時間時，我想提醒甚麼？",
+          "en": "What would I like to remind a busy team?"
+        },
+        "options": [
+          {
+            "zh": "先看基本需要",
+            "en": "Check essentials first"
+          },
+          {
+            "zh": "可選加項可以減少",
+            "en": "Optional extras can be reduced"
+          },
+          {
+            "zh": "超出能力時要找支援",
+            "en": "Seek support beyond safe capability"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構攤位列三項任務。",
+          "en": "List three tasks for an imaginary stall."
+        },
+        {
+          "zh": "放進三個籃子，不知道安全要求時標示需確認。",
+          "en": "Place them in three baskets and flag unknown safety requirements."
+        },
+        {
+          "zh": "刪減一項可選裝飾，看看基本活動是否仍可進行。",
+          "en": "Remove one optional decoration and check whether the core activity still works."
+        }
+      ],
+      "home": {
+        "zh": "時間不夠時，有哪些「想做」可以暫時讓位給「需要做」？",
+        "en": "When time is short, which wants can temporarily make room for essentials?"
+      }
+    },
+    {
+      "day": 169,
+      "unit": 5,
+      "title": {
+        "zh": "選方案之前，先選準則",
+        "en": "Choose criteria before a plan"
+      },
+      "story": {
+        "zh": "小隊要設計十分鐘的新生歡迎活動，只有一間課室。有人想玩快問快答，有人想做拼圖，也有人提議分享故事。討論一直變成「我喜歡這個」。糯米請大家先選兩項這次最想檢查的準則，再比較方案：能否容易加入、是否照顧不同聲量需要、準備是否可行、能否在時間內收尾。安全和學校規則是基本要求，不在取捨籃子裡。小隊發現，好方案不只靠最大聲的人決定。",
+        "en": "The team needs a ten-minute welcome activity in one classroom. Ideas include a fast quiz, a puzzle and storytelling, but discussion keeps returning to personal favourites. Mochi asks them to choose two criteria to examine first: easy entry, different noise preferences, feasible preparation and finishing on time. They then compare the proposals against those criteria. Safety and school rules are basic requirements, not optional trade-offs. The team discovers that a workable plan need not be decided by the loudest voice."
+      },
+      "concept": {
+        "zh": "先說清比較準則，能把「誰的主意」轉成「這次需要甚麼」。準則可依情境調整，但不能把安全或尊重當成可有可無。",
+        "en": "Clear criteria shift discussion from whose idea wins to what this situation needs. Criteria can vary, but safety and respect are not optional."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "三個方案都有人支持，小隊先怎樣做？",
+            "en": "Each proposal has supporters. What could the team do first?"
+          },
+          "options": [
+            {
+              "zh": "列出共同限制，再決定先比較哪兩項",
+              "en": "List shared constraints and choose two criteria to examine first"
+            },
+            {
+              "zh": "請每人用同一準則說一個優點和待確認之處",
+              "en": "Ask everyone for one strength and unknown using the same criterion"
+            },
+            {
+              "zh": "選一個可逆的小試驗，再回顧實際情況",
+              "en": "Agree a reversible small trial and review what happens"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "共同限制讓討論有清楚起點，不只是偏好投票。",
+              "en": "Shared constraints give discussion a starting point beyond preference voting."
+            },
+            {
+              "zh": "同一把尺有助公平比較，也保留未知而不硬猜。",
+              "en": "A shared lens supports fair comparison without inventing certainty."
+            },
+            {
+              "zh": "試驗能提供資料，但仍需先確認基本要求和協助。",
+              "en": "A trial provides evidence, after basic requirements and support are checked."
+            }
+          ]
+        },
+        {
+          "type": "pick",
+          "question": {
+            "zh": "替這次十分鐘活動選兩張「先檢查」卡。",
+            "en": "Choose two “check first” cards for this ten-minute activity."
+          },
+          "choose": 2,
+          "options": [
+            {
+              "zh": "容易加入：新同學是否知道第一步？",
+              "en": "Easy entry: will newcomers know the first step?"
+            },
+            {
+              "zh": "不同需要：能否選安靜或說話的參與方式？",
+              "en": "Different needs: are quiet and spoken ways to join available?"
+            },
+            {
+              "zh": "準備可行：材料和人手是否足夠？",
+              "en": "Feasible preparation: are materials and helpers available?"
+            },
+            {
+              "zh": "能夠收尾：十分鐘內怎樣結束和收拾？",
+              "en": "A clear finish: how will it end and tidy up within ten minutes?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這看見入門門檻；仍要確認活動內容和其他限制。",
+              "en": "This examines the entry barrier; content and other constraints still need checking."
+            },
+            {
+              "zh": "這看見參與選擇；不同形式也需要清楚安排。",
+              "en": "This examines participation choices, which still need practical arrangements."
+            },
+            {
+              "zh": "這看見資源條件；材料齊備不等於每人都願意參與。",
+              "en": "This checks resources; having materials does not guarantee willingness to join."
+            },
+            {
+              "zh": "這看見時間界線；也要留下足夠時間讓學生真正參與。",
+              "en": "This checks timing while still allowing meaningful participation."
+            }
+          ],
+          "explanation": {
+            "zh": "任何兩張都可以先用，但未選的準則不是不重要。下一輪可換卡補看；安全、尊重和學校安排一直是基本要求。",
+            "en": "Any pair can guide a first look; unselected criteria still matter. Swap cards for another round. Safety, respect and school arrangements remain basic requirements."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "討論方案時，我想多看見甚麼？",
+          "en": "What would I like to notice when comparing plans?"
+        },
+        "options": [
+          {
+            "zh": "新加入者的第一步",
+            "en": "A newcomer’s first step"
+          },
+          {
+            "zh": "實際資源與時間",
+            "en": "Practical resources and time"
+          },
+          {
+            "zh": "不同參與方式",
+            "en": "Different participation options"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "從故事挑兩個活動方案。",
+          "en": "Choose two activities from the story."
+        },
+        {
+          "zh": "用同一項準則各寫一個優點和未知之處。",
+          "en": "Using one shared criterion, note a strength and an unknown for each."
+        },
+        {
+          "zh": "想一條可詢問的問題，不直接宣布哪個人贏了。",
+          "en": "Write a useful question without declaring a person the winner."
+        }
+      ],
+      "home": {
+        "zh": "家庭選活動時，可以先同意用甚麼準則比較嗎？",
+        "en": "Could a family agree on criteria before comparing activities?"
+      }
+    },
+    {
+      "day": 170,
+      "unit": 5,
+      "title": {
+        "zh": "先後相連，才能一起快",
+        "en": "Connected steps before speed"
+      },
+      "story": {
+        "zh": "班刊小隊想同時寫文字、排版和印刷，卻發現文章長度未定，版面一直重改。糯米畫出工作之間的箭嘴：先確認文章範圍，才能定版；但收集圖片和核對名字可先平行進行。小隊不是要求所有人等候，而是把真正有依賴的工作分清。大家約好交接版本名稱和確認時間，避免有人拿著舊稿繼續做。合作的速度有時來自少一點重做，不是每個人一直更忙。",
+        "en": "The class magazine team tries to write, lay out and print at once, but changing article lengths keep undoing the layout. Mochi draws arrows between tasks: the article scope must be confirmed before the final layout, while collecting images and checking names can happen alongside it. The team distinguishes dependencies rather than making everyone wait. They agree on version names and a check-in time so no one keeps using an old draft. Team speed can come from less rework, not everyone staying busier."
+      },
+      "concept": {
+        "zh": "有些工作可平行，有些要等前一步確認。說清依賴、版本和交接點，能減少重做與誤會。",
+        "en": "Some tasks run in parallel and others depend on earlier confirmation. Clear dependencies, versions and handovers reduce rework and confusion."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "文章仍未定稿，排版同學可以先做甚麼？",
+            "en": "What can the layout teammate do before the article is final?"
+          },
+          "options": [
+            {
+              "zh": "建立可調整的版面草圖，標示未確認位置",
+              "en": "Make a flexible layout sketch with unconfirmed areas marked"
+            },
+            {
+              "zh": "確認圖片尺寸等獨立資訊",
+              "en": "Check independent information such as image sizes"
+            },
+            {
+              "zh": "和寫作同學約定何時交可排版版本",
+              "en": "Agree when a layout-ready draft will arrive"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "草圖可先探索，但不要把未定內容當成最後版本。",
+              "en": "A sketch supports exploration without treating unsettled content as final."
+            },
+            {
+              "zh": "獨立工作能先做，但仍要知道使用哪個版本。",
+              "en": "Independent work can proceed with clear version information."
+            },
+            {
+              "zh": "交接時間讓安排更清楚，也要允許有需要時更新。",
+              "en": "A handover time clarifies planning and can be updated when needed."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "替最終刊印排出依賴次序。",
+            "en": "Order the dependencies for final printing."
+          },
+          "items": [
+            {
+              "zh": "確認文章和需要使用的內容",
+              "en": "Confirm the article and required content"
+            },
+            {
+              "zh": "完成版面並核對正確版本",
+              "en": "Complete the layout and verify the version"
+            },
+            {
+              "zh": "由負責人確認後才進行刊印",
+              "en": "Get the responsible person’s approval before printing"
+            }
+          ],
+          "explanation": {
+            "zh": "這是簡化的故事流程；真實校刊應依老師和學校程序處理。",
+            "en": "This is a simplified fictional workflow; real school publications follow school procedures."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "團隊合作時，我想說清甚麼？",
+          "en": "What would I like to clarify in teamwork?"
+        },
+        "options": [
+          {
+            "zh": "要等哪一步",
+            "en": "Which step comes first"
+          },
+          {
+            "zh": "正在用哪個版本",
+            "en": "Which version is being used"
+          },
+          {
+            "zh": "何時交接確認",
+            "en": "When a handover is checked"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選故事中三項工作，畫相連箭嘴。",
+          "en": "Draw arrows between three tasks in the story."
+        },
+        {
+          "zh": "再找一項可以平行做的工作。",
+          "en": "Find a task that could happen in parallel."
+        },
+        {
+          "zh": "加一個確認點，不把所有等待當成懶惰。",
+          "en": "Add a check-in point without treating all waiting as laziness."
+        }
+      ],
+      "home": {
+        "zh": "家庭準備活動時，哪些工作需要先後配合，哪些可以同時做？",
+        "en": "Which family preparations depend on one another, and which can happen together?"
+      }
+    },
+    {
+      "day": 171,
+      "unit": 5,
+      "title": {
+        "zh": "做了一半，也可以重新選",
+        "en": "A half-finished plan can change"
+      },
+      "story": {
+        "zh": "小隊花了很多時間做一個大型紙板裝置，後來發現放不進指定課室。有人說已經做了這麼久，一定要繼續。陽陽請大家分開兩件事：已花的時間不能拿回來，接下來的時間仍能選擇怎樣用。他們可以縮小模型、保留照片作介紹，或改用部分材料。放下原尺寸不代表先前努力完全沒價值；已學到的製作方法和合作經驗仍可用在新版本。",
+        "en": "The team spends hours making a large cardboard display, then discovers it will not fit the assigned classroom. Someone insists they must continue because of the time already spent. Sunny separates the past from the next decision: used time cannot be recovered, but future time can still be directed. They could shrink the model, use photos in the presentation or reuse parts. Letting go of the original size does not make all earlier effort worthless; techniques and teamwork experience can inform a new version."
+      },
+      "concept": {
+        "zh": "重新選擇要看接下來的用途、限制和成本，而不是只因已投入很多就繼續。過去的學習可以保留，方案可以修改。",
+        "en": "A new decision should consider future usefulness, constraints and effort, not only past investment. Keep the learning while revising the plan."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "發現尺寸不合，小隊可先問甚麼？",
+            "en": "After discovering the size problem, what could the team ask first?"
+          },
+          "options": [
+            {
+              "zh": "現在必須符合哪些場地限制？",
+              "en": "Which venue constraints must be met now?"
+            },
+            {
+              "zh": "哪些部分仍可用來說明主題？",
+              "en": "Which parts still explain the topic?"
+            },
+            {
+              "zh": "剩下時間能完成哪個較小版本？",
+              "en": "What smaller version fits the remaining time?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "先確認真實條件，避免再做不合用的版本。",
+              "en": "Confirm real conditions before making another unsuitable version."
+            },
+            {
+              "zh": "找可保留的價值，不必全留或全丟二選一。",
+              "en": "Find reusable value rather than an all-or-nothing choice."
+            },
+            {
+              "zh": "把下一步放在可行範圍，並確認所需支援。",
+              "en": "Keep the next step feasible and confirm needed support."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把三種資訊分開。",
+            "en": "Separate three kinds of information."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "已經花了三個下午",
+                "en": "Three afternoons have already been spent"
+              },
+              "right": {
+                "zh": "無法改變的過去投入",
+                "en": "Past effort that cannot be changed"
+              }
+            },
+            {
+              "left": {
+                "zh": "課室入口的可用空間",
+                "en": "Available entrance space"
+              },
+              "right": {
+                "zh": "現在需確認的限制",
+                "en": "A current constraint to verify"
+              }
+            },
+            {
+              "left": {
+                "zh": "縮小模型或重用部分材料",
+                "en": "Shrink the model or reuse parts"
+              },
+              "right": {
+                "zh": "仍可選擇的下一步",
+                "en": "A next step still available"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "重新選擇不應忽略安全、學校要求或他人的承諾；先一起確認再調整。",
+            "en": "Revising a plan still respects safety, school requirements and commitments to others."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "計劃不合用時，我想保留甚麼？",
+          "en": "What would I like to keep when a plan no longer fits?"
+        },
+        "options": [
+          {
+            "zh": "已學到的方法",
+            "en": "Methods already learned"
+          },
+          {
+            "zh": "可重用的部分",
+            "en": "Reusable parts"
+          },
+          {
+            "zh": "重新選擇的空間",
+            "en": "Room to choose again"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替故事找一項不能改的過去投入。",
+          "en": "Identify one past investment in the story."
+        },
+        {
+          "zh": "列兩個仍可選的版本。",
+          "en": "List two versions still available."
+        },
+        {
+          "zh": "比較下一步是否可行，不以投入時間決定誰對誰錯。",
+          "en": "Compare feasibility rather than using time spent to decide who is right."
+        }
+      ],
+      "home": {
+        "zh": "我們怎樣承認已付出的努力，也容許一個計劃改變？",
+        "en": "How can we recognise past effort while allowing a plan to change?"
+      }
+    },
+    {
+      "day": 172,
+      "unit": 5,
+      "title": {
+        "zh": "完成是甚麼模樣？",
+        "en": "What does finished look like?"
+      },
+      "story": {
+        "zh": "三位同學製作校園植物小卡。有人覺得畫得漂亮便完成，有人想加入很多資料，另一人以為只要交一張草圖。他們都很努力，卻在交件前才發現期待不同。Mochi請他們先看老師要求：植物名稱、一項經核實的特徵、清楚的圖片，明天下午交。三人於是分開「必要條件」和「有時間再加的部分」，也約定由另一位同學按條件試讀。這不是降低標準，而是讓努力有共同方向。若要求不清楚，先向老師查問，比各自猜想再互相埋怨更有幫助。",
+        "en": "Three classmates are making a plant information card. One thinks a beautiful drawing means it is finished, another wants extensive facts, and the third expects only a sketch. All work hard but discover different expectations near submission. Mochi asks them to read the teacher’s request: the plant’s name, one checked feature, a clear picture and delivery tomorrow afternoon. They separate required elements from additions if time allows, and ask another student to test-read the card against those requirements. This is not lowering standards; it gives effort a shared direction. Unclear requirements can be checked with the teacher rather than guessed and blamed on one another."
+      },
+      "concept": {
+        "zh": "共同的完成條件能減少重做和誤會。條件要可觀察、合乎任務，也要容許先查問不清楚的地方。",
+        "en": "Shared completion criteria reduce rework and misunderstanding. Criteria should be observable, relevant and open to clarification."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "如果組員對完成程度仍有分歧，可以先怎樣做？",
+            "en": "If teammates still disagree about completion, what could they do first?"
+          },
+          "options": [
+            {
+              "zh": "一起對照原本要求，列出缺少的部分",
+              "en": "Compare the original requirements and list missing parts"
+            },
+            {
+              "zh": "拿一個小樣本向老師確認",
+              "en": "Check a small sample with the teacher"
+            },
+            {
+              "zh": "請試讀者指出哪項必要資訊找不到",
+              "en": "Ask a test reader which required information is hard to find"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "以共同要求為依據，比用誰花時間最多來決定更清楚。",
+              "en": "Shared requirements are clearer than deciding by who spent the most time."
+            },
+            {
+              "zh": "小樣本能提早發現理解不同，毋須先完成整件作品。",
+              "en": "A small sample exposes different interpretations before everything is made."
+            },
+            {
+              "zh": "試讀要聚焦約定條件，不是把個人喜好當成新要求。",
+              "en": "Test-reading should use agreed criteria, not turn preferences into new requirements."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把植物卡的項目分類。",
+            "en": "Classify the plant-card items."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "名稱和一項經核實特徵",
+                "en": "Name and one verified feature"
+              },
+              "right": {
+                "zh": "任務必要內容",
+                "en": "Required content"
+              }
+            },
+            {
+              "left": {
+                "zh": "額外花邊裝飾",
+                "en": "Extra decorative border"
+              },
+              "right": {
+                "zh": "有餘力才加",
+                "en": "Optional addition"
+              }
+            },
+            {
+              "left": {
+                "zh": "不清楚圖片能否用照片",
+                "en": "Unsure whether a photo is allowed"
+              },
+              "right": {
+                "zh": "先詢問確認",
+                "en": "Clarify first"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "完成條件因任務而異；引用資料及圖片要遵守學校要求，不能為趕進度省略。",
+            "en": "Completion criteria vary by task; school requirements for sources and images cannot be skipped to save time."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "合作開始時，哪個問題最能幫助我？",
+          "en": "Which question would help me at the start of teamwork?"
+        },
+        "options": [
+          {
+            "zh": "必須有甚麼？",
+            "en": "What must be included?"
+          },
+          {
+            "zh": "甚麼仍需確認？",
+            "en": "What needs clarification?"
+          },
+          {
+            "zh": "怎樣檢查完成？",
+            "en": "How will we check completion?"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構植物卡寫三個可見的完成條件。",
+          "en": "Write three observable completion criteria for the fictional card."
+        },
+        {
+          "zh": "把一項裝飾列為可選，而非偷偷加給隊友。",
+          "en": "Mark one decoration optional rather than adding work for a teammate."
+        },
+        {
+          "zh": "用條件檢查紙上草圖，不需購買或採摘植物。",
+          "en": "Check a paper sketch; no buying or picking plants is needed."
+        }
+      ],
+      "home": {
+        "zh": "共同做家事前，怎樣說清「做完」而不要求別人讀心？",
+        "en": "Before a shared household task, how can we explain “finished” without expecting mind-reading?"
+      }
+    },
+    {
+      "day": 173,
+      "unit": 5,
+      "title": {
+        "zh": "多數票之後，還要聽甚麼？",
+        "en": "What should be heard after a vote?"
+      },
+      "story": {
+        "zh": "班上投票選擇午息遊戲，大部分同學選了需要跑動的接力。只有幾位同學沒有舉手，組長差點說「少數服從多數」便結束討論。Mochi提醒他們先問活動條件，不要求任何人公開身體狀況。原來大家可以設計不用跑動的傳遞版本，或提供同樣有趣的記錄和解謎角色，讓參與者自行選擇。投票回答了大家較喜歡甚麼，卻沒有自動回答誰能參與、場地是否安全和有沒有公平替代。最後方案仍須老師確認，不是用票數豁免基本需要。",
+        "en": "The class votes for a lunchtime game, and most choose a running relay. A few classmates do not raise their hands. The organiser nearly ends discussion by saying the minority must follow the majority. Mochi suggests asking about participation conditions without asking anyone to reveal a health condition. A non-running passing version or equally meaningful recording and puzzle roles could offer choices. The vote showed preferences, not whether everyone could participate, whether the space was safe or whether fair alternatives existed. A teacher still needs to approve the plan; a majority cannot vote away basic participation needs."
+      },
+      "concept": {
+        "zh": "投票是選擇工具，不是略過安全、可參與性和尊重的理由。少數意見可提供多數未留意的資訊。",
+        "en": "Voting is a decision tool, not a reason to skip safety, accessibility or respect. A minority view can reveal information others missed."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "組長可以在投票後加哪個問題？",
+            "en": "What could the organiser ask after the vote?"
+          },
+          "options": [
+            {
+              "zh": "有哪些安排會令參與更容易？不需說私人原因",
+              "en": "What arrangements would help participation? No private reasons needed"
+            },
+            {
+              "zh": "能否保留遊戲樂趣，也提供不同參與方式？",
+              "en": "Can we keep the fun while offering different ways to participate?"
+            },
+            {
+              "zh": "哪些場地和安全要求要先向老師確認？",
+              "en": "Which space and safety requirements need teacher confirmation?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "把焦點放在條件，而不是要求個別同學解釋自己。",
+              "en": "Focus on conditions rather than asking individuals to explain themselves."
+            },
+            {
+              "zh": "替代角色要有真實參與，不是把人放在旁邊。",
+              "en": "Alternatives should offer meaningful participation, not sideline people."
+            },
+            {
+              "zh": "票數不能代替安全檢查，也不應由學生獨自承擔。",
+              "en": "Votes cannot replace safety checks or make students solely responsible."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "辨認三個不同的決策問題。",
+            "en": "Identify three different decision questions."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "哪種主題最多人喜歡？",
+                "en": "Which theme do most people prefer?"
+              },
+              "right": {
+                "zh": "了解偏好",
+                "en": "Understand preferences"
+              }
+            },
+            {
+              "left": {
+                "zh": "有哪些同等有趣的參與方式？",
+                "en": "What equally engaging participation options exist?"
+              },
+              "right": {
+                "zh": "設計可參與性",
+                "en": "Design for participation"
+              }
+            },
+            {
+              "left": {
+                "zh": "場地是否適合這個玩法？",
+                "en": "Does the space suit this game?"
+              },
+              "right": {
+                "zh": "確認安全條件",
+                "en": "Check safety conditions"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "沒有投票不代表沒有意見，也可能想先了解。可匿名提出一般安排需要，不必在本平台提交健康資料。",
+            "en": "Not voting does not mean having no view. General arrangement needs may be raised anonymously; no health information is submitted here."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "看見多數決定時，我想記得問甚麼？",
+          "en": "What would I remember to ask after a majority decision?"
+        },
+        "options": [
+          {
+            "zh": "有甚麼需要被忽略？",
+            "en": "Which needs might be missed?"
+          },
+          {
+            "zh": "替代方式是否有真正參與？",
+            "en": "Are alternatives genuinely participatory?"
+          },
+          {
+            "zh": "哪些條件不能靠票數決定？",
+            "en": "Which conditions cannot be decided by votes?"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "為虛構接力畫一個不用跑的版本。",
+          "en": "Sketch a non-running version of the fictional relay."
+        },
+        {
+          "zh": "列一個有趣而可自行選擇的合作角色。",
+          "en": "List an engaging optional teamwork role."
+        },
+        {
+          "zh": "加一句要先由老師確認的條件；不需真的組織活動。",
+          "en": "Add a condition for teacher approval; no real event is required."
+        }
+      ],
+      "home": {
+        "zh": "家庭作共同決定時，怎樣聽見不是最多人的需要？",
+        "en": "How can family decisions hear needs that are not shared by the majority?"
+      }
+    },
+    {
+      "day": 174,
+      "unit": 5,
+      "title": {
+        "zh": "一大件事，藏着多少小步？",
+        "en": "How many small steps hide in a big task?"
+      },
+      "story": {
+        "zh": "小組說好「午息做完展板」，卻沒有算上找資料、核實來源、排版、試讀和修正。午息快結束，大家開始互相催促。Sunny把展板畫成一張任務地圖，讓每人指出自己知道的小步，也把未知時間標成問號。組員發現部分工作可以同時做，但核實內容之前不宜印製正式版本。他們可以把今天目標改成完成草圖，向老師確認能否調整安排。估計錯誤提供了規劃線索，不代表誰懶惰；下次可留修正空間，而不是把所有時間填滿。",
+        "en": "The group agrees to finish a display board at lunch without counting research, source checking, layout, test-reading and revision. Near the end of the break, everyone rushes one another. Sunny draws a task map and invites each person to identify small steps, marking unknown durations with question marks. Some tasks can run together, but a final print should wait for checked content. The group can change today’s target to a draft and ask the teacher about revised arrangements. An inaccurate estimate gives planning information rather than proof of laziness; the next plan can leave revision room instead of filling every minute."
+      },
+      "concept": {
+        "zh": "時間估計需要看步驟、依賴和未知。留出緩衝不是浪費，也不應靠放棄休息來補所有估計錯誤。",
+        "en": "Time estimates depend on steps, dependencies and unknowns. A buffer is not wasted time, and rest should not absorb every estimating mistake."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "剩餘午息不夠時，哪個安排可先商量？",
+            "en": "What could the group discuss when lunch time is insufficient?"
+          },
+          "options": [
+            {
+              "zh": "把今天的交付改成可檢查草圖",
+              "en": "Make a checkable draft today’s deliverable"
+            },
+            {
+              "zh": "把不確定的步驟交給熟悉的人協助估計",
+              "en": "Ask someone familiar to help estimate uncertain steps"
+            },
+            {
+              "zh": "向老師核實可調整的範圍",
+              "en": "Check with the teacher what may be adjusted"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "縮小範圍要公開協議，不是隱瞞未完成部分。",
+              "en": "A smaller scope needs open agreement, not hidden unfinished work."
+            },
+            {
+              "zh": "他人的經驗能改善估計，但仍不是保證時間。",
+              "en": "Experience can improve an estimate without guaranteeing timing."
+            },
+            {
+              "zh": "真實限制由合適的人確認，不能自行假設期限消失。",
+              "en": "Confirm real constraints rather than assume the deadline disappears."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "把「做完展板」拆成檢查點。",
+            "en": "Break “finish the board” into checkpoints."
+          },
+          "items": [
+            {
+              "zh": "列出內容、資料與版面需要",
+              "en": "List content, source and layout needs"
+            },
+            {
+              "zh": "製作可檢查的草圖，核實資料",
+              "en": "Create a checkable draft and verify information"
+            },
+            {
+              "zh": "試讀修正後才完成正式版本",
+              "en": "Test-read and revise before the final version"
+            }
+          ],
+          "explanation": {
+            "zh": "實際次序可按任務調整；此順序提醒在昂貴或難逆轉步驟前先查錯，不需真的印製。",
+            "en": "The order can vary; check before costly or hard-to-reverse steps. No actual printing is required."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "規劃時間時，我想少忽略哪一部分？",
+          "en": "What part of planning would I overlook less?"
+        },
+        "options": [
+          {
+            "zh": "看不見的小步",
+            "en": "Hidden small steps"
+          },
+          {
+            "zh": "修正與檢查時間",
+            "en": "Checking and revision"
+          },
+          {
+            "zh": "不確定要先查問",
+            "en": "Unknowns to clarify"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "把一張虛構展板分成四個小任務。",
+          "en": "Split a fictional display board into four tasks."
+        },
+        {
+          "zh": "在不能同時做的兩步之間畫箭頭。",
+          "en": "Draw an arrow between two dependent steps."
+        },
+        {
+          "zh": "留一格給修正或查問，而不安排真實倒數。",
+          "en": "Leave space for revision or questions without a real countdown."
+        }
+      ],
+      "home": {
+        "zh": "當一家人的計劃花得比預期久，我們如何一起更新估計而不先責怪？",
+        "en": "When a family plan takes longer than expected, how can we update estimates before blaming?"
+      }
+    },
+    {
+      "day": 175,
+      "unit": 5,
+      "title": {
+        "zh": "求助訊號：卡在哪一格？",
+        "en": "A help signal: where am I stuck?"
+      },
+      "story": {
+        "zh": "紙橋活動中，柏言的模型一直倒下。他對同伴說「全部都不行」，同伴卻不知道該看哪裡。Sunny給他三格卡：想做到甚麼、已試過甚麼、哪一步卡住。柏言寫下橋面能放穩紙杯，但第二個支架一鬆手便倒；他試過把底部摺寬，尚未試過改變支架距離。這讓同伴能問更具體的問題，而不是直接替他完成。若柏言沒有力氣整理三格，也可以只指出倒下的位置；求助不需要先寫完一份完美報告，老師仍可以協助釐清。",
+        "en": "Pak Yin’s paper bridge keeps falling. He tells a teammate that nothing works, but the teammate cannot tell where to look. Sunny offers three boxes: the aim, what has been tried and the point of difficulty. Pak Yin notes that the deck holds a paper cup, but the second support falls when released. He has widened the base but not changed the distance between supports. This helps the teammate ask specific questions rather than complete the whole model for him. If the boxes feel too much, pointing at the falling part is enough to begin; asking for help does not require a perfect report."
+      },
+      "concept": {
+        "zh": "具體求助有助共同理解，但不是獲得幫忙的入場考試。可以從一個位置、一句話或一張草圖開始。",
+        "en": "Specific requests support shared understanding but are not an entrance test for help. A location, sentence or sketch can be a starting point."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "同伴可以怎樣回應，而不搶走整個任務？",
+            "en": "How could a teammate respond without taking over?"
+          },
+          "options": [
+            {
+              "zh": "請柏言指出倒下的位置，再一起看",
+              "en": "Ask him to show where it falls and look together"
+            },
+            {
+              "zh": "問他想先聽提示還是一起做小測試",
+              "en": "Ask whether he wants a hint or a small joint test"
+            },
+            {
+              "zh": "提供一個可選建議，讓柏言決定是否試",
+              "en": "Offer one optional suggestion for him to consider"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "先建立共同觀察，比立即猜答案更有幫助。",
+              "en": "A shared observation helps more than immediately guessing an answer."
+            },
+            {
+              "zh": "不同支持方式可商量，不必一律代做。",
+              "en": "The kind of support can be agreed rather than always doing it for him."
+            },
+            {
+              "zh": "保留選擇讓求助者仍是學習的參與者。",
+              "en": "Keeping choice lets the learner remain a participant."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "把模糊的求助改成一個可討論問題。",
+            "en": "Turn a broad help request into a discussable question."
+          },
+          "items": [
+            {
+              "zh": "說明或畫出想做到的事",
+              "en": "State or draw the aim"
+            },
+            {
+              "zh": "指出已試過的部分和卡住位置",
+              "en": "Show what was tried and where it gets stuck"
+            },
+            {
+              "zh": "詢問一種合適的下一步支持",
+              "en": "Ask for a suitable kind of next-step support"
+            }
+          ],
+          "explanation": {
+            "zh": "次序可以簡化；急需幫助時不用先完成所有格子。紙上故事即可，不需承重或使用危險工具。",
+            "en": "The sequence can be shortened; urgent help need not wait for every box. A paper story is enough, with no load testing or hazardous tools."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "求助時，哪種起點對我較容易？",
+          "en": "Which starting point might make asking for help easier?"
+        },
+        "options": [
+          {
+            "zh": "指出位置",
+            "en": "Point to the difficulty"
+          },
+          {
+            "zh": "畫簡單草圖",
+            "en": "Draw a simple sketch"
+          },
+          {
+            "zh": "說明想要哪種支持",
+            "en": "Say what kind of support I want"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構紙橋填一格「想做到」。",
+          "en": "Fill an “aim” box for the fictional bridge."
+        },
+        {
+          "zh": "畫一個卡住位置，不用真的製作模型。",
+          "en": "Sketch one stuck point without making the model."
+        },
+        {
+          "zh": "寫一句邀請協助而非要求代做的問題。",
+          "en": "Write a question inviting support rather than asking someone to do everything."
+        }
+      ],
+      "home": {
+        "zh": "當家人說「全部都不行」，我們可以怎樣先陪他找到一個可描述的小部分？",
+        "en": "When someone says nothing works, how can we help identify one small describable part?"
+      }
+    },
+    {
+      "day": 176,
+      "unit": 5,
+      "title": {
+        "zh": "有人缺席，計劃要重新分配",
+        "en": "When someone is absent, redistribute the plan"
+      },
+      "story": {
+        "zh": "小組準備交圖書角資料卡，一位組員今天缺席。大家本來等他排版，於是既着急又想責怪他。Sunny先提醒：缺席原因未必知道，眼前要做的是確認工作狀態與交件要求。三位在場同學共有十四分鐘可用，必要工作是四分鐘整理內容、六分鐘排版、兩分鐘核對，最後兩分鐘由指定同學交件。裝飾可以另議。這只是故事估計，實際需要仍可不同。小組不應要求缺席者公開私事或在休息時即時上線；可向老師查問延期或替代安排。",
+        "en": "A teammate is absent on the day the group submits reading-corner cards. Everyone had expected that person to handle layout, so worry turns into blame. Sunny reminds them that the reason for absence may be unknown; the immediate tasks are checking work status and submission requirements. The three present students have fourteen fictional minutes: four for content, six for layout, two for checking and two for submission. Decoration is negotiable. These are story estimates rather than guaranteed real timings. The absent student need not reveal private reasons or come online while resting; the teacher can clarify an extension or alternative."
+      },
+      "concept": {
+        "zh": "人手改變時，先重排必要工作和支援，不以猜測責怪缺席者。分工要按可用條件重新商量。",
+        "en": "When availability changes, reorganise essentials and support rather than blame someone through guesses. Roles can be renegotiated around current conditions."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪個計劃符合故事的十四分鐘？",
+            "en": "Which plan fits the story’s fourteen minutes?"
+          },
+          "options": [
+            {
+              "zh": "四分鐘內容＋六分鐘排版＋兩分鐘核對＋兩分鐘交件",
+              "en": "4 content + 6 layout + 2 checking + 2 submission"
+            },
+            {
+              "zh": "保留必要四步，裝飾延後再商量",
+              "en": "Keep the four essential steps and discuss decoration later"
+            },
+            {
+              "zh": "若發現時間仍不足，向老師查問可調整範圍",
+              "en": "If time proves insufficient, ask the teacher what may change"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "合計十四分鐘，但沒有緩衝；若某步延長要更新安排。",
+              "en": "This totals fourteen minutes with no buffer; revise if a step takes longer."
+            },
+            {
+              "zh": "裝飾可延後不等於核對也可省略，必要要求要保留。",
+              "en": "Deferring decoration does not mean skipping checks or required elements."
+            },
+            {
+              "zh": "故事估計不是保證，不需靠逼缺席者工作來填補。",
+              "en": "Estimates are not guarantees and need not be met by pressuring an absent teammate."
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "小組還想加三分鐘裝飾，會發生甚麼？",
+            "en": "What happens if the group adds three minutes of decoration?"
+          },
+          "options": [
+            {
+              "zh": "總共十七分鐘，比原有多三分鐘，需重新商量",
+              "en": "The total becomes seventeen, three over the plan; renegotiate"
+            },
+            {
+              "zh": "先問是否能延期，不擅自改交件規則",
+              "en": "Ask about an extension rather than change submission rules alone"
+            },
+            {
+              "zh": "保留原本必要內容，把裝飾視為之後的可選項",
+              "en": "Keep the essentials and leave decoration optional for later"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "算出差額有助看見取捨，不是評誰工作快慢。",
+              "en": "The difference makes a trade-off visible without judging anyone’s speed."
+            },
+            {
+              "zh": "可查問不代表一定獲准；需要後備方案。",
+              "en": "Asking does not guarantee approval, so a fallback matters."
+            },
+            {
+              "zh": "必要工作與額外美化分開，能減少臨時加壓。",
+              "en": "Separating requirements from extra polish reduces last-minute pressure."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "隊友暫時不能參與時，我想先留意甚麼？",
+          "en": "What would I notice first when a teammate cannot participate?"
+        },
+        "options": [
+          {
+            "zh": "真實工作狀態",
+            "en": "Actual work status"
+          },
+          {
+            "zh": "必要與可選的部分",
+            "en": "Essential and optional parts"
+          },
+          {
+            "zh": "可重新商量的安排",
+            "en": "Arrangements to renegotiate"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用紙卡排出十四分鐘的虛構工作。",
+          "en": "Arrange the fictional fourteen-minute work using paper cards."
+        },
+        {
+          "zh": "加入三分鐘裝飾卡，說明要向誰商量。",
+          "en": "Add a three-minute decoration card and identify whom to consult."
+        },
+        {
+          "zh": "寫一句不追問缺席原因的關心說法。",
+          "en": "Write a caring message that does not demand the reason for absence."
+        }
+      ],
+      "home": {
+        "zh": "家人臨時不能完成分工時，我們怎樣重排任務而不是先要求解釋私事？",
+        "en": "How can we redistribute a family task without first demanding private explanations?"
+      }
+    },
+    {
+      "day": 177,
+      "unit": 5,
+      "title": {
+        "zh": "哪一份才是大家在改的版本？",
+        "en": "Which version is everyone editing?"
+      },
+      "story": {
+        "zh": "小組有兩份海報草稿，一份修改了日期，另一份加入圖片。到交件時，大家才發現有人一直在舊版上工作。Mochi畫出兩條分岔的小路，不急着刪掉其中一份：每份可能都有需要保留的內容。組員先確認最後獲同意的資料，再比較差異，由一位同學整合成清楚標示的版本，請其他人核對。舊版可以按老師要求保留作參考，而不是在氣頭上刪掉別人的工作。下次可以事先約定版本名稱、誰負責整合，以及何時停止同時改動。",
+        "en": "The group has two poster drafts: one updates the date and another adds a picture. At submission, they discover someone has continued editing an old copy. Mochi draws two branching paths without immediately discarding either file, since both may hold useful changes. The group confirms the last agreed information, compares differences and asks one person to combine a clearly labelled version for review. Old copies can be retained as the teacher requires rather than deleted in frustration. Next time, the team can agree on names, an integrator and a point when parallel editing stops."
+      },
+      "concept": {
+        "zh": "版本混亂是流程問題，未必是誰不合作。先保留、比較、整合和核對，能減少重做及遺失投入。",
+        "en": "Version confusion can be a process problem rather than unwillingness to cooperate. Preserve, compare, combine and check to reduce lost effort."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "看到兩份不同草稿，組員可以先做甚麼？",
+            "en": "What could the group do first with two different drafts?"
+          },
+          "options": [
+            {
+              "zh": "列出每份改了甚麼，先不要刪除",
+              "en": "List changes in each without deleting either"
+            },
+            {
+              "zh": "確認日期等關鍵資料的正確來源",
+              "en": "Confirm the source for key details such as the date"
+            },
+            {
+              "zh": "指定一位整合者，其他人暫停同時修改",
+              "en": "Agree an integrator while others pause parallel edits"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "比較保留資訊，避免把另一人的新工作當成舊資料丟掉。",
+              "en": "Comparison protects someone’s new work from being discarded as old."
+            },
+            {
+              "zh": "不能只看檔名更新日期就假設內容正確。",
+              "en": "A newer file name or date does not guarantee correct content."
+            },
+            {
+              "zh": "暫時集中整合能減少衝突，但內容仍要由組員核對。",
+              "en": "Centralising integration can reduce conflicts while still requiring group review."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "替Mochi合併紙上的兩份草稿。",
+            "en": "Help Mochi combine two paper drafts."
+          },
+          "items": [
+            {
+              "zh": "保存兩份並標出差異",
+              "en": "Keep both and mark differences"
+            },
+            {
+              "zh": "按已確認資訊整合成新草稿",
+              "en": "Combine a new draft using confirmed information"
+            },
+            {
+              "zh": "請組員核對並清楚標示交付版本",
+              "en": "Ask teammates to review and label the submission version"
+            }
+          ],
+          "explanation": {
+            "zh": "這是紙上模擬，不會刪除或修改任何真實檔案。不應把私人帳戶密碼當作協作方法。",
+            "en": "This paper simulation changes or deletes no real files. Sharing private account passwords is not a collaboration method."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "共同修改作品時，我想先約定甚麼？",
+          "en": "What would I agree before editing shared work?"
+        },
+        "options": [
+          {
+            "zh": "版本怎樣標示",
+            "en": "How versions are labelled"
+          },
+          {
+            "zh": "由誰整合與核對",
+            "en": "Who combines and reviews"
+          },
+          {
+            "zh": "如何保留重要改動",
+            "en": "How useful changes are preserved"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫兩張虛構海報，一張改日期、一張加圖片。",
+          "en": "Draw two fictional posters, one with a date change and one with an image."
+        },
+        {
+          "zh": "圈出要保留的部分，再畫第三張整合版。",
+          "en": "Circle useful changes and draw a third combined version."
+        },
+        {
+          "zh": "寫一個不含私人資料的版本標示。",
+          "en": "Write a version label without personal information."
+        }
+      ],
+      "home": {
+        "zh": "共同處理家庭文件或清單時，我們怎樣避免把別人的新改動弄丟？",
+        "en": "How can shared family lists or documents avoid losing someone else’s recent changes?"
+      }
+    },
+    {
+      "day": 178,
+      "unit": 5,
+      "title": {
+        "zh": "不只做出來，還要用得下去",
+        "en": "Not only built, but usable afterwards"
+      },
+      "story": {
+        "zh": "班上用紙盒做書籤收集箱，一組設計很漂亮，卻只能由製作者自己打開；另一組較簡單，標示清楚，清潔和取出書籤都容易。大家想選出「最好」的一個，Sunny卻先問誰要使用、怎樣補充和誰負責收拾。小組發現外觀只是其中一項，後續操作也會增加或減少別人的工作。可以保留好看的部分，再試做易開口和說明卡。這不是要求學生負責真實維修；只是從使用者角度看完整流程，避免把麻煩藏到交付之後。",
+        "en": "The class makes a bookmark collection box from cardboard. One design looks impressive but only its maker knows how to open it; another is simpler, labelled clearly and easy to empty and clean. Before naming the best one, Sunny asks who will use it, refill it and tidy it. Appearance is one consideration, while later operation can add or reduce someone else’s work. The team can keep attractive features and test an easier opening or instructions. Students are not being assigned real maintenance duties; they are considering the whole user journey rather than hiding difficulties after handover."
+      },
+      "concept": {
+        "zh": "設計的價值包括使用、交接和維持，而不只第一次展示。先問誰承擔後續工作，能令合作更公平。",
+        "en": "Design value includes use, handover and upkeep, not only the first demonstration. Asking who carries later work supports fairness."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "小組可以先測試甚麼，了解是否容易使用？",
+            "en": "What could the team test first for usability?"
+          },
+          "options": [
+            {
+              "zh": "讓沒參與製作的人按說明找開口",
+              "en": "Have an unfamiliar user find the opening from the instructions"
+            },
+            {
+              "zh": "用紙上流程看補充和清理是否清楚",
+              "en": "Use a paper walkthrough of refilling and tidying"
+            },
+            {
+              "zh": "問使用者哪些步驟最不明白",
+              "en": "Ask which steps users find unclear"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "不要以使用者猜不出為錯，應看看設計怎樣說明。",
+              "en": "Do not blame the user for guessing wrongly; inspect the design’s explanation."
+            },
+            {
+              "zh": "流程可以提前發現負擔，不必真的製作或清潔。",
+              "en": "A walkthrough can reveal burdens without real construction or cleaning."
+            },
+            {
+              "zh": "具體困難比單問喜不喜歡更能支持修改。",
+              "en": "Concrete difficulty guides revision better than asking only whether it is liked."
+            }
+          ]
+        },
+        {
+          "type": "pick",
+          "question": {
+            "zh": "替書籤箱選兩張先檢查的使用卡。",
+            "en": "Choose two usability cards to inspect first."
+          },
+          "choose": 2,
+          "options": [
+            {
+              "zh": "容易明白怎樣打開",
+              "en": "The opening is understandable"
+            },
+            {
+              "zh": "取用和補充是否方便",
+              "en": "Taking and refilling are straightforward"
+            },
+            {
+              "zh": "後續收拾由誰同意負責",
+              "en": "Someone has agreed to later tidying"
+            },
+            {
+              "zh": "不用依賴唯一製作者",
+              "en": "Use does not depend on one maker"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "提示可用字或圖，避免只有設計者懂。",
+              "en": "Use words or pictures so the maker is not the only person who understands."
+            },
+            {
+              "zh": "看看完整過程，而不是只看外觀。",
+              "en": "Consider the whole process, not appearance alone."
+            },
+            {
+              "zh": "工作不能默默轉給別人；要問意願與可行性。",
+              "en": "Later work must not be silently transferred; check willingness and feasibility."
+            },
+            {
+              "zh": "可理解的交接能減少單一人缺席便不能運作。",
+              "en": "Clear handover reduces dependence on one person’s availability."
+            }
+          ],
+          "explanation": {
+            "zh": "兩項只是檢查起點，安全、材料適用和其他必要要求仍須全部確認。只做紙上設計，不用刀具或購物。",
+            "en": "The pair starts a review; safety, suitable materials and other required conditions still need checking. Use paper design without cutting tools or purchases."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "做作品時，我想多看哪段旅程？",
+          "en": "Which part of a creation’s journey would I consider more?"
+        },
+        "options": [
+          {
+            "zh": "第一次使用",
+            "en": "First use"
+          },
+          {
+            "zh": "交給下一個人",
+            "en": "Handover"
+          },
+          {
+            "zh": "之後如何維持",
+            "en": "Later upkeep"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一個虛構收集箱及三步使用流程。",
+          "en": "Draw a fictional collection box and three use steps."
+        },
+        {
+          "zh": "圈出一個可能只有製作者明白的地方。",
+          "en": "Circle a detail that might be clear only to its maker."
+        },
+        {
+          "zh": "加一項說明或改動，不替真人分配清潔責任。",
+          "en": "Add an instruction or change without assigning real cleaning duties."
+        }
+      ],
+      "home": {
+        "zh": "家裡的新安排或工具，會把後續工作留給誰？我們是否先商量過？",
+        "en": "Who receives the later work from a new household tool or arrangement, and was it agreed?"
+      }
+    },
+    {
+      "day": 179,
+      "unit": 5,
+      "title": {
+        "zh": "看不見的成本，也放進計劃",
+        "en": "Include costs that are easy to miss"
+      },
+      "story": {
+        "zh": "班上用虛構的二十個資源代幣設計迎新攤位。大型背景要十二個，遊戲卡要六個，看起來還剩兩個；但固定展示的安全配件需要四個。小組不能把這四個當成不重要。Mochi請大家先把必要項目放入計劃，再看能否把背景縮成八個代幣的版本：八加六加四是十八，留下兩個緩衝。這只是紙上遊戲，不是物品真實價格，也不是鼓勵購物。好計劃要看完整需求，而不是先選最搶眼的東西，再叫別人填補差額。",
+        "en": "The class uses twenty fictional resource tokens to plan a welcome stall. A large backdrop costs twelve and game cards six, apparently leaving two, but required safe display fittings need four. The group cannot treat those fittings as unimportant. Mochi asks them to include requirements before choosing extras. A smaller backdrop costs eight: eight plus six plus four totals eighteen, leaving a two-token buffer. This is a paper game, not real pricing or a request to shop. A sound plan considers complete needs instead of choosing the most impressive item first and asking someone else to cover the gap."
+      },
+      "concept": {
+        "zh": "成本不只包括主角，也包括必要配件、交接和緩衝。預算不足應調整方案，不可省略安全或私下要求別人補足。",
+        "en": "Costs include requirements and buffers, not only the headline item. If resources are insufficient, revise the plan rather than omit safety or privately pressure someone to pay."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "原本十二加六再加四，需要多少代幣？",
+            "en": "How many tokens does the original twelve plus six plus four plan require?"
+          },
+          "options": [
+            {
+              "zh": "二十二個，比預算多兩個，需要調整",
+              "en": "Twenty-two, two over budget; revise the plan"
+            },
+            {
+              "zh": "可先詢問能否改用較小背景",
+              "en": "Ask whether a smaller backdrop could be used"
+            },
+            {
+              "zh": "重新檢查全部必要項目，避免再漏算",
+              "en": "Recheck all requirements for further omissions"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "差額提醒我們修改，不是要求把必要配件拿走。",
+              "en": "The gap calls for revision, not removing required fittings."
+            },
+            {
+              "zh": "縮小外觀可保留功能，但仍需確認完整方案適用。",
+              "en": "A smaller display may preserve function but still needs a whole-plan check."
+            },
+            {
+              "zh": "在安排前查完整成本，比交付後臨時加壓更清楚。",
+              "en": "Checking total costs early avoids pressure after commitments."
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "改用八個代幣的背景後，哪個說法正確？",
+            "en": "With an eight-token backdrop, which statement fits?"
+          },
+          "options": [
+            {
+              "zh": "八加六加四是十八，剩兩個緩衝",
+              "en": "Eight plus six plus four is eighteen, leaving two"
+            },
+            {
+              "zh": "保留安全配件，再由組員確認新方案",
+              "en": "Keep required fittings and have the team review the new plan"
+            },
+            {
+              "zh": "若出現新必要項目，要再核對而非直接花掉緩衝",
+              "en": "If a new requirement appears, review rather than spend the buffer automatically"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "計算的是故事代幣，不代表真實價格或充足安全預算。",
+              "en": "These are story tokens, not real prices or proof of sufficient safety budgeting."
+            },
+            {
+              "zh": "符合數字預算也不等於不用確認操作與場地。",
+              "en": "Fitting the numbers does not replace checking use and space."
+            },
+            {
+              "zh": "緩衝提供調整空間，不是一定要花完的目標。",
+              "en": "A buffer allows adjustment rather than create a spending target."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "規劃資源時，我想多看甚麼？",
+          "en": "What would I consider more when planning resources?"
+        },
+        "options": [
+          {
+            "zh": "容易漏掉的必要項目",
+            "en": "Requirements easily missed"
+          },
+          {
+            "zh": "可以縮小的可選部分",
+            "en": "Optional parts that can be reduced"
+          },
+          {
+            "zh": "保留調整空間",
+            "en": "Room for adjustment"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用紙圈代表二十個虛構代幣。",
+          "en": "Draw twenty circles as fictional tokens."
+        },
+        {
+          "zh": "比較二十二和十八兩個方案，圈出差額。",
+          "en": "Compare the twenty-two and eighteen-token plans and mark the difference."
+        },
+        {
+          "zh": "寫一項必須保留的條件，不購物或收集家庭收入。",
+          "en": "Name a condition to preserve without purchases or family income information."
+        }
+      ],
+      "home": {
+        "zh": "家庭作計劃時，我們怎樣一起看完整需要，而不把差額默默交給某一個人？",
+        "en": "How can family planning account for full needs rather than silently leave one person with the shortfall?"
+      }
+    },
+    {
+      "day": 180,
+      "unit": 5,
+      "title": {
+        "zh": "合作任務站：讓計劃能交接",
+        "en": "Team mission station: a plan someone can take over"
+      },
+      "story": {
+        "zh": "Mochi與Sunny要把紙上迎新攤位交給下一組。桌面有兩份不同版本的說明、一張尚未核實的日期卡，以及一盒沒標示用途的道具。大家以為收拾整齊便完成，後來發現下一組仍不知道從哪裡開始。這個任務站要先找已確認資料、比較版本，再把必要工作、未完成問題和負責確認的人寫清。可以先停用不確定的部分，不能只為了看起來完成而猜一個答案。交接的目標是讓下一個人理解，不是讓原來組員顯得沒有犯錯。",
+        "en": "Mochi and Sunny hand a paper welcome-stall plan to the next group. The table holds two instruction versions, an unverified date and props with no purpose labels. Everyone assumes tidying completes the job, then notices that the next group still cannot start. This mission checks confirmed information, compares versions and records required work, open questions and who can verify them. Uncertain parts may be paused rather than filled with guessed answers to look finished. Handover aims to make things understandable for the next person, not make the first team appear mistake-free."
+      },
+      "concept": {
+        "zh": "好的交接包括已完成、未確認和下一步。清楚保留問題，比用猜測製造完成感更可靠。",
+        "en": "A useful handover includes finished work, unknowns and next steps. Visible questions are more reliable than guessed completion."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "替下一組安排交接檢查。",
+            "en": "Arrange a handover check for the next group."
+          },
+          "items": [
+            {
+              "zh": "比對資料和版本，標示未確認部分",
+              "en": "Compare information and versions; mark unknowns"
+            },
+            {
+              "zh": "整理必要步驟、用途和求助對象",
+              "en": "List essential steps, purposes and help routes"
+            },
+            {
+              "zh": "請接手者試讀，修正不清楚之處",
+              "en": "Ask the next person to test-read and clarify gaps"
+            }
+          ],
+          "explanation": {
+            "zh": "試讀是檢查說明，不是考核接手者。全部使用虛構紙卡，不刪改真實檔案。",
+            "en": "Test-reading checks instructions, not the receiver. Use fictional paper cards without changing or deleting real files."
+          }
+        },
+        {
+          "type": "pick",
+          "question": {
+            "zh": "選兩張放在交接首頁的提醒卡。",
+            "en": "Choose two reminder cards for the handover front page."
+          },
+          "choose": 2,
+          "options": [
+            {
+              "zh": "哪一版已獲確認",
+              "en": "Which version is confirmed"
+            },
+            {
+              "zh": "哪些問題仍未有答案",
+              "en": "Which questions remain open"
+            },
+            {
+              "zh": "下一個人先做哪一小步",
+              "en": "The next person’s first small step"
+            },
+            {
+              "zh": "遇到問題可以找誰核實",
+              "en": "Where to get a question verified"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "版本清楚可避免用回舊資料，內容仍需有來源。",
+              "en": "Clear versioning avoids old information but still needs sources."
+            },
+            {
+              "zh": "未知不是失敗；看得見的問題才容易接續。",
+              "en": "Unknowns are not failure; visible questions can be continued."
+            },
+            {
+              "zh": "第一步具體，比「自行處理好」更容易開始。",
+              "en": "A specific first step helps more than “sort it out yourself”."
+            },
+            {
+              "zh": "求助途徑避免猜測，但不需公開私人聯絡資料。",
+              "en": "A help route reduces guessing without publishing private contact details."
+            }
+          ],
+          "explanation": {
+            "zh": "兩項只決定首頁重點，完整交接仍須保留所有必要資料和安全要求。不要把責任默默交給未同意的人。",
+            "en": "The pair prioritises a front page; all required information and safety conditions still belong in the handover. Do not assign responsibility without agreement."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "合作要告一段落時，我想先看甚麼？",
+          "en": "What would I check as teamwork pauses or ends?"
+        },
+        "options": [
+          {
+            "zh": "下一個人能否理解",
+            "en": "Whether the next person can understand"
+          },
+          {
+            "zh": "未知是否寫清楚",
+            "en": "Whether unknowns are visible"
+          },
+          {
+            "zh": "責任是否經過同意",
+            "en": "Whether responsibilities are agreed"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫兩份虛構說明，標記一項差異。",
+          "en": "Draw two fictional instructions and mark one difference."
+        },
+        {
+          "zh": "寫一張含已知、未知和下一步的交接卡。",
+          "en": "Write a handover card with knowns, unknowns and a next step."
+        },
+        {
+          "zh": "用自己另一天的角度試讀，不需請真人交出資料。",
+          "en": "Test-read as if you were returning another day, without requesting real people’s data."
+        }
+      ],
+      "home": {
+        "zh": "家裡轉交一件未完成的事時，我們怎樣把未知說清楚，而不是只說交給你？",
+        "en": "How can family handovers name unknowns instead of simply saying it is your job now?"
+      }
+    },
+    {
+      "day": 181,
+      "unit": 5,
+      "title": {
+        "zh": "輪流使用，不一定只看平均分鐘",
+        "en": "Taking turns is more than equal minutes"
+      },
+      "story": {
+        "zh": "小組只有一支彩筆，要在紙上地圖加標示。有人只需畫兩個小箭頭，另一人需要寫一段較長的圖例。大家原本說每人一分鐘，後來發現相同時間未必能完成不同工作。Mochi請他們先說任務需要，再商量先做短步驟、讓下一位準備文字，最後保留核對時間。這不是讓說話最大聲的人用最久，也不能默認某位同學永遠等待。使用安排要可理解、可更新，若不夠時間可縮小任務或向老師問替代物，不需要購買新工具。",
+        "en": "The team has one marker for a paper map. One student needs two small arrows while another needs a longer legend. They initially offer everyone one minute, then realise equal time may not fit different tasks. Mochi asks about task needs before agreeing to finish a short step, let the next person prepare wording and keep checking time. This is not giving the loudest person the longest turn or making someone always wait. The arrangement should be understandable and revisable. If time is insufficient, reduce the task or ask the teacher about alternatives rather than buy more equipment."
+      },
+      "concept": {
+        "zh": "公平安排要看需要、輪次和參與機會，不只看每人是否完全一樣。理由要說清，也要容許提出不同意見。",
+        "en": "Fair arrangements consider needs, turns and opportunities, not identical treatment alone. Explain reasons and allow questions."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "替共用彩筆安排一個可更新流程。",
+            "en": "Plan a revisable process for the shared marker."
+          },
+          "items": [
+            {
+              "zh": "列出各自任務和大約需要",
+              "en": "List tasks and approximate needs"
+            },
+            {
+              "zh": "商量次序、準備工作及交接",
+              "en": "Agree turns, preparation and handover"
+            },
+            {
+              "zh": "查看是否有人一直被擱置並調整",
+              "en": "Check whether anyone is repeatedly left out and adjust"
+            }
+          ],
+          "explanation": {
+            "zh": "不用量度真人工作速度或公開能力評分；這是虛構工具安排。",
+            "en": "No real-person speed measurement or ability scoring is needed; this is a fictional tool arrangement."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "等待彩筆的同學可以怎樣保留參與，而不被迫做所有雜務？",
+            "en": "How can a waiting student participate without being assigned all the extra work?"
+          },
+          "options": [
+            {
+              "zh": "先準備自己要寫的文字，輪到後使用",
+              "en": "Prepare their own wording and use it on their turn"
+            },
+            {
+              "zh": "提出自己想參與的另一小步",
+              "en": "Suggest another small step they want to contribute"
+            },
+            {
+              "zh": "如果沒有合適工作，可以等候或休息，不需假裝忙",
+              "en": "Wait or rest if no suitable task exists, without pretending to be busy"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "準備讓自己的輪次更清楚，不是永久讓位。",
+              "en": "Preparation supports their turn rather than permanent yielding."
+            },
+            {
+              "zh": "其他工作需要意願，不應自動落在等待者身上。",
+              "en": "Other work needs willingness rather than automatic assignment to the waiting person."
+            },
+            {
+              "zh": "參與不是每秒都要工作；公平仍包括之後真正可用的輪次。",
+              "en": "Participation is not constant busyness; fairness includes a real later turn."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "共用資源時，我想多問甚麼？",
+          "en": "What would I ask more when sharing resources?"
+        },
+        "options": [
+          {
+            "zh": "每個任務需要甚麼？",
+            "en": "What does each task need?"
+          },
+          {
+            "zh": "有誰一直等不到？",
+            "en": "Who repeatedly misses a turn?"
+          },
+          {
+            "zh": "怎樣更新安排？",
+            "en": "How can the arrangement change?"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一支虛構工具和三張不同任務卡。",
+          "en": "Draw one fictional tool and three different task cards."
+        },
+        {
+          "zh": "安排輪次並寫出理由，不用真實計時。",
+          "en": "Plan turns with reasons and no real timer."
+        },
+        {
+          "zh": "加一條當需要改變時可重新商量的規則。",
+          "en": "Add a rule for renegotiating when needs change."
+        }
+      ],
+      "home": {
+        "zh": "家人共用物品時，我們如何說清需要，也避免同一個人總是等待？",
+        "en": "How can shared household items reflect needs without the same person always waiting?"
+      }
+    },
+    {
+      "day": 182,
+      "unit": 5,
+      "title": {
+        "zh": "不要只問好不好，問哪裡卡住",
+        "en": "Ask where it gets stuck, not only whether it is good"
+      },
+      "story": {
+        "zh": "紙上迷宮設計完成後，家朗問同學「好不好玩」，大家都說不錯，他便以為說明已經清楚。試走時卻有人不知道箭頭能否逆向。Sunny請他改問：「你在哪一步不確定？」「哪句說明讓你知道下一步？」這些問題幫助找出設計需要，而不是測試使用者聰不聰明。家朗可以讓人選擇不試，也不必記下姓名或私人背景。收集到的少量回饋只代表這次試讀，不保證所有人都一樣；修改後仍可再用紙上角色檢查。",
+        "en": "After making a paper maze, Ka Long asks whether people like it. They say it is nice, so he assumes the instructions are clear. A trial reveals uncertainty about whether arrows can be followed backwards. Sunny suggests asking which step felt unclear and which sentence explained the next action. These questions investigate the design rather than users’ intelligence. Participation can be declined, and names or private backgrounds need not be recorded. A small amount of feedback describes this test, not every person. After revision, fictional paper characters can be used to check again."
+      },
+      "concept": {
+        "zh": "有用回饋聚焦具體使用情境，避免只靠稱讚或責怪使用者。測試須自願、少收資料並承認樣本限制。",
+        "en": "Useful feedback concerns specific use rather than praise alone or blaming users. Testing should be voluntary, minimise data and acknowledge limited examples."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪個問題能幫忙改清楚迷宮說明？",
+            "en": "Which question could help clarify the maze instructions?"
+          },
+          "options": [
+            {
+              "zh": "哪一步讓你不知道下一步怎樣做？",
+              "en": "At which step were you unsure what to do next?"
+            },
+            {
+              "zh": "你從哪句說明知道箭頭的規則？",
+              "en": "Which sentence explained the arrow rule?"
+            },
+            {
+              "zh": "如果不想試，可以只看草圖並說明是否有疑問",
+              "en": "If you prefer not to try, you may look at the sketch and note a question"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "聚焦卡住點，避免把錯誤全歸到人身上。",
+              "en": "Focus on the sticking point rather than blame the person."
+            },
+            {
+              "zh": "詢問資訊如何被找到，比只問是否喜歡更具體。",
+              "en": "Ask how information was found rather than only whether it was liked."
+            },
+            {
+              "zh": "提供退出和替代，不以必須幫忙作同儕壓力。",
+              "en": "Offer refusal and alternatives without pressure to help."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "替虛構迷宮做一輪小改進。",
+            "en": "Make one small improvement to the fictional maze."
+          },
+          "items": [
+            {
+              "zh": "提出一個具體使用問題",
+              "en": "Ask one specific use question"
+            },
+            {
+              "zh": "記下不具名的設計線索，不評人",
+              "en": "Record an unnamed design clue without judging a person"
+            },
+            {
+              "zh": "修改一處說明，再檢查是否更清楚",
+              "en": "Revise one instruction and check its clarity"
+            }
+          ],
+          "explanation": {
+            "zh": "可完全使用虛構回饋卡，不需要招募真實同學或保存訪談。",
+            "en": "Fictional feedback cards are enough; no real classmates or interview storage are required."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "請人看作品時，我想多問甚麼？",
+          "en": "What would I ask more when seeking feedback?"
+        },
+        "options": [
+          {
+            "zh": "哪一步不清楚",
+            "en": "Which step is unclear"
+          },
+          {
+            "zh": "哪項資訊有幫助",
+            "en": "Which information helps"
+          },
+          {
+            "zh": "回饋仍有甚麼限制",
+            "en": "What limits the feedback has"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一個小迷宮，故意留一句模糊說明。",
+          "en": "Draw a small maze with one deliberately unclear instruction."
+        },
+        {
+          "zh": "替虛構使用者寫一個具體疑問。",
+          "en": "Write a specific question from a fictional user."
+        },
+        {
+          "zh": "修改說明，不寫誰答得最好或最差。",
+          "en": "Revise the instruction without ranking users."
+        }
+      ],
+      "home": {
+        "zh": "家人試用新安排時，我們能否問哪一步難用，而不只問誰有沒有做好？",
+        "en": "When trying a new household arrangement, can we ask which step is difficult rather than who performed well?"
+      }
+    },
+    {
+      "day": 183,
+      "unit": 5,
+      "title": {
+        "zh": "一次改一個地方，才看得清線索",
+        "en": "Change one thing to see the clue more clearly"
+      },
+      "story": {
+        "zh": "紙橋第二次撐得更久，小組立即說一定是多貼膠紙的功勞。糯米看看兩次照片，發現橋面也變短，支點也靠近了。三個地方同時改動，這次不能知道哪一項最有幫助。老師提供相同的安全紙材料和輕紙片，讓小組在桌面做示範，不用重物。大家先固定橋長和支點，只比較一項摺法，再記錄結果和不確定。若材料不足，也可以在紙上計劃而不測試。小組不是要證明誰最聰明，而是讓下一次決定有較清楚的根據。",
+        "en": "The second paper bridge lasts longer, and the group immediately credits extra tape. Mochi compares the two photographs: the bridge is also shorter and its supports are closer. With three changes together, this trial cannot show which helped most. The teacher provides safe paper materials and light paper pieces for a tabletop demonstration, not heavy weights. The group keeps bridge length and supports the same, compares one fold and records both the result and uncertainty. If materials are limited, planning on paper is enough. Their aim is not to prove who is cleverest, but to give the next decision a clearer basis."
+      },
+      "concept": {
+        "zh": "比較時盡量保留相同條件，只改一項；一次結果是線索，不是保證。",
+        "en": "Keep conditions comparable and vary one feature where practical. One result is a clue, not a guarantee."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "安排一個紙上比較計劃。",
+            "en": "Arrange a paper-based comparison plan."
+          },
+          "items": [
+            {
+              "zh": "選一項想比較的摺法",
+              "en": "Choose one fold to compare"
+            },
+            {
+              "zh": "列出保持相同的材料、橋長和支點",
+              "en": "List materials, length and supports to keep the same"
+            },
+            {
+              "zh": "記錄觀察及仍可能影響的因素",
+              "en": "Record observations and factors that may still matter"
+            }
+          ],
+          "explanation": {
+            "zh": "實作需老師安排安全材料；也可只設計，不必測試或使用重物。",
+            "en": "Any practical trial needs teacher-approved safe materials; planning alone is valid, with no heavy weights."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "兩次同時改了三個地方，如何描述結果？",
+            "en": "Three features changed between trials. How should the result be described?"
+          },
+          "options": [
+            {
+              "zh": "新組合這次較穩，還不知道哪項造成差異",
+              "en": "The new combination was steadier this time; the cause is uncertain"
+            },
+            {
+              "zh": "一定是膠紙，其他不用管",
+              "en": "It must be the tape; ignore everything else"
+            },
+            {
+              "zh": "條件不同，先留下限制再設計下一次比較",
+              "en": "Conditions differed; note the limit before planning another comparison"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "保留觀察，也保留未能判斷的部分。",
+              "en": "Keep both the observation and what cannot yet be inferred."
+            },
+            {
+              "zh": "同時改動使原因不清楚，不宜只選自己喜歡的解釋。",
+              "en": "Multiple changes obscure the cause; do not simply choose a favourite explanation."
+            },
+            {
+              "zh": "指出限制是幫助小組，而不是否定所有努力。",
+              "en": "Naming a limit helps the group rather than dismissing all its effort."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "比較方案時，我想先留意甚麼？",
+          "en": "What would I notice when comparing plans?"
+        },
+        "options": [
+          {
+            "zh": "改了哪一項",
+            "en": "Which feature changed"
+          },
+          {
+            "zh": "哪些條件不同",
+            "en": "Which conditions differed"
+          },
+          {
+            "zh": "結論有多大把握",
+            "en": "How certain the conclusion is"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫兩座只在一項設計不同的紙橋。",
+          "en": "Draw two paper bridges differing in one feature."
+        },
+        {
+          "zh": "用圈圈標示相同條件。",
+          "en": "Circle the shared conditions."
+        },
+        {
+          "zh": "寫一個結果仍不能回答的問題。",
+          "en": "Write one question the result would not answer."
+        }
+      ],
+      "home": {
+        "zh": "嘗試新方法後，怎樣分開「這次有不同」和「已知道原因」？",
+        "en": "After trying a new method, how can we separate a difference from knowing its cause?"
+      }
+    },
+    {
+      "day": 184,
+      "unit": 5,
+      "title": {
+        "zh": "修補、重用或換方法，先看限制",
+        "en": "Repair, reuse or change method: check the limits"
+      },
+      "story": {
+        "zh": "攤位的紙製分類盒塌了，小組有人想立即買新盒，有人堅持任何東西都應修好。陽陽把盒子放在桌上，發現只是紙隔板歪了，但原本借來的工具不能自行拆開。大家分清哪些是自己的安全紙材料，哪些需要物主和老師同意。距離展示只剩一節課，他們可用現有紙片試一個簡單隔板，也可把物品改成平放展示。修補不一定總是最好，購買也不是唯一出路；可用時間、使用目的、安全和許可來比較。沒有人需要冒險操作工具來證明節省。",
+        "en": "A paper sorting box for the stall collapses. One teammate wants to buy another immediately; another insists everything must be repaired. Sunny inspects the box on the table: its paper divider is bent, but a borrowed tool nearby must not be dismantled. The group separates their own safe paper materials from items requiring the owner’s and teacher’s permission. Only one lesson remains before the display. They could try a simple divider from existing paper or lay the items flat instead. Repair is not always best, and buying is not the only option. Time, purpose, safety and permission guide the comparison; nobody needs to risk using tools to prove thrift."
+      },
+      "concept": {
+        "zh": "解難可比較修補、重用和改變形式；先守安全與許可，再考慮資源和用途。",
+        "en": "Compare repair, reuse and a different format. Safety and permission come before resource and purpose trade-offs."
+      },
+      "games": [
+        {
+          "type": "pick",
+          "question": {
+            "zh": "安全與許可已確認後，先選兩個比較角度。",
+            "en": "After safety and permission are confirmed, choose two comparison angles."
+          },
+          "choose": 2,
+          "options": [
+            {
+              "zh": "今天可用多少時間",
+              "en": "Time available today"
+            },
+            {
+              "zh": "展示必須做到甚麼",
+              "en": "What the display must achieve"
+            },
+            {
+              "zh": "現有紙材料能否重用",
+              "en": "Whether existing paper can be reused"
+            },
+            {
+              "zh": "結束後是否容易收拾保存",
+              "en": "Ease of clearing and storing afterwards"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "時間少可縮小做法，不必用危險捷徑。",
+              "en": "Limited time can mean a smaller plan, not an unsafe shortcut."
+            },
+            {
+              "zh": "如果平放也能分類，就未必需要原來的盒形。",
+              "en": "If flat sorting serves the purpose, the original box shape may be unnecessary."
+            },
+            {
+              "zh": "重用須合適和獲准，不取走他人物品。",
+              "en": "Reuse must be suitable and permitted, not taking someone’s belongings."
+            },
+            {
+              "zh": "後續整理也是使用成本，不只看完成的一刻。",
+              "en": "Later tidying is part of the effort, not only the moment of completion."
+            }
+          ],
+          "explanation": {
+            "zh": "選兩項只是開始比較；安全、物主同意和必要成人協助一直必須遵守。",
+            "en": "Two angles start a comparison. Safety, owner consent and necessary adult support always remain required."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "借來的工具似乎有問題，應怎樣處理？",
+            "en": "A borrowed tool seems faulty. What should happen?"
+          },
+          "options": [
+            {
+              "zh": "停止使用，告知物主或老師",
+              "en": "Stop using it and tell its owner or teacher"
+            },
+            {
+              "zh": "為趕時間自行拆開",
+              "en": "Dismantle it to save time"
+            },
+            {
+              "zh": "改用不需該工具的紙上計劃，等成人處理",
+              "en": "Use a tool-free paper plan while an adult handles it"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "報告問題比逞強維修更負責任。",
+              "en": "Reporting the issue is more responsible than attempting an unauthorised repair."
+            },
+            {
+              "zh": "趕時間不取消安全和許可，不自行拆工具。",
+              "en": "A deadline does not remove safety and permission requirements; do not dismantle it."
+            },
+            {
+              "zh": "任務可改形式，不必讓工具問題變成冒險。",
+              "en": "The task format can change without turning a tool problem into a risk."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "資源出問題時，我想先問甚麼？",
+          "en": "What would I ask when a resource fails?"
+        },
+        "options": [
+          {
+            "zh": "必要用途是甚麼",
+            "en": "What purpose is essential"
+          },
+          {
+            "zh": "哪些方法安全且獲准",
+            "en": "Which methods are safe and permitted"
+          },
+          {
+            "zh": "有沒有更簡單形式",
+            "en": "Whether a simpler format works"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "在紙上畫塌下的虛構盒子，不操作工具。",
+          "en": "Draw a fictional collapsed box; do not use tools."
+        },
+        {
+          "zh": "畫一個修紙隔板和一個平放方案。",
+          "en": "Draw a paper-divider idea and a flat-display idea."
+        },
+        {
+          "zh": "選兩個角度比較，另圈出不可省略的安全要求。",
+          "en": "Compare two angles and separately circle non-negotiable safety requirements."
+        }
+      ],
+      "home": {
+        "zh": "家中物品出問題時，我們如何示範先問用途和安全，而不是要求孩子自行修理？",
+        "en": "When something at home fails, how can we model checking purpose and safety without asking children to repair it themselves?"
+      }
+    },
+    {
+      "day": 185,
+      "unit": 5,
+      "title": {
+        "zh": "後備計劃也需要啟動條件",
+        "en": "A backup plan needs a trigger"
+      },
+      "story": {
+        "zh": "班級原定在有蓋操場做紙風車展示，老師提醒可能有強風，要按學校安全安排決定。小組準備了室內圖片展示，卻沒說誰通知、何時轉換。到出發前，有人搬材料，有人仍在等消息。糯米把後備計劃補成三句：由老師確認安全安排、組長把同一消息告知全組、大家按指示改用室內圖片。學生不需要自己判斷天氣危險程度，也不因想完成作品而繞過指示。後備不只是另一個好主意，還要知道何時由誰啟動，以及如何讓所有人收到同一版本。",
+        "en": "The class plans a paper-windmill display in a covered playground. The teacher warns that strong wind may require a change under school safety arrangements. The group prepares an indoor picture display but never agrees who will notify everyone or when to switch. Before departure, some students move materials while others wait for news. Mochi adds three parts: the teacher confirms the safe arrangement, the group coordinator shares the same message, and everyone follows instructions for the indoor version. Students do not need to judge dangerous weather themselves or bypass guidance to finish a project. A backup is more than another idea; it needs an authorised trigger and a shared update."
+      },
+      "concept": {
+        "zh": "後備方案要有啟動條件、負責通知的人和清楚下一步；安全決定由負責成人處理。",
+        "en": "A backup needs a trigger, a communicator and a clear next step. Responsible adults handle safety decisions."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把後備計劃的三部分連起來。",
+            "en": "Connect the three parts of the backup plan."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "老師確認需改用室內",
+                "en": "Teacher confirms the indoor version is needed"
+              },
+              "right": {
+                "zh": "啟動條件",
+                "en": "Trigger"
+              }
+            },
+            {
+              "left": {
+                "zh": "組長傳達老師已確認的同一訊息",
+                "en": "Coordinator shares the teacher’s confirmed message"
+              },
+              "right": {
+                "zh": "通知責任",
+                "en": "Communication responsibility"
+              }
+            },
+            {
+              "left": {
+                "zh": "按指示改用室內圖片展示",
+                "en": "Follow instructions for an indoor picture display"
+              },
+              "right": {
+                "zh": "下一步",
+                "en": "Next step"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "同學不需自行監測或測試危險天氣；成人指示優先。",
+            "en": "Students need not monitor or test hazardous weather themselves; adult instructions take priority."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "兩位組員收到不同版本時，應先做甚麼？",
+            "en": "Two members receive different versions. What should happen first?"
+          },
+          "options": [
+            {
+              "zh": "向負責老師確認，再統一傳達",
+              "en": "Check with the responsible teacher, then share one update"
+            },
+            {
+              "zh": "誰說得最大聲就跟誰",
+              "en": "Follow whoever speaks loudest"
+            },
+            {
+              "zh": "暫停搬動材料，等待清楚且安全的指示",
+              "en": "Pause moving materials until instructions are clear and safe"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "回到已指定的來源，不靠猜測或人氣。",
+              "en": "Return to the agreed source rather than guesswork or popularity."
+            },
+            {
+              "zh": "音量不是可靠性，可能令小組分散。",
+              "en": "Volume is not reliability and may split the group."
+            },
+            {
+              "zh": "不清楚時可先保留安全，不用趕着完成來證明合作。",
+              "en": "Uncertainty can justify preserving safety rather than rushing to prove cooperation."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "做後備計劃時，我想補上哪部分？",
+          "en": "Which part would I add to a backup plan?"
+        },
+        "options": [
+          {
+            "zh": "何時啟動",
+            "en": "When it begins"
+          },
+          {
+            "zh": "誰確認和通知",
+            "en": "Who confirms and communicates"
+          },
+          {
+            "zh": "收到消息後做甚麼",
+            "en": "What happens after the message"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "為虛構展示畫原方案和室內方案。",
+          "en": "Draw an original and indoor plan for a fictional display."
+        },
+        {
+          "zh": "填上負責成人確認、通知者和下一步。",
+          "en": "Add adult confirmation, communicator and next step."
+        },
+        {
+          "zh": "用紙上訊息測試是否清楚，不做真實天氣實驗。",
+          "en": "Check a paper message for clarity; do not conduct a real weather trial."
+        }
+      ],
+      "home": {
+        "zh": "家庭行程改變時，怎樣讓每人知道誰確認、誰通知，而不是各自猜測？",
+        "en": "When family plans change, how can everyone know who confirms and who communicates instead of guessing separately?"
+      }
+    },
+    {
+      "day": 186,
+      "unit": 5,
+      "title": {
+        "zh": "把決定理由留給下一位接手的人",
+        "en": "Leave the reason for the next person"
+      },
+      "story": {
+        "zh": "小組決定把攤位的報名表改成大字版。第二天，另一位同學以為只是排版隨意，改回小字，好放更多內容。大家開始爭論誰亂改。糯米請他們看看交接紙，只有「改大字」三個字，沒記下試讀者看不清楚的原因。小組於是加上：觀察到甚麼、暫時決定甚麼、還要確認甚麼。他們只記錄作品問題，不寫試讀者名字或個人需要。新同學也可提出更好的排版，只要保留原來要解決的問題。留下理由不是禁止改變，而是讓修改有根據。",
+        "en": "The group changes a stall sign-up sheet to larger text. The next day, another student switches back to small text to fit more content, assuming the earlier choice was arbitrary. Arguments begin about who changed it carelessly. Mochi checks the handover note: it says only “make text larger”, not that a trial reader struggled to see it. The group adds what was observed, what was provisionally decided and what still needs checking. They record the design issue without the reader’s name or personal needs. A new teammate can still propose a better layout while preserving the problem to solve. Recording a reason supports informed change rather than forbidding change."
+      },
+      "concept": {
+        "zh": "交接保留觀察、決定和未知，避免只留下命令；只記必要的任務資訊，不記私人資料。",
+        "en": "Handover should preserve observation, decision and uncertainty, not only an instruction. Record necessary task information, not private data."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "整理一張有理由的決定卡。",
+            "en": "Organise a decision card with a reason."
+          },
+          "items": [
+            {
+              "zh": "寫看見的作品問題，不點名試讀者",
+              "en": "Describe the design issue without naming the trial reader"
+            },
+            {
+              "zh": "寫暫時方案及它要解決的問題",
+              "en": "Write the provisional plan and the problem it addresses"
+            },
+            {
+              "zh": "列待確認事項與下次檢查方式",
+              "en": "List unknowns and how to check next time"
+            }
+          ],
+          "explanation": {
+            "zh": "短句已足夠，不用收集使用者資料來使紀錄看起來專業。",
+            "en": "Short notes are enough; do not collect user data to make the record look professional."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "接手同學提出不同排版，原組員可怎樣？",
+            "en": "A new teammate suggests another layout. How could the group respond?"
+          },
+          "options": [
+            {
+              "zh": "說明可讀性問題，再比較新方案",
+              "en": "Explain the readability issue and compare the new plan"
+            },
+            {
+              "zh": "因為之前已決定，所以永遠不能改",
+              "en": "Forbid changes forever because a decision was made"
+            },
+            {
+              "zh": "請新方案同樣檢查字是否易讀",
+              "en": "Check whether the proposed layout remains readable"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "分享原因讓不同方案在同一問題上比較。",
+              "en": "Sharing the reason lets options be compared against the same problem."
+            },
+            {
+              "zh": "決定卡是記憶工具，不是禁止學習的命令。",
+              "en": "A decision card is a memory tool, not a ban on learning."
+            },
+            {
+              "zh": "保留目的而不是守住某個人的做法。",
+              "en": "Preserve the purpose rather than one person’s preferred method."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "交接時，我想補上哪種資訊？",
+          "en": "What would I add to a handover?"
+        },
+        "options": [
+          {
+            "zh": "為甚麼這樣做",
+            "en": "Why it was done"
+          },
+          {
+            "zh": "還不知道甚麼",
+            "en": "What remains unknown"
+          },
+          {
+            "zh": "怎樣檢查新方案",
+            "en": "How to check a new option"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫一張虛構作品的三行決定卡。",
+          "en": "Write a three-line decision card for a fictional design."
+        },
+        {
+          "zh": "刪去不需要的真人名稱和資料。",
+          "en": "Remove unnecessary real names and information."
+        },
+        {
+          "zh": "提出另一方案，檢查是否仍回應原問題。",
+          "en": "Propose another plan and check whether it still addresses the issue."
+        }
+      ],
+      "home": {
+        "zh": "家庭分工交接時，能否說明原因和未完成處，而不只留一句「照做」？",
+        "en": "In family handovers, could we explain the reason and unfinished part rather than only say “do this”?"
+      }
+    },
+    {
+      "day": 187,
+      "unit": 5,
+      "title": {
+        "zh": "票數以外，還有不能忽略的需要",
+        "en": "Some needs still matter after a vote"
+      },
+      "story": {
+        "zh": "小組投票選攤位的字體，四人喜歡細花字，一人說看不清楚。有人認為少數服從多數就不用再談。陽陽請大家把問題分開：風格偏好可以投票，但讓人讀到活動內容是基本用途。小組可以保留花字作裝飾，主要指示用清楚字體，再用虛構樣本檢查。提出困難的人不需要交代診斷，也不需獨自說服所有人。票數能幫助選擇，不能自動證明方案公平、安全或適合所有使用者；必要時可請老師協助檢查重要條件。",
+        "en": "The group votes on lettering for a stall. Four prefer small decorative script, while one person cannot read it clearly. Someone says the minority should simply accept the result. Sunny separates the issues: style preferences can be voted on, but readable activity information is a basic purpose. The group can keep decorative lettering in an illustration and use clear text for instructions, then check a fictional sample. The person raising the difficulty need not disclose a diagnosis or persuade everyone alone. Votes can help choose, but do not automatically establish fairness, safety or usability for everyone. A teacher can help check essential conditions when needed."
+      },
+      "concept": {
+        "zh": "投票適合部分偏好，不取代安全、尊重和可使用性；少數提出的障礙仍值得處理。",
+        "en": "Voting can resolve some preferences but cannot replace safety, respect or usability. A barrier raised by fewer people still matters."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "怎樣回應看不清楚的意見？",
+            "en": "How could the group respond to the readability concern?"
+          },
+          "options": [
+            {
+              "zh": "保留裝飾風格，讓主要指示清楚易讀",
+              "en": "Keep decorative style while making main instructions readable"
+            },
+            {
+              "zh": "人少就不用理會",
+              "en": "Ignore it because fewer people raised it"
+            },
+            {
+              "zh": "請老師一起看用途和可用的調整",
+              "en": "Ask the teacher to review the purpose and possible adjustments"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "把偏好與必要用途分開，可找兼顧方案。",
+              "en": "Separating preference from essential use can create a workable combination."
+            },
+            {
+              "zh": "障礙不是靠票數決定是否存在。",
+              "en": "A barrier does not exist or disappear according to vote count."
+            },
+            {
+              "zh": "求助不等於偏幫，而是檢查方案是否能使用。",
+              "en": "Support is not automatically favouritism; it checks usability."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "哪種問題適合哪種檢查？",
+            "en": "Match an issue with an appropriate check."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "裝飾用星形還是圓形",
+                "en": "Stars or circles for decoration"
+              },
+              "right": {
+                "zh": "可商量或投票的偏好",
+                "en": "A preference for discussion or voting"
+              }
+            },
+            {
+              "left": {
+                "zh": "主要文字能否看清",
+                "en": "Whether main text is readable"
+              },
+              "right": {
+                "zh": "用途和可使用性",
+                "en": "Purpose and usability"
+              }
+            },
+            {
+              "left": {
+                "zh": "通道是否安全",
+                "en": "Whether the passage is safe"
+              },
+              "right": {
+                "zh": "由負責成人確認的要求",
+                "en": "A requirement for responsible-adult confirmation"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "這是紙上設計課，不用真人證明身體狀況或實測危險通道。",
+            "en": "This is a paper design activity; no one must prove a condition or test an unsafe passage."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "小組投票後，我想再問哪句？",
+          "en": "What would I ask after a vote?"
+        },
+        "options": [
+          {
+            "zh": "有沒有被忽略的使用障礙",
+            "en": "Was a usability barrier overlooked?"
+          },
+          {
+            "zh": "哪些是不能省略的要求",
+            "en": "Which requirements remain essential?"
+          },
+          {
+            "zh": "是否可結合不同方案",
+            "en": "Can parts of different plans be combined?"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一張虛構攤位告示，分出裝飾和指示。",
+          "en": "Draw a fictional stall sign with decoration and instructions."
+        },
+        {
+          "zh": "指出一項可投票偏好和一項必要要求。",
+          "en": "Name one votable preference and one essential requirement."
+        },
+        {
+          "zh": "改一處讓內容較易使用，不收集真人資料。",
+          "en": "Change one feature to improve usability without collecting personal data."
+        }
+      ],
+      "home": {
+        "zh": "家中少數人的需要如何被聽見，而不只用最多人同意作答案？",
+        "en": "How can a less common family need be heard instead of using majority agreement as the whole answer?"
+      }
+    },
+    {
+      "day": 188,
+      "unit": 5,
+      "title": {
+        "zh": "讓第一次使用的人找得到下一步",
+        "en": "Help a first-time user find the next step"
+      },
+      "story": {
+        "zh": "小組做完桌上迷宮指示，自己玩得很順利，以為任何人都會明白。新來的同學卻不知道起點在哪，也以為星形是終點。糯米請小組不要說「這麼簡單都不懂」，而是記錄指示缺了甚麼。小組在紙上加起點、一步示例和圖例，再請願意的同伴看虛構版本，也可由老師代看，不收姓名或評分使用者。陽陽提醒，熟悉設計的人容易補上腦中已有資訊。測試不是考別人懂不懂，而是找作品在哪一步沒有給足線索。",
+        "en": "The group’s tabletop maze instructions work smoothly for their creators, who assume everyone will understand. A newcomer cannot find the start and thinks the star marks the finish. Mochi asks the group to note missing guidance rather than say the task is obvious. They add a start label, one example move and a symbol key on paper. A willing companion or the teacher can review the fictional version, with no names collected or scores for the user. Sunny notes that creators often fill gaps with information already in their heads. Testing is not an exam of another person’s understanding; it finds where the design lacks a clue."
+      },
+      "concept": {
+        "zh": "熟悉者的理解不能代表首次使用者；先檢查作品線索，不把卡住歸咎於人。",
+        "en": "Creators’ understanding does not represent first-time users. Check the design’s clues before blaming the person."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "哪個新增線索處理哪個問題？",
+            "en": "Match each added clue with the problem it addresses."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "清楚的起點標記",
+                "en": "A clear start marker"
+              },
+              "right": {
+                "zh": "不知道由哪裏開始",
+                "en": "Does not know where to begin"
+              }
+            },
+            {
+              "left": {
+                "zh": "星形和箭嘴的圖例",
+                "en": "A key for stars and arrows"
+              },
+              "right": {
+                "zh": "不清楚符號意思",
+                "en": "Does not know what symbols mean"
+              }
+            },
+            {
+              "left": {
+                "zh": "示範一個移動步驟",
+                "en": "One example move"
+              },
+              "right": {
+                "zh": "不知道指示怎樣使用",
+                "en": "Does not know how to apply the instruction"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "有了線索仍可再檢查，不保證一次修改便適合所有人。",
+            "en": "Check again after adding clues; one revision is not guaranteed to suit everyone."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "同伴看不懂時，小組如何收集有用回饋？",
+            "en": "When a companion is confused, how could the group gather useful feedback?"
+          },
+          "options": [
+            {
+              "zh": "問哪一步找不到資訊，不問對方有多聰明",
+              "en": "Ask where information is missing, not how clever the person is"
+            },
+            {
+              "zh": "記錄作品上的位置，不記私人身份",
+              "en": "Record the location in the design, not personal identity"
+            },
+            {
+              "zh": "要求對方繼續直到答對才准停",
+              "en": "Require the person to continue until correct before stopping"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "把焦點放在可修改的指示。",
+              "en": "Focus on instructions that can be changed."
+            },
+            {
+              "zh": "只保留改作品所需資訊，減少不必要資料。",
+              "en": "Keep only what is needed to improve the work, reducing unnecessary data."
+            },
+            {
+              "zh": "參與應自願並可停止；卡住是作品線索，不是人的考試。",
+              "en": "Participation is voluntary and may stop; confusion is a design clue, not a personal exam."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "展示作品前，我想多查哪一點？",
+          "en": "What would I check before showing a design?"
+        },
+        "options": [
+          {
+            "zh": "起點是否清楚",
+            "en": "Whether the start is clear"
+          },
+          {
+            "zh": "符號是否有說明",
+            "en": "Whether symbols are explained"
+          },
+          {
+            "zh": "首次使用者是否有例子",
+            "en": "Whether a first-time user has an example"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一張三格紙上迷宮和一個起點。",
+          "en": "Draw a three-cell paper maze and a start."
+        },
+        {
+          "zh": "加一個符號圖例和示例步驟。",
+          "en": "Add a symbol key and example move."
+        },
+        {
+          "zh": "自行用另一角色角度找缺漏，不必找真人測試。",
+          "en": "Look for gaps from another character’s perspective; real participants are unnecessary."
+        }
+      ],
+      "home": {
+        "zh": "孩子不明白指示時，我們能否檢查起點和示例，而不只重複原句？",
+        "en": "When a child misses instructions, could we check the starting point and example rather than repeat the same words?"
+      }
+    },
+    {
+      "day": 189,
+      "unit": 5,
+      "title": {
+        "zh": "先完成必要用途，再考慮加功能",
+        "en": "Meet the essential purpose before adding features"
+      },
+      "story": {
+        "zh": "紙上尋寶活動快要展示，小組仍想加聲效、彩帶和更多關卡。基本指示卻未寫完，首次使用的人不知道在哪領卡。陽陽請大家把每個點子放到兩個籃：沒有它便難以參與的必要項目，或可以稍後再加的豐富項目。領卡指示和清楚規則要先處理，彩帶可保留在下次點子頁。糯米提醒，簡單不等於敷衍；如果時間不足，可以縮小活動範圍並請老師確認，而不是省掉安全或尊重要求。好的計劃也包括知道這次不做甚麼。",
+        "en": "The paper treasure-hunt display is nearly due, but the group keeps adding ideas for sounds, ribbons and more stages. Basic instructions are unfinished, and newcomers do not know where to collect cards. Sunny sorts ideas into essentials needed for participation and extras that can wait. Card-collection guidance and clear rules come first; ribbons can stay on a future-ideas page. Mochi notes that simple need not mean careless. If time is insufficient, reduce the scope and confirm arrangements with the teacher rather than remove safety or respect requirements. A useful plan also makes clear what will not be included this time."
+      },
+      "concept": {
+        "zh": "區分必要用途和可選豐富項目；縮小範圍可以負責任，安全和尊重不能列為可刪裝飾。",
+        "en": "Separate essential use from optional enrichment. Reducing scope can be responsible; safety and respect are not removable decorations."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把尋寶活動項目分類。",
+            "en": "Classify treasure-hunt items."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "清楚領卡位置",
+                "en": "Clear card-collection point"
+              },
+              "right": {
+                "zh": "參與所需資訊",
+                "en": "Information needed to participate"
+              }
+            },
+            {
+              "left": {
+                "zh": "額外彩帶裝飾",
+                "en": "Extra ribbon decorations"
+              },
+              "right": {
+                "zh": "可稍後考慮的豐富項目",
+                "en": "Optional enrichment for later"
+              }
+            },
+            {
+              "left": {
+                "zh": "老師確認活動範圍安全",
+                "en": "Teacher confirms a safe activity area"
+              },
+              "right": {
+                "zh": "不能省略的要求",
+                "en": "A requirement that cannot be dropped"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "必要項目取決於用途，不是某個人的喜好；可請老師協助確認。",
+            "en": "Essentials follow the purpose, not one person’s preference; ask a teacher to help confirm."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "還有很多點子但時間不足，小組可以怎樣？",
+            "en": "With many ideas and little time, what could the group do?"
+          },
+          "options": [
+            {
+              "zh": "先完成可清楚參與的小版本，其餘列下次",
+              "en": "Finish a small usable version and keep other ideas for later"
+            },
+            {
+              "zh": "省掉安全確認以便加裝飾",
+              "en": "Skip safety confirmation to add decoration"
+            },
+            {
+              "zh": "向老師說明範圍，商量縮小展示",
+              "en": "Explain the scope and discuss a smaller display with the teacher"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "留下點子不等於否定它，也能把當前用途做完整。",
+              "en": "Parking an idea does not reject it and can keep the current purpose complete."
+            },
+            {
+              "zh": "安全不是時間緊時可交換的項目。",
+              "en": "Safety is not a trade-off to remove under time pressure."
+            },
+            {
+              "zh": "清楚改範圍比暗中省略必要部分更負責任。",
+              "en": "A clear scope change is more responsible than silently omitting essentials."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "點子太多時，我想先分清甚麼？",
+          "en": "What would I distinguish when there are too many ideas?"
+        },
+        "options": [
+          {
+            "zh": "必要用途",
+            "en": "Essential purpose"
+          },
+          {
+            "zh": "稍後可加的點子",
+            "en": "Ideas for later"
+          },
+          {
+            "zh": "不可省的要求",
+            "en": "Non-negotiable requirements"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一個三項目虛構活動計劃。",
+          "en": "Draw a three-item fictional activity plan."
+        },
+        {
+          "zh": "圈出必要資訊，把一項裝飾移到稍後頁。",
+          "en": "Circle essential information and move one decoration to a later page."
+        },
+        {
+          "zh": "寫一句向老師說明縮小範圍的話。",
+          "en": "Write a sentence explaining the smaller scope to a teacher."
+        }
+      ],
+      "home": {
+        "zh": "家庭計劃趕不及時，怎樣選必要用途，而不把安全和休息全拿走？",
+        "en": "When family plans run short of time, how can we prioritise essential purpose without removing safety and rest?"
+      }
+    },
+    {
+      "day": 190,
+      "unit": 5,
+      "title": {
+        "zh": "任務後回顧：留下、調整、待問",
+        "en": "After the task: keep, change and ask"
+      },
+      "story": {
+        "zh": "班級桌上尋寶結束，有些提示很清楚，一個收卡盒卻放得太遠。小組回顧時，有人只想說很好，有人開始找誰放錯。糯米把桌上擺三張卡：留下有用做法、調整一個可改地方、記下一個還不知道的問題。大家留下大字規則卡，提出把收卡位置和領卡位置放在同一張圖，並想知道新使用者是否真的能找到它。不需要指名責怪，也不用把所有事說成成功。回顧讓下次有較好的起點，不是把人或整次活動打成一個總分。",
+        "en": "After a tabletop treasure hunt, several clues worked well but the return box was too far away. In the review, one member wants to call everything excellent while another looks for someone to blame. Mochi lays out three cards: keep a useful method, adjust one changeable feature and record a question still open. The group keeps the large-text rules, proposes showing collection and return points on one map, and wonders whether first-time users can locate them. Nobody needs naming and blaming, nor must every detail be called successful. Review creates a better starting point, not one total score for people or the entire event."
+      },
+      "concept": {
+        "zh": "回顧可同時承認有效和未有效部分；用可改行動和待查問題取代總評分與責怪。",
+        "en": "Review can recognise both useful and unhelpful parts. Replace total scores and blame with changeable actions and open questions."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把回顧卡放到對應位置。",
+            "en": "Place review cards in the appropriate category."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "大字規則較易看",
+                "en": "Large-text rules were easier to read"
+              },
+              "right": {
+                "zh": "留下的做法",
+                "en": "A method to keep"
+              }
+            },
+            {
+              "left": {
+                "zh": "把收卡位置加入同一張圖",
+                "en": "Add the return point to the same map"
+              },
+              "right": {
+                "zh": "可調整的設計",
+                "en": "A design to adjust"
+              }
+            },
+            {
+              "left": {
+                "zh": "新使用者會找到嗎？",
+                "en": "Will a first-time user find it?"
+              },
+              "right": {
+                "zh": "仍要查問",
+                "en": "A question to check"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "只用故事的觀察，不編造滿意比例或替真人評能力。",
+            "en": "Use story observations only; do not invent satisfaction percentages or rate real abilities."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "回顧中有人說「全是阿明的錯」，可如何重整？",
+            "en": "Someone blames all problems on Ming. How could the review be reframed?"
+          },
+          "options": [
+            {
+              "zh": "先說哪個位置造成甚麼困難，再看怎樣調整",
+              "en": "Name the location and difficulty, then examine an adjustment"
+            },
+            {
+              "zh": "同意後繼續把一切問題算給他",
+              "en": "Agree and attribute every problem to him"
+            },
+            {
+              "zh": "若涉及明確傷害行為，交由老師處理，不用小組圍攻",
+              "en": "If harmful behaviour occurred, involve the teacher rather than a group attack"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "聚焦可見問題不表示取消責任，而是令改進可操作。",
+              "en": "Focusing on an observable problem does not erase responsibility; it makes improvement actionable."
+            },
+            {
+              "zh": "一個人不應自動承擔全部因果，先查清事情。",
+              "en": "One person should not automatically carry every cause; clarify events first."
+            },
+            {
+              "zh": "設計回顧不取代安全處理，求助比圍攻合適。",
+              "en": "A design review does not replace safety responses; support is preferable to a group attack."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "回顧合作時，我想留哪張卡？",
+          "en": "Which review card would I begin with?"
+        },
+        "options": [
+          {
+            "zh": "留下",
+            "en": "Keep"
+          },
+          {
+            "zh": "調整",
+            "en": "Change"
+          },
+          {
+            "zh": "待問",
+            "en": "Ask"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "為虛構尋寶畫三張回顧卡。",
+          "en": "Draw three review cards for a fictional treasure hunt."
+        },
+        {
+          "zh": "每張寫一項作品或流程線索，不寫真人評價。",
+          "en": "Add a design or process clue to each, not a judgement of real people."
+        },
+        {
+          "zh": "選一個下次先查的小問題。",
+          "en": "Choose one small question to check next time."
+        }
+      ],
+      "home": {
+        "zh": "家庭活動後，能否一起說留下、調整和待問，而不只分成功或失敗？",
+        "en": "After a family activity, could we discuss keep, change and ask instead of only success or failure?"
+      }
+    },
+    {
+      "day": 191,
+      "unit": 5,
+      "title": {
+        "zh": "開始前點一點材料，少一點中途猜測",
+        "en": "Check materials before starting, not halfway through"
+      },
+      "story": {
+        "zh": "四人小組準備做紙牌遊戲，各自以為有人帶了空白卡。開始後才發現只有一半數量，還有兩支筆已不能用。糯米沒有立刻問誰忘記，而是把桌上實際可用的材料列出，再對照必要用途。小組可改成較少回合，或用獲准的廢紙替代，不拿別組物品也不私自買新材料。有人記清楚缺了甚麼，有人向老師查可借資源，其他人先畫規則。點材料不只是清單工作，它能讓分工和承諾跟真實條件接上。",
+        "en": "A four-person group prepares a card game, each assuming someone brought blank cards. Once started, they find half the expected quantity and two unusable pens. Mochi does not begin by asking who forgot. They list what is actually usable and compare it with the essential purpose. The group can reduce the number of rounds or use approved scrap paper, without taking another group’s items or buying materials independently. One member notes the shortage, another asks the teacher about permitted resources and others draft the rules. A materials check is more than a list; it connects roles and commitments with real conditions."
+      },
+      "concept": {
+        "zh": "以實際可用資源決定範圍；缺材料時先查、調整和求助，不把假設當庫存。",
+        "en": "Set scope from resources actually available. Check, adapt and seek support when something is missing rather than treat assumptions as stock."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "把開始前的材料檢查排好。",
+            "en": "Arrange a pre-task materials check."
+          },
+          "items": [
+            {
+              "zh": "列出必要材料與用途",
+              "en": "List essential materials and their purpose"
+            },
+            {
+              "zh": "確認現有數量和可用狀態",
+              "en": "Check actual quantity and usable condition"
+            },
+            {
+              "zh": "按缺口調整範圍或問獲准資源",
+              "en": "Adjust scope or ask about permitted resources for gaps"
+            }
+          ],
+          "explanation": {
+            "zh": "不要測試損壞電器或拆工具；本課只用安全紙材料的虛構情境。",
+            "en": "Do not test damaged electrical equipment or dismantle tools; this fictional scenario uses safe paper materials."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "卡不夠時，哪個做法較負責任？",
+            "en": "With too few cards, which response is responsible?"
+          },
+          "options": [
+            {
+              "zh": "減少回合，保留清楚規則和必要用途",
+              "en": "Reduce rounds while keeping clear rules and essential use"
+            },
+            {
+              "zh": "不問就拿隔壁組的卡",
+              "en": "Take another group’s cards without asking"
+            },
+            {
+              "zh": "向老師查是否有可用廢紙，不保證一定有",
+              "en": "Ask about approved scrap paper without assuming availability"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "調整規模可保持任務可行，不等於失敗。",
+              "en": "A scope adjustment can preserve feasibility; it is not failure."
+            },
+            {
+              "zh": "材料不足不取消物主同意。",
+              "en": "A shortage does not remove the need for owner consent."
+            },
+            {
+              "zh": "查實資源後再承諾，比空想補足更可靠。",
+              "en": "Confirm resources before promising rather than imagine the gap filled."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "合作前，我想確認甚麼？",
+          "en": "What would I confirm before group work?"
+        },
+        "options": [
+          {
+            "zh": "實際可用材料",
+            "en": "Materials actually available"
+          },
+          {
+            "zh": "必要數量和用途",
+            "en": "Essential quantity and purpose"
+          },
+          {
+            "zh": "缺口由誰查問",
+            "en": "Who will ask about gaps"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一份虛構紙牌材料表，列需要和現有。",
+          "en": "Draw a fictional card-material list with needed and available amounts."
+        },
+        {
+          "zh": "加入一個缺口，想一個縮小方案。",
+          "en": "Add a shortage and one smaller plan."
+        },
+        {
+          "zh": "寫一句借用前的查問，不拿真人物品。",
+          "en": "Write a question before borrowing; take no real belongings."
+        }
+      ],
+      "home": {
+        "zh": "家中做活動前，可否共同確認現有材料，而不把缺少物品立刻歸咎某個人？",
+        "en": "Before a family activity, could we check actual materials together rather than immediately blame someone for a shortage?"
+      }
+    },
+    {
+      "day": 192,
+      "unit": 5,
+      "title": {
+        "zh": "看起來緊急的事，未必是最先要做的事",
+        "en": "The loudest urgent task may not be the first priority"
+      },
+      "story": {
+        "zh": "班會前，小組有人大叫海報角落要加星星，另一人安靜指出活動入口還未寫清楚。大家差點全部跑去畫星星。糯米請他們按真正截止時間、必要用途和安全安排比較，不按誰聲音最大。入口指示關係到新同學能否開始，星星可以稍後。陽陽也提醒，不是所有安靜提出的問題都較重要，仍要看內容。小組把兩項工作和理由寫在紙上，老師確認安排後再分工。優先次序是一個可說明的判斷，不是讓最焦急的人決定全部工作。",
+        "en": "Before the class meeting, one member urgently demands stars in the poster corners while another quietly notes that the activity entrance is unclear. Everyone nearly rushes to draw stars. Mochi asks them to compare actual deadlines, essential purpose and safety rather than volume. Entrance guidance affects whether newcomers can begin; stars can wait. Sunny adds that quiet requests are not automatically more important either—the content still matters. The group writes the two tasks and reasons, then divides work after the teacher confirms arrangements. Priority is an explainable judgement, not permission for whoever feels most urgent to control all the work."
+      },
+      "concept": {
+        "zh": "優先次序看用途、真正時限和必要要求，不以音量或焦急程度作唯一標準。",
+        "en": "Priorities follow purpose, real deadlines and essential requirements, not volume or urgency alone."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "替小組排一個選先後的方法。",
+            "en": "Arrange a method for setting the group’s priorities."
+          },
+          "items": [
+            {
+              "zh": "列清工作和真正時限",
+              "en": "List tasks and actual deadlines"
+            },
+            {
+              "zh": "檢查必要用途及安全要求",
+              "en": "Check essential purpose and safety requirements"
+            },
+            {
+              "zh": "說明次序理由，再分工和確認",
+              "en": "Explain the order, allocate work and confirm"
+            }
+          ],
+          "explanation": {
+            "zh": "不清楚安全或正式時限時找老師，不用學生自行猜定。",
+            "en": "Ask the teacher about unclear safety or official deadlines rather than have students guess."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "星星提出得最大聲，小組應怎樣看？",
+            "en": "The stars are requested most loudly. How should the group interpret that?"
+          },
+          "options": [
+            {
+              "zh": "聽見對方想法，但仍用共同標準比較",
+              "en": "Hear the idea and still compare using shared criteria"
+            },
+            {
+              "zh": "最大聲就等於最重要",
+              "en": "Loudest means most important"
+            },
+            {
+              "zh": "問它解決甚麼問題，以及可否稍後",
+              "en": "Ask what problem it solves and whether it can wait"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "聽見不等於自動排第一，尊重與判斷可以並存。",
+              "en": "Being heard does not mean automatic priority; respect and judgement can coexist."
+            },
+            {
+              "zh": "音量不能替代用途、時限和安全。",
+              "en": "Volume does not replace purpose, timing and safety."
+            },
+            {
+              "zh": "把要求說具體，較容易安排而不攻擊人。",
+              "en": "Make the request concrete to plan without attacking anyone."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "事情很多時，我想用甚麼比較？",
+          "en": "What would I compare when tasks pile up?"
+        },
+        "options": [
+          {
+            "zh": "真正時限",
+            "en": "Actual deadlines"
+          },
+          {
+            "zh": "必要用途",
+            "en": "Essential purpose"
+          },
+          {
+            "zh": "共同可說明的理由",
+            "en": "Reasons that can be shared"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫三個虛構班會工作，給不同時限。",
+          "en": "Write three fictional meeting tasks with different deadlines."
+        },
+        {
+          "zh": "選先做的一項，寫用途和限制。",
+          "en": "Choose one first and state its purpose and limits."
+        },
+        {
+          "zh": "為稍後的點子留位置，不嘲笑提出的人。",
+          "en": "Keep a place for later ideas without ridiculing their contributor."
+        }
+      ],
+      "home": {
+        "zh": "家庭事情同時出現時，能否說明先後理由，而不讓最大聲的要求自動勝出？",
+        "en": "When family tasks arrive together, could priorities be explained instead of the loudest request winning automatically?"
+      }
+    },
+    {
+      "day": 193,
+      "unit": 5,
+      "title": {
+        "zh": "交接給下一位隊友",
+        "en": "Handing work to the next teammate"
+      },
+      "story": {
+        "zh": "小組要輪流整理校園植物的虛構資料卡。皓文完成了自己的部分，卻只留下一句「差不多做完」。下一位同伴不知道哪些名稱已核對，也不知道哪張卡還是草稿。糯米建議做一張三格交接紙：已完成、待確認、下一步。皓文把不確定的內容標成待確認，而不是為了看起來完成而猜答案。他們用一張卡測試交接，發現缺了資料來源的位置，便補上一欄。好的合作不只是在自己工作時努力，也包括讓下一位有足夠線索接續。交接不需要提供私人帳號、密碼或任何不相關的同學資料。",
+        "en": "A group took turns organising fictional school plant cards. Ho finished his part but left only the message almost done. The next teammate could not tell which names had been checked or which card was still a draft. Mochi suggested a three-box handover: completed, needs checking and next step. Ho marked uncertain information for checking instead of guessing to make the work look finished. Testing the handover with one card revealed a missing source location, so they added it. Cooperation includes leaving enough clues for the next person, not just working hard on one's own part. No private accounts, passwords or unrelated student information were needed."
+      },
+      "concept": {
+        "zh": "清楚交接包含狀態、未解問題和下一步；承認待確認，比假裝完成更有用。",
+        "en": "A clear handover includes status, open questions and the next step. Marking uncertainty is more useful than pretending completion."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "將訊息放進合適的交接欄。",
+            "en": "Place each message in the right handover column."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "前三張卡已按提供資料核對。",
+                "en": "The first three cards match the supplied information."
+              },
+              "right": {
+                "zh": "已完成",
+                "en": "Completed"
+              }
+            },
+            {
+              "left": {
+                "zh": "第四張卡的名稱未找到來源。",
+                "en": "The fourth card's name has no source yet."
+              },
+              "right": {
+                "zh": "待確認",
+                "en": "Needs checking"
+              }
+            },
+            {
+              "left": {
+                "zh": "請先向老師確認第四張卡。",
+                "en": "First ask the teacher about card four."
+              },
+              "right": {
+                "zh": "下一步",
+                "en": "Next step"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "交接應清楚分辨已知和未知，不需要將不確定藏起來。",
+            "en": "A handover should distinguish known from unknown rather than hide uncertainty."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "測試交接時，最值得問下一位同伴甚麼？",
+            "en": "What is most useful to ask the next teammate?"
+          },
+          "options": [
+            {
+              "zh": "你是否覺得我很厲害？",
+              "en": "Do you think I am impressive?"
+            },
+            {
+              "zh": "可以不看內容就說完成嗎？",
+              "en": "Can you say it is complete without looking?"
+            },
+            {
+              "zh": "你知道先做哪一步嗎？還缺哪個線索？",
+              "en": "Do you know the first step? What clue is missing?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "得到讚賞不是交接是否可用的主要證據。",
+              "en": "Praise is not the main evidence that a handover is usable."
+            },
+            {
+              "zh": "交接需要讓狀態可理解，不能靠口頭宣布代替檢查。",
+              "en": "The status must be understandable; announcing completion cannot replace checking."
+            },
+            {
+              "zh": "讓接手者指出缺口，有助改善真正的接續過程。",
+              "en": "Asking the next person about gaps helps improve the actual handover."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你會先留意哪個交接線索？",
+          "en": "Which handover clue would you check first?"
+        },
+        "options": [
+          {
+            "zh": "哪些已完成",
+            "en": "What is complete"
+          },
+          {
+            "zh": "哪些仍不確定",
+            "en": "What remains uncertain"
+          },
+          {
+            "zh": "下一步和資料位置",
+            "en": "Next step and source location"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用三張虛構卡片，寫一份三格交接。",
+          "en": "Write a three-box handover for three fictional cards."
+        },
+        {
+          "zh": "至少標出一項待確認，避免編造答案。",
+          "en": "Mark at least one item for checking instead of inventing an answer."
+        },
+        {
+          "zh": "自己扮演接手者，看看能否找到下一步；不分享密碼。",
+          "en": "Act as the next teammate and locate the next step; never share passwords."
+        }
+      ],
+      "home": {
+        "zh": "想像兩人輪流準備一份活動清單，需要留下甚麼資料才不用重新開始？",
+        "en": "Imagine taking turns preparing an activity checklist. What information would prevent restarting from scratch?"
+      }
+    },
+    {
+      "day": 194,
+      "unit": 5,
+      "title": {
+        "zh": "先看方案，再看誰提出",
+        "en": "Look at the idea before its author"
+      },
+      "story": {
+        "zh": "小組比較兩張活動路線圖時，有人一知道第一張由班長提出，就說不用再比較。另一張由平日較少發言的同伴畫，卻清楚標出了休息位置。糯米建議先用甲、乙標示兩張虛構圖，按事先說好的清晰度、可行性和安全需要比較，再討論各自值得保留的部分。遮住名字不是為了否認創作貢獻，最後仍要準確記錄誰做了甚麼。它只是幫大家留意，是否把對人的印象當成方案品質的證據。即使多數人喜歡某張圖，安全和必要的使用需要仍要由合適成人確認。",
+        "en": "When the group compared two activity-route sketches, someone wanted to accept the first immediately because the class leader had drawn it. A quieter teammate's alternative clearly showed rest locations. Mochi suggested temporarily labelling the fictional sketches A and B, then comparing agreed criteria: clarity, feasibility and safety needs. The group could keep useful elements from both. Hiding names during comparison was not meant to deny authorship; contributions still needed accurate credit afterwards. It simply helped the group notice whether an impression of a person was replacing evidence about a plan. Even a popular sketch still required appropriate adult confirmation of safety and essential access needs."
+      },
+      "concept": {
+        "zh": "方案要按用途和證據比較，不靠作者身份決定；公平比較與準確致謝可以並存。",
+        "en": "Compare plans by purpose and evidence, not author status. Fair comparison can coexist with accurate credit."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "哪些是方案線索，哪些不是？",
+            "en": "Which statements offer evidence about the plan?"
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "集合位置有清楚標示。",
+                "en": "The meeting point is clearly marked."
+              },
+              "right": {
+                "zh": "可檢查的清晰度",
+                "en": "Checkable clarity"
+              }
+            },
+            {
+              "left": {
+                "zh": "這是班長畫的，所以一定最好。",
+                "en": "The leader drew it, so it must be best."
+              },
+              "right": {
+                "zh": "以身份代替證據",
+                "en": "Status replacing evidence"
+              }
+            },
+            {
+              "left": {
+                "zh": "這條通道要請老師確認。",
+                "en": "This passage needs a teacher's confirmation."
+              },
+              "right": {
+                "zh": "仍待確認的安全事項",
+                "en": "Safety question still to check"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "比較圖紙不等於批准實際路線；安全安排仍需合適的人確認。",
+            "en": "Comparing drawings does not approve a real route; appropriate people must confirm safety."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "比較後應如何處理作者資料？",
+            "en": "How should authorship be handled after comparison?"
+          },
+          "options": [
+            {
+              "zh": "永遠刪去貢獻者名字。",
+              "en": "Erase contributors permanently."
+            },
+            {
+              "zh": "只感謝最受歡迎的人。",
+              "en": "Thank only the most popular person."
+            },
+            {
+              "zh": "按實際貢獻致謝，說清楚保留哪些部分。",
+              "en": "Credit actual contributions and explain which parts were retained."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "暫時隱去名字不是取消別人的貢獻。",
+              "en": "Temporarily hiding names does not erase contributions."
+            },
+            {
+              "zh": "受歡迎程度不能代替準確記錄。",
+              "en": "Popularity cannot replace an accurate record."
+            },
+            {
+              "zh": "公平評估作品，也可以尊重每個人的實際工作。",
+              "en": "Fair evaluation can also respect each person's actual work."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你想先用哪個比較提醒？",
+          "en": "Which comparison reminder would you use first?"
+        },
+        "options": [
+          {
+            "zh": "先說用途和準則",
+            "en": "State purpose and criteria"
+          },
+          {
+            "zh": "找圖上可檢查的線索",
+            "en": "Find checkable clues"
+          },
+          {
+            "zh": "記錄每人的實際貢獻",
+            "en": "Record actual contributions"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫兩張虛構活動草圖，只標甲、乙。",
+          "en": "Draw two fictional activity sketches labelled A and B."
+        },
+        {
+          "zh": "用同一個清晰度問題檢查兩張圖。",
+          "en": "Check both with the same clarity question."
+        },
+        {
+          "zh": "寫出要保留的部分和作者致謝；不實際測試路線。",
+          "en": "Note useful parts and credit their authors; do not test a real route."
+        }
+      ],
+      "home": {
+        "zh": "討論一個方案被名氣影響的虛構例子：怎樣把注意力帶回實際需要？",
+        "en": "Discuss a fictional plan judged by reputation. How could attention return to actual needs?"
+      }
+    },
+    {
+      "day": 195,
+      "unit": 5,
+      "title": {
+        "zh": "比較之前，讓條件公平",
+        "en": "Make the comparison conditions fair"
+      },
+      "story": {
+        "zh": "兩組同學想知道哪張找路指示卡較清楚。甲組讓熟悉場地的人看第一張，乙組卻讓第一次來的人看第二張。結果不同，大家立即宣布第一張勝出。糯米請他們看看，除了指示卡，使用者的熟悉程度也不同。小組改用虛構紙上地圖和同樣的起點、目的地，先列出比較時要保持一致的條件，再看哪些文字仍令人困惑。即使這次比較有改善，也只代表這個小練習提供了線索，不是證明所有地方都適用。活動不需要收集同學姓名、健康資料或安排真實戶外測試；重點是學會問結果可能受到甚麼影響。",
+        "en": "Two groups wanted to compare the clarity of direction cards. One showed the first card to someone familiar with the place; the other showed the second to a newcomer. Different results led them to declare the first card the winner. Mochi pointed out that familiarity had changed along with the card. The group switched to fictional paper maps with the same starting point and destination, noting conditions to keep consistent before checking confusing wording. Even an improved comparison would offer clues from a small exercise, not prove universal usefulness. No student names, health information or outdoor tests were needed; the aim was to question what influenced the result."
+      },
+      "concept": {
+        "zh": "結果可能受比較條件影響；先檢查是否在比較同一件事，再解讀差異。",
+        "en": "Results can depend on comparison conditions. Check whether like is being compared with like before interpreting differences."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "排列一次安全的紙上比較。",
+            "en": "Arrange a safe paper comparison."
+          },
+          "items": [
+            {
+              "zh": "說清楚想比較的是指示是否清楚。",
+              "en": "State that the question concerns instruction clarity."
+            },
+            {
+              "zh": "讓起點、目的地和可用提示保持一致。",
+              "en": "Keep the starting point, destination and available cues consistent."
+            },
+            {
+              "zh": "記錄具體困惑和限制，不宣稱普遍勝出。",
+              "en": "Note specific confusion and limits without declaring a universal winner."
+            }
+          ],
+          "explanation": {
+            "zh": "這裡只比較虛構紙卡，不評分同學能力，也不收集個人資料。",
+            "en": "Compare fictional paper cards only; do not score classmates' ability or collect personal data."
+          }
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把觀察配到適合的解讀。",
+            "en": "Match observations to appropriate interpretations."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "兩張卡由不同熟悉程度的人使用。",
+                "en": "Users had different familiarity with the setting."
+              },
+              "right": {
+                "zh": "比較條件可能影響結果",
+                "en": "Conditions may affect the result"
+              }
+            },
+            {
+              "left": {
+                "zh": "同一張紙圖的左轉字眼不清楚。",
+                "en": "The left-turn wording is unclear on this paper map."
+              },
+              "right": {
+                "zh": "具體可修改的線索",
+                "en": "A specific revision clue"
+              }
+            },
+            {
+              "left": {
+                "zh": "只試過一個虛構起點。",
+                "en": "Only one fictional starting point was tried."
+              },
+              "right": {
+                "zh": "結果適用範圍有限",
+                "en": "Limited scope of the result"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "有用的結果同時包含觀察和限制；小測試不必裝成全面證明。",
+            "en": "Useful findings include both observations and limits; a small test need not pretend to prove everything."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你想先檢查哪個比較條件？",
+          "en": "Which comparison condition would you check first?"
+        },
+        "options": [
+          {
+            "zh": "起點和目的地",
+            "en": "Starting point and destination"
+          },
+          {
+            "zh": "已有多少提示",
+            "en": "Available cues"
+          },
+          {
+            "zh": "結果能說明的範圍",
+            "en": "What the result can explain"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫同一張虛構紙圖，配兩種文字指示。",
+          "en": "Draw one fictional paper map with two written instructions."
+        },
+        {
+          "zh": "列出三項應保持一致的比較條件。",
+          "en": "List three conditions to keep consistent."
+        },
+        {
+          "zh": "寫一項可修改的線索和一項限制，不做真實戶外測試。",
+          "en": "Write one revision clue and one limit without a real outdoor test."
+        }
+      ],
+      "home": {
+        "zh": "討論比較兩個方法時，如果時間或提示不同，結果應如何保留不確定？",
+        "en": "Discuss how different time limits or prompts should affect confidence when comparing methods."
+      }
+    },
+    {
+      "day": 196,
+      "unit": 5,
+      "title": {
+        "zh": "共用物品，需要一個可見的安排",
+        "en": "Shared materials need a visible plan"
+      },
+      "story": {
+        "zh": "兩個小組都以為午息時可以使用同一套色筆，因為大家只在走廊口頭說過一次。真正要用時，兩邊都覺得被搶了安排。陽陽請他們先查看有沒有已確認的預約，而不是爭論誰比較需要。原來根本沒有正式分配。他們在老師協助下，按可用時間和任務需要寫一張共用表，列出使用時段、交還位置和延遲時通知誰。若資源不足，也可以改用不需色筆的紙上版本。這不需要建立包含同學私人資料的公開表格；只要讓相關小組知道適用安排。清楚的協調，可以把責怪轉成可執行的下一步。",
+        "en": "Two groups both expected to use the same coloured pens at lunchtime because the arrangement had been mentioned once in a corridor. When the time came, each felt the other had taken its slot. Sunny asked them to check for a confirmed booking instead of debating whose need mattered more. No allocation had actually been agreed. With teacher support, they made a shared plan covering time slots, return location and whom to notify about delays. A paper version without coloured pens was another option if resources were insufficient. No public list of personal student details was needed. Clear coordination turned blame into an actionable next step."
+      },
+      "concept": {
+        "zh": "口頭印象不一定是共同承諾；共用安排要說清楚時段、交接和變更方法。",
+        "en": "A remembered conversation is not always a shared commitment. Clarify timing, handover and how changes are handled."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把共用表的內容配到用途。",
+            "en": "Match each part of the shared plan to its purpose."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "甲組先用十分鐘，乙組接續。",
+                "en": "Group A uses ten minutes, then Group B."
+              },
+              "right": {
+                "zh": "確認使用時段",
+                "en": "Confirm time slots"
+              }
+            },
+            {
+              "left": {
+                "zh": "用後交回老師指定位置。",
+                "en": "Return items to the teacher-designated place."
+              },
+              "right": {
+                "zh": "清楚交接位置",
+                "en": "Clarify handover location"
+              }
+            },
+            {
+              "left": {
+                "zh": "有延誤先告知負責老師。",
+                "en": "Tell the responsible teacher about delays."
+              },
+              "right": {
+                "zh": "安排變更的方法",
+                "en": "Handle changes"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "故事時段只是例子，真實安排應按老師確認的規則，不自行挪用物品。",
+            "en": "The times are fictional examples; follow confirmed school arrangements and do not take materials without permission."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "兩邊都記得不同說法，第一步是甚麼？",
+            "en": "The groups remember different arrangements. What comes first?"
+          },
+          "options": [
+            {
+              "zh": "先核對是否有共同確認的安排。",
+              "en": "Check whether an arrangement was jointly confirmed."
+            },
+            {
+              "zh": "誰拿到物品就算誰的。",
+              "en": "Whoever grabs the materials owns the slot."
+            },
+            {
+              "zh": "立即指責對方故意騙人。",
+              "en": "Immediately accuse the other group of lying."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "先找共同依據，才知道是違反承諾還是尚未說清楚。",
+              "en": "A shared record helps distinguish a broken commitment from an unclear arrangement."
+            },
+            {
+              "zh": "搶先拿取不會建立公平或有權使用的安排。",
+              "en": "Grabbing first does not create a fair or authorised allocation."
+            },
+            {
+              "zh": "記憶不同不一定代表有人故意誤導。",
+              "en": "Different memories do not necessarily mean deliberate deception."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你想在共用安排中加入哪個提醒？",
+          "en": "Which reminder would you include in a shared plan?"
+        },
+        "options": [
+          {
+            "zh": "時段要確認",
+            "en": "Confirm time slots"
+          },
+          {
+            "zh": "交還位置要清楚",
+            "en": "Clarify return location"
+          },
+          {
+            "zh": "變動先通知合適的人",
+            "en": "Notify the appropriate person of changes"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用兩個虛構小組和一盒紙上色筆作例子。",
+          "en": "Use two fictional groups and a drawn box of pens."
+        },
+        {
+          "zh": "寫出時段、交還位置和變動通知方式。",
+          "en": "Write time slots, return location and change notification."
+        },
+        {
+          "zh": "提出不需爭搶的備用方法，不收集同學私人資料。",
+          "en": "Suggest a backup without grabbing materials or collecting private student data."
+        }
+      ],
+      "home": {
+        "zh": "討論家庭共用物品時，甚麼清楚安排可以減少「我以為」造成的誤會？",
+        "en": "Discuss an arrangement that could reduce I thought misunderstandings around shared household items."
+      }
+    },
+    {
+      "day": 197,
+      "unit": 5,
+      "title": {
+        "zh": "新線索推翻原來的猜想",
+        "en": "New evidence can change the first explanation"
+      },
+      "story": {
+        "zh": "小組的紙上運送遊戲總是在第三格停住，大家認為一定是卡片太大。於是有人提議把所有卡片重新畫小。糯米請他們先重看記錄：前兩格的卡片同樣大，第三格卻多了一句沒有解釋的規則。小組把「卡片大小」和「規則不清」分成兩個可能原因，先用同一張卡測試較清楚的規則。這次能繼續，提供了有用線索，但還不能保證卡片大小在任何情況都不重要。他們更新問題記錄，沒有責怪最先提出猜想的人。合作解難容許解釋改變；重點是用觀察修正，而不是保護誰第一個說法。",
+        "en": "The group's paper delivery game kept stopping at square three, and everyone assumed the cards were too large. Someone proposed redrawing all of them smaller. Mochi asked them to review the record. The cards were the same size in earlier squares, but square three added an unexplained rule. The group separated card size and unclear rules as possible causes, then tried a clearer rule with the same card. Progress offered a useful clue without proving that size never mattered. They updated the problem record rather than blame the first person who guessed. Collaborative problem-solving allowed explanations to change with observations instead of protecting the first claim."
+      },
+      "concept": {
+        "zh": "猜想可以修改；用新觀察更新解釋，比爭論誰先說對更有用。",
+        "en": "A hypothesis can change. Updating an explanation from observations is more useful than defending who was right first."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "分清觀察、猜想和測試。",
+            "en": "Distinguish observation, hypothesis and test."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "第三格比前兩格多一條未解釋規則。",
+                "en": "Square three adds an unexplained rule."
+              },
+              "right": {
+                "zh": "可查看的觀察",
+                "en": "Checkable observation"
+              }
+            },
+            {
+              "left": {
+                "zh": "可能是卡片太大。",
+                "en": "The card may be too large."
+              },
+              "right": {
+                "zh": "待檢查的猜想",
+                "en": "Hypothesis to check"
+              }
+            },
+            {
+              "left": {
+                "zh": "用同一卡片，試更清楚的規則。",
+                "en": "Use the same card with a clearer rule."
+              },
+              "right": {
+                "zh": "小範圍測試",
+                "en": "Small test"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "一次測試提供線索，仍要說明改了甚麼及結果的範圍。",
+            "en": "One test provides clues; state what changed and the scope of the result."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "新線索支持另一個原因，小組可以怎樣做？",
+            "en": "New evidence supports another cause. What can the group do?"
+          },
+          "options": [
+            {
+              "zh": "把第一個猜想刪去，假裝從未說過。",
+              "en": "Erase the first hypothesis and pretend it never existed."
+            },
+            {
+              "zh": "堅持最早的解釋，免得失去面子。",
+              "en": "Keep the first explanation to save face."
+            },
+            {
+              "zh": "記下新觀察和修訂原因，再決定下一步。",
+              "en": "Record the new observation and reason for revision, then decide the next step."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "保留修訂過程，可以幫大家理解學到了甚麼。",
+              "en": "Keeping the revision process helps show what was learned."
+            },
+            {
+              "zh": "解釋應跟觀察走，而不是只保護原先立場。",
+              "en": "Explanations should follow observations rather than only protect an earlier position."
+            },
+            {
+              "zh": "更新理由讓其他人能接續，而不把修訂當成丟臉。",
+              "en": "Updated reasoning helps others continue without treating revision as shameful."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "遇到不同線索時，你想先記下哪一項？",
+          "en": "When clues change, what would you record first?"
+        },
+        "options": [
+          {
+            "zh": "實際觀察",
+            "en": "Actual observation"
+          },
+          {
+            "zh": "原來猜想的限制",
+            "en": "Limits of the first hypothesis"
+          },
+          {
+            "zh": "修訂後可試的步驟",
+            "en": "A testable next step"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫三格虛構紙上路線，第三格加入一條模糊規則。",
+          "en": "Draw three fictional route squares with an unclear rule at the third."
+        },
+        {
+          "zh": "寫兩個可能原因，不立即判定唯一答案。",
+          "en": "Write two possible causes without declaring one certain."
+        },
+        {
+          "zh": "設計只改一項條件的小測試，並寫下限制。",
+          "en": "Design a small test changing one condition and note its limits."
+        }
+      ],
+      "home": {
+        "zh": "分享一個虛構例子：發現新線索後，如何說「我想修改剛才的解釋」而不責怪人？",
+        "en": "Use a fictional example to practise revising an explanation after new evidence without blaming people."
+      }
+    },
+    {
+      "day": 198,
+      "unit": 5,
+      "title": {
+        "zh": "先做桌面演練，找出接縫",
+        "en": "Use a tabletop rehearsal to find gaps"
+      },
+      "story": {
+        "zh": "小組準備一個紙上借書活動，分工表看起來很完整。糯米扮演第一次借書的人，問「書還回來後，誰把卡片放回原位？」大家才發現，接待和登記都有人負責，歸還後的交接卻沒有安排。他們沒有立即重做全部計劃，而是用一張虛構書卡走一次借出、使用、歸還的流程，找出資訊在哪一步停止。老師確認後，小組補上交還位置和下一位負責人。桌面演練不需要真實借用物品或收集同學資料。它的價值不是讓計劃看起來完美，而是在小範圍內看見接縫，讓人和步驟更容易接得上。",
+        "en": "The group planned a paper borrowing activity, and its role chart looked complete. Mochi played a first-time borrower and asked who returned the card to its place after a book came back. Reception and registration had owners, but the return handover did not. Rather than rewrite everything, the group walked one fictional book card through borrowing, use and return to locate where information stopped. After teacher confirmation, they added a return location and next responsible role. A tabletop rehearsal needed no real borrowing or student data. Its purpose was not to make the plan appear perfect but to reveal small gaps between people and steps."
+      },
+      "concept": {
+        "zh": "分工完整不代表交接完整；走一次小流程，能看見步驟之間缺少的資訊。",
+        "en": "Complete roles do not guarantee complete handovers. A small walkthrough can reveal missing information between steps."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "排列一次紙上流程演練。",
+            "en": "Arrange a paper-process rehearsal."
+          },
+          "items": [
+            {
+              "zh": "選一張虛構書卡和清楚起點。",
+              "en": "Choose one fictional book card and a clear starting point."
+            },
+            {
+              "zh": "依次走過借出、使用、歸還，記下卡住的位置。",
+              "en": "Walk through borrowing, use and return, noting where it gets stuck."
+            },
+            {
+              "zh": "補上缺少的交接，再確認安排。",
+              "en": "Add the missing handover and confirm the arrangement."
+            }
+          ],
+          "explanation": {
+            "zh": "只操作紙上例子，不使用真實帳戶、借閱記錄或個人資料。",
+            "en": "Use paper examples only, not real accounts, borrowing records or personal data."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "演練找到一個交接缺口，最有用的回應是甚麼？",
+            "en": "A rehearsal finds one handover gap. What is most useful?"
+          },
+          "options": [
+            {
+              "zh": "誰發現問題就由誰永遠負責。",
+              "en": "Whoever spots it owns it forever."
+            },
+            {
+              "zh": "把問題藏起來，免得計劃不好看。",
+              "en": "Hide it so the plan looks better."
+            },
+            {
+              "zh": "說明缺了甚麼資訊，商量負責人和交接位置。",
+              "en": "Name the missing information and agree an owner and handover point."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "發現缺口是貢獻，不是自動接受全部責任。",
+              "en": "Spotting a gap is a contribution, not automatic acceptance of responsibility."
+            },
+            {
+              "zh": "演練正是用來找缺口，不需要掩飾。",
+              "en": "Finding gaps is the point of rehearsal, not something to conceal."
+            },
+            {
+              "zh": "具體補上接縫，讓下一次更容易繼續。",
+              "en": "A specific handover repair makes continuation easier."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "演練流程時，你想先追蹤甚麼？",
+          "en": "What would you track first in a walkthrough?"
+        },
+        "options": [
+          {
+            "zh": "物品到哪裡",
+            "en": "Where the item goes"
+          },
+          {
+            "zh": "下一位知道甚麼",
+            "en": "What the next person knows"
+          },
+          {
+            "zh": "誰確認未清楚的安排",
+            "en": "Who confirms unclear arrangements"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫三格虛構借書流程。",
+          "en": "Draw three stages of a fictional borrowing process."
+        },
+        {
+          "zh": "用一張紙卡走一次，寫下至少一個交接問題。",
+          "en": "Walk one paper card through and note at least one handover question."
+        },
+        {
+          "zh": "加一個清楚交還點，不真正借用別人的物品。",
+          "en": "Add a clear return point without borrowing others' belongings."
+        }
+      ],
+      "home": {
+        "zh": "用虛構家庭活動走一次開始到收尾，看看哪一步需要多一個交接提示。",
+        "en": "Walk through a fictional household activity from start to finish and find a step needing a handover cue."
+      }
+    },
+    {
+      "day": 199,
+      "unit": 5,
+      "title": {
+        "zh": "展示進度，也要說清楚未完成",
+        "en": "Show progress without pretending completion"
+      },
+      "story": {
+        "zh": "小組要展示一個紙上校園導航原型，已經畫好主頁和兩條路線，其他頁面還未完成。有人建議介紹時說「全部都可以用」，因為大家已經想好怎樣做。糯米請他們把三種狀態放在不同卡片：已畫出並檢查、只有構想、仍待確認。小組在展示時示範已完成的部分，也指出未完成頁面和下一個小測試。觀眾因此知道今天真正看到了甚麼，仍可對未來方向提出問題。誠實說明限制不會抹去進度。這裡的展示是虛構紙上活動，不發布網站、不輸入個人資料，也不承諾真實校園路線可安全使用。",
+        "en": "The group planned to show a paper navigation prototype with a home page and two routes; other pages were unfinished. Someone suggested saying everything worked because the team already knew what it wanted to build. Mochi separated three states: drawn and checked, only imagined and still unconfirmed. The group demonstrated completed parts while identifying missing pages and its next small test. The audience could understand what was actually shown and still ask about future ideas. Honest limitations did not erase progress. This was a fictional paper presentation, not a published website, personal-data form or assurance that real campus routes were safe to use."
+      },
+      "concept": {
+        "zh": "構想、已完成和已驗證要分開；清楚限制能讓他人作出合理理解。",
+        "en": "Distinguish ideas, completion and verification. Clear limits help others understand what is actually available."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把展示卡放進合適欄位。",
+            "en": "Place each demonstration card in its appropriate category."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "主頁已畫出，按紙上流程檢查過。",
+                "en": "The home page is drawn and checked in the paper flow."
+              },
+              "right": {
+                "zh": "已示範部分",
+                "en": "Demonstrated part"
+              }
+            },
+            {
+              "left": {
+                "zh": "之後想加入搜尋。",
+                "en": "Search is an idea for later."
+              },
+              "right": {
+                "zh": "未來構想",
+                "en": "Future idea"
+              }
+            },
+            {
+              "left": {
+                "zh": "這條真實路線未經老師確認。",
+                "en": "This real route has not been teacher-confirmed."
+              },
+              "right": {
+                "zh": "不可當成已核准的內容",
+                "en": "Not to present as approved"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "紙上檢查不能當成真實部署或安全認證；說清楚測試範圍。",
+            "en": "A paper check is not real deployment or safety approval; state the scope."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句展示介紹最準確？",
+            "en": "Which demonstration introduction is most accurate?"
+          },
+          "options": [
+            {
+              "zh": "今天可看兩條紙上路線，其他頁面仍在規劃。",
+              "en": "Today we can show two paper routes; other pages are still planned."
+            },
+            {
+              "zh": "既然想好了，全部功能已完成。",
+              "en": "All features are complete because we have imagined them."
+            },
+            {
+              "zh": "如果有未完成，就完全沒有進度。",
+              "en": "Any unfinished part means no progress exists."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "它同時說明實際成果和限制，沒有誇大。",
+              "en": "This states the actual work and limits without exaggeration."
+            },
+            {
+              "zh": "想法還需要製作和檢查，不能直接算完成。",
+              "en": "Ideas still need implementation and checking before being counted as complete."
+            },
+            {
+              "zh": "可以看見部分進度，也承認尚有工作。",
+              "en": "Partial progress and remaining work can both be recognised."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "展示小組成果時，你想先準備哪張狀態卡？",
+          "en": "Which status card would you prepare first for a group demonstration?"
+        },
+        "options": [
+          {
+            "zh": "已完成並檢查",
+            "en": "Completed and checked"
+          },
+          {
+            "zh": "未完成但有方向",
+            "en": "Unfinished with a direction"
+          },
+          {
+            "zh": "需要再確認",
+            "en": "Needs further confirmation"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一個虛構紙上原型，只有部分頁面。",
+          "en": "Draw a fictional paper prototype with some pages only."
+        },
+        {
+          "zh": "分開已示範、構想和待確認三欄。",
+          "en": "Separate demonstrated, imagined and unconfirmed parts."
+        },
+        {
+          "zh": "寫一句誠實介紹，不發布或聲稱真實可用。",
+          "en": "Write an honest introduction without publishing or claiming real-world availability."
+        }
+      ],
+      "home": {
+        "zh": "討論「已想到」「已做到」「已檢查」的差別，給每一項一個虛構例子。",
+        "en": "Discuss imagined, implemented and checked, with one fictional example of each."
+      }
+    },
+    {
+      "day": 200,
+      "unit": 5,
+      "title": {
+        "zh": "合作任務站：把計劃交到下一雙手",
+        "en": "Team mission station: a plan another person can use"
+      },
+      "story": {
+        "zh": "合作站的最後一個紙上任務，是讓下一組接手一個未完成的閱讀活動。桌上有已核對的書卡、只有構想的標示，還有一個未確認的時間。糯米想先把桌面裝飾得漂亮，陽陽卻找不到下一步。於是他們先寫共同目的，標出已完成、待確認和下一位負責人，再用一張卡走一次流程。裝飾可以稍後選擇，安全和正式安排仍要請老師確認。這個任務不要求真的舉辦活動，也不把到達第200天當成完成所有前課。合作成果，是讓人能看懂、接續和指出限制，而不只是說大家很努力。",
+        "en": "The teamwork station's closing paper mission was to let another group continue an unfinished reading activity. The table held checked book cards, proposed signs and an unconfirmed time. Mochi wanted attractive decoration, but Sunny could not find the next step. They wrote a shared purpose, marked completed and unconfirmed work, assigned a next role and walked one card through the process. Decoration could remain optional; safety and formal arrangements still needed teacher confirmation. No real event was required, and opening Day 200 did not complete earlier lessons. A useful team result enabled others to understand, continue and identify limits, rather than merely announce that everyone worked hard."
+      },
+      "concept": {
+        "zh": "合作把目的、角色、資源、測試和交接連起來；如實說明未完成同樣重要。",
+        "en": "Teamwork connects purpose, roles, resources, tests and handovers. Accurately naming unfinished work matters too."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "讓下一組看得懂，先整理甚麼？",
+            "en": "What should be organised so the next group can understand?"
+          },
+          "items": [
+            {
+              "zh": "確認共同目的和老師已批准的範圍。",
+              "en": "Confirm the shared purpose and teacher-approved scope."
+            },
+            {
+              "zh": "列出已完成、待確認與可用材料。",
+              "en": "List completed work, open questions and available materials."
+            },
+            {
+              "zh": "指定可商量的下一步與交接，再做紙上演練。",
+              "en": "Agree a next step and handover, then rehearse on paper."
+            }
+          ],
+          "explanation": {
+            "zh": "角色和資源要獲相關人同意，不因有一份計劃就取得使用物品的權利。",
+            "en": "Roles and resources need agreement; writing a plan does not grant permission to use materials."
+          }
+        },
+        {
+          "type": "pick",
+          "question": {
+            "zh": "安全和正式安排先確認。選兩張交接補充卡。",
+            "en": "Confirm safety and formal arrangements first. Choose two handover additions."
+          },
+          "choose": 2,
+          "options": [
+            {
+              "zh": "把資料來源寫在卡背",
+              "en": "Note the source on the card"
+            },
+            {
+              "zh": "寫清楚完成的判斷標準",
+              "en": "State what counts as finished"
+            },
+            {
+              "zh": "列出材料不足時的紙上備案",
+              "en": "List a paper backup if materials are missing"
+            },
+            {
+              "zh": "留下下一次回顧的問題",
+              "en": "Leave a question for the next review"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "來源讓下一組知道如何核對，不寫私人帳密。",
+              "en": "A source supports checking without private account details."
+            },
+            {
+              "zh": "完成標準幫大家用同一意思交接。",
+              "en": "A finish criterion supports shared handover meaning."
+            },
+            {
+              "zh": "備案不代表可擅自更改正式安排，仍需確認。",
+              "en": "A backup does not authorise changing formal arrangements without checking."
+            },
+            {
+              "zh": "問題可以保留，不需要假裝全部已解決。",
+              "en": "Questions can remain without pretending everything is solved."
+            }
+          ],
+          "explanation": {
+            "zh": "這些卡提供不同支持，沒有一個最佳團隊人格或實際部署承諾。",
+            "en": "The cards offer different support without a best team personality or real deployment promise."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你想在虛構交接中強調哪個重點？",
+          "en": "What would you emphasise in a fictional handover?"
+        },
+        "options": [
+          {
+            "zh": "下一步清楚",
+            "en": "A clear next step"
+          },
+          {
+            "zh": "未確認事項可見",
+            "en": "Visible open questions"
+          },
+          {
+            "zh": "責任和資源有共識",
+            "en": "Agreed roles and resources"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用三張虛構卡整理一個未完成的小活動。",
+          "en": "Use three fictional cards to organise an unfinished activity."
+        },
+        {
+          "zh": "寫一份別人可以接續的交接，不放私人資料。",
+          "en": "Write a usable handover without private information."
+        },
+        {
+          "zh": "自己扮演接手者，找一個仍需確認的問題。",
+          "en": "Act as the next person and find one question still needing confirmation."
+        }
+      ],
+      "home": {
+        "zh": "討論一份有用交接如何同時說出成果、限制和下一步，而不是只展示成功。",
+        "en": "Discuss how a useful handover can show work, limits and next steps rather than only success."
+      }
+    }
+  ]
+}

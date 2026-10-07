@@ -1,0 +1,364 @@
+{
+  "chapters": [
+    {
+      "id": 1,
+      "title": {
+        "zh": "在雨後相遇",
+        "en": "After the rain"
+      },
+      "body": {
+        "zh": "雨停了。糯米從葉子下探出頭，陽陽正追着水窪裡的倒影。牠們找到一張空白地圖，想邀請你一起畫出旅程。第一站，你想怎樣開始？",
+        "en": "The rain has stopped. Mochi peeks out from under a leaf while Sunny plays with a puddle reflection. They have found a blank map and invite you to draw a journey together. How would you begin?"
+      },
+      "options": [
+        {
+          "route": "care",
+          "text": {
+            "zh": "找一個舒服角落，觀察彼此的感受",
+            "en": "Find a cosy corner and notice how everyone feels"
+          },
+          "response": {
+            "zh": "糯米蜷起尾巴，陽陽輕輕坐下。地圖多了一片小葉：先照顧當下，也是一種開始。",
+            "en": "Mochi curls her tail and Sunny settles beside her. A little leaf appears on the map: noticing the present is a beginning too."
+          }
+        },
+        {
+          "route": "explore",
+          "text": {
+            "zh": "沿着小徑，看看附近有甚麼",
+            "en": "Follow a short path and see what is nearby"
+          },
+          "response": {
+            "zh": "陽陽興奮地搖尾，糯米嗅了嗅路邊的花。地圖多了一顆星：可以從小小好奇開始。",
+            "en": "Sunny wags his tail while Mochi sniffs a flower. A star appears on the map: a little curiosity can be a starting point."
+          }
+        },
+        {
+          "route": "create",
+          "text": {
+            "zh": "一起為地圖畫一個起點標記",
+            "en": "Draw a starting-point symbol together"
+          },
+          "response": {
+            "zh": "糯米留下梅花腳印，陽陽畫了一個歪歪的圈。地圖多了一支畫筆：不完美的第一步也值得留下。",
+            "en": "Mochi adds a paw print and Sunny draws a wobbly circle. A paintbrush appears: an imperfect first step still belongs on the map."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "zh": "慢慢走的小橋",
+        "en": "The take-your-time bridge"
+      },
+      "body": {
+        "zh": "小橋旁有風鈴、長椅和一條新路。陽陽跑了兩步，回頭等你；糯米伸了個長長的懶腰。今天沒有計時器，你們想怎樣安排這一站？",
+        "en": "Beside a bridge are wind chimes, a bench and a new path. Sunny trots ahead, then waits; Mochi enjoys a long stretch. There is no timer today. What would you like to do?"
+      },
+      "options": [
+        {
+          "route": "explore",
+          "text": {
+            "zh": "只探索橋的另一端，再回來",
+            "en": "Explore just the other end of the bridge"
+          },
+          "response": {
+            "zh": "你們只走了一小段，卻發現水面有彩色倒影。小範圍的探索，也可以帶來新發現。",
+            "en": "A short walk reveals colourful reflections. A small exploration can still bring a discovery."
+          }
+        },
+        {
+          "route": "care",
+          "text": {
+            "zh": "坐一會，聽聽風鈴",
+            "en": "Sit for a moment and listen to the chimes"
+          },
+          "response": {
+            "zh": "糯米眯起眼，陽陽把頭放在前爪上。休息沒有扣分；牠們只是享受一起安靜的時間。",
+            "en": "Mochi narrows her eyes and Sunny rests his head on his paws. Rest costs no points; they simply enjoy a quiet moment together."
+          }
+        },
+        {
+          "route": "create",
+          "text": {
+            "zh": "用落葉排一個提醒休息的圖案",
+            "en": "Arrange fallen leaves into a rest reminder"
+          },
+          "response": {
+            "zh": "你們排出一個小月亮。陽陽打了個呵欠，糯米把最後一片葉子推好：計劃裡也可以有休息。",
+            "en": "You make a little moon. Sunny yawns and Mochi nudges the last leaf into place: rest can be part of a plan."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "zh": "三條有趣的小路",
+        "en": "Three interesting paths"
+      },
+      "body": {
+        "zh": "花園裡有觀星台、手作屋和樹蔭休息站。糯米和陽陽都想試試不同的事。你不需要立即決定最喜歡哪一條路；這一次想試甚麼？",
+        "en": "The garden has a lookout, a little workshop and a shady rest stop. Mochi and Sunny want to try different things. You do not need to decide which path is your favourite. What would you try this time?"
+      },
+      "options": [
+        {
+          "route": "create",
+          "text": {
+            "zh": "在手作屋做一個小作品",
+            "en": "Make something small in the workshop"
+          },
+          "response": {
+            "zh": "糯米幫你壓住紙角，陽陽叼來一條絲帶。你們發現：喜歡過程的哪一部分，比標籤更有意思。",
+            "en": "Mochi holds down a paper corner and Sunny brings a ribbon. Noticing which part you enjoy tells you more than a label."
+          }
+        },
+        {
+          "route": "explore",
+          "text": {
+            "zh": "到觀星台找一個新問題",
+            "en": "Look for a new question at the lookout"
+          },
+          "response": {
+            "zh": "陽陽望着天空歪頭，糯米把星星記在地圖上。你們帶走的不是答案，而是一個想繼續探索的問題。",
+            "en": "Sunny tilts his head at the sky while Mochi marks the map. You leave with a question to explore, not a final answer."
+          }
+        },
+        {
+          "route": "care",
+          "text": {
+            "zh": "到樹蔭下分享各自喜歡的事",
+            "en": "Share favourite things in the shade"
+          },
+          "response": {
+            "zh": "糯米喜歡細看，陽陽喜歡試試看。不同的偏好都可以留在同一張地圖上。",
+            "en": "Mochi likes looking closely; Sunny likes trying things out. Different preferences can belong on the same map."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "zh": "聽見不同的聲音",
+        "en": "Room for different voices"
+      },
+      "body": {
+        "zh": "糯米想走安靜的小徑，陽陽想看熱鬧的廣場。牠們一起停下來，看看地圖。你想怎樣幫大家聽見彼此？",
+        "en": "Mochi wants a quiet path and Sunny wants to see the lively square. They pause together over the map. How would you help make room for both ideas?"
+      },
+      "options": [
+        {
+          "route": "care",
+          "text": {
+            "zh": "輪流說出想法，先不急着決定",
+            "en": "Take turns sharing before deciding"
+          },
+          "response": {
+            "zh": "陽陽坐好聽，糯米把尾巴圍成一個圈。聽見彼此，並不代表一定要有相同的想法。",
+            "en": "Sunny sits to listen and Mochi curls her tail into a circle. Hearing each other does not require agreeing on everything."
+          }
+        },
+        {
+          "route": "create",
+          "text": {
+            "zh": "畫一條有安靜站和熱鬧站的路線",
+            "en": "Draw a route with a quiet and a lively stop"
+          },
+          "response": {
+            "zh": "你們畫出兩個休息點。計劃因為不同需要而變得更細緻，而不是有人必須輸。",
+            "en": "You draw two stops. Different needs make the plan more thoughtful; nobody has to lose."
+          }
+        },
+        {
+          "route": "explore",
+          "text": {
+            "zh": "先各看一小段，再交換發現",
+            "en": "Try a small part of each route and compare"
+          },
+          "response": {
+            "zh": "糯米找到花，陽陽找到音樂。小嘗試讓討論多了具體的經驗。",
+            "en": "Mochi finds flowers and Sunny finds music. Small trials give you real experiences to discuss."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "zh": "一起完成的小任務",
+        "en": "A small shared mission"
+      },
+      "body": {
+        "zh": "你們想在花園辦一場小聚會，只有一些紙、落葉和有限的時間。糯米負責細節，陽陽喜歡跑來跑去幫忙。你想先做甚麼？",
+        "en": "You are planning a small garden gathering with paper, fallen leaves and limited time. Mochi notices details and Sunny likes helping out. Where would you start?"
+      },
+      "options": [
+        {
+          "route": "create",
+          "text": {
+            "zh": "用現有材料做邀請卡",
+            "en": "Make invitations with what is available"
+          },
+          "response": {
+            "zh": "糯米蓋上腳印，陽陽搬來小籃子。你們把有限材料變成自己的風格。",
+            "en": "Mochi stamps a paw print and Sunny brings a basket. Limited materials become your own style."
+          }
+        },
+        {
+          "route": "care",
+          "text": {
+            "zh": "想想怎樣讓每位朋友都能舒服參加",
+            "en": "Think about making the gathering comfortable for everyone"
+          },
+          "response": {
+            "zh": "你們留了安靜角落和寬闊的小路。把不同需要放進計劃，也是一種合作。",
+            "en": "You leave a quiet corner and a wide path. Making room for different needs is part of teamwork."
+          }
+        },
+        {
+          "route": "explore",
+          "text": {
+            "zh": "走一圈，看看哪些東西可以借用",
+            "en": "Look around for things you could borrow"
+          },
+          "response": {
+            "zh": "陽陽找到可借的墊子，糯米記下要歸還的東西。先了解資源，再安排下一步。",
+            "en": "Sunny finds spare cushions and Mochi notes what to return. Learn what resources are available before planning the next step."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "zh": "還未完成的星圖",
+        "en": "The unfinished star map"
+      },
+      "body": {
+        "zh": "地圖快畫滿了，但有一條路暫時走不通。陽陽停下腳步，糯米把地圖轉了一個方向。遇到變化時，你想和牠們怎樣試下一步？",
+        "en": "The map is nearly full, but one path is temporarily closed. Sunny pauses and Mochi turns the map around. What would you try next together?"
+      },
+      "options": [
+        {
+          "route": "explore",
+          "text": {
+            "zh": "找一條可安全試行的小路",
+            "en": "Find a small, safe alternative path"
+          },
+          "response": {
+            "zh": "你們試走一小段，再回來確認。改路不會抹去之前的旅程。",
+            "en": "You try a short section and return to review it. Changing route does not erase the journey so far."
+          }
+        },
+        {
+          "route": "care",
+          "text": {
+            "zh": "先休息，再找熟悉花園的人問問",
+            "en": "Rest, then ask someone who knows the garden"
+          },
+          "response": {
+            "zh": "糯米在長椅上伸展，陽陽等着聽建議。求助也是可以放進計劃的一步。",
+            "en": "Mochi stretches on a bench and Sunny listens for advice. Asking for help can be a step in a plan."
+          }
+        },
+        {
+          "route": "create",
+          "text": {
+            "zh": "重新畫出兩個可行方案",
+            "en": "Draw two possible new plans"
+          },
+          "response": {
+            "zh": "你們畫了兩條虛線，留待試過後再補上。計劃可以保留未知和修改空間。",
+            "en": "You draw two dotted lines to revisit after trying them. A plan can leave room for uncertainty and change."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "zh": "把旅程帶回家",
+        "en": "Bring the journey home"
+      },
+      "body": {
+        "zh": "糯米和陽陽已經長大，地圖上滿是一起留下的小記號。這不是『變成完美的人』的證明，而是你曾探索、休息和作選擇的故事。最後，你想為這段旅程留下甚麼？",
+        "en": "Mochi and Sunny have grown, and your map is filled with small shared memories. It is not proof of becoming a perfect person; it is a story of exploring, resting and making choices. What would you like to leave at the end of this chapter?"
+      },
+      "options": [
+        {
+          "route": "care",
+          "text": {
+            "zh": "一個讓大家安心停留的角落",
+            "en": "A welcoming place to pause"
+          },
+          "response": {
+            "zh": "你們留下軟墊和一盞小燈。不管未來有甚麼感受，都可以停一停，向身邊的人尋求支持。",
+            "en": "You leave cushions and a small light. Whatever feelings come next, you can pause and seek support from people around you."
+          }
+        },
+        {
+          "route": "explore",
+          "text": {
+            "zh": "一張還留有空白的地圖",
+            "en": "A map with space for new discoveries"
+          },
+          "response": {
+            "zh": "陽陽把地圖捲好，糯米在角落畫了一顆星。你不用知道所有答案，也可以繼續探索。",
+            "en": "Sunny rolls up the map and Mochi adds a star. You can keep exploring without knowing every answer."
+          }
+        },
+        {
+          "route": "create",
+          "text": {
+            "zh": "一本記錄小嘗試的故事書",
+            "en": "A storybook of small experiments"
+          },
+          "response": {
+            "zh": "糯米壓平書頁，陽陽送來一支筆。你們把『我試過』寫進故事，讓下一頁仍然開放。",
+            "en": "Mochi smooths the pages and Sunny brings a pen. You write 'I tried' into the story and leave the next page open."
+          }
+        }
+      ]
+    }
+  ],
+  "endings": [
+    {
+      "route": "care",
+      "icon": "❀",
+      "title": {
+        "zh": "暖光花園",
+        "en": "The lantern garden"
+      },
+      "body": {
+        "zh": "你、糯米和陽陽把旅途上的發現變成一個溫暖的小花園。有人來聊天，有人安靜坐着；每種感受都有位置。牠們在燈下打盹，而你知道，照顧自己和向人求助都可以是下一步。",
+        "en": "You, Mochi and Sunny turn your discoveries into a welcoming garden. Some visitors chat; others sit quietly. There is room for different feelings. The pets nap beneath a lantern, and you know that caring for yourself and asking people for support can both be next steps."
+      }
+    },
+    {
+      "route": "explore",
+      "icon": "✦",
+      "title": {
+        "zh": "星光遠足",
+        "en": "The starlight trail"
+      },
+      "body": {
+        "zh": "你們把地圖掛在小屋門口，留下下一次出發的位置。陽陽背起小袋，糯米抬頭看星星。旅程沒有要求你永遠勇敢：可以前進、回頭、休息，也可以邀請可信任的人同行。",
+        "en": "You hang the map by the little house, leaving room for another journey. Sunny picks up his bag and Mochi looks at the stars. The trail does not demand endless bravery: you can move forward, turn back, rest or invite someone you trust along."
+      }
+    },
+    {
+      "route": "create",
+      "icon": "⌂",
+      "title": {
+        "zh": "夢想小工房",
+        "en": "The little possibility workshop"
+      },
+      "body": {
+        "zh": "地圖變成一本書，小屋變成可以一起試錯的工房。糯米看守彩筆，陽陽幫忙搬材料。你們收藏的不是完美作品，而是好奇、調整和合作的痕跡；下一個小點子，隨時可以開始。",
+        "en": "The map becomes a book and the house becomes a workshop where experiments are welcome. Mochi watches over the pencils and Sunny carries materials. You collect not perfect work, but traces of curiosity, adjustment and teamwork. Another small idea can begin whenever you choose."
+      }
+    }
+  ]
+}

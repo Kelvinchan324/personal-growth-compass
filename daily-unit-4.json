@@ -1,0 +1,4961 @@
+{
+  "unit": 4,
+  "lessons": [
+    {
+      "day": 121,
+      "unit": 4,
+      "title": {
+        "zh": "先聽懂，再想辦法",
+        "en": "Understand first, solve later"
+      },
+      "story": {
+        "zh": "朋友說：「我不想再參加比賽。」阿熙立即找出十個訓練方法，朋友卻更沉默。後來阿熙問：「你想我先聽，還是一起想方法？」朋友才說，困擾他的是和隊友的爭執，不是技術。",
+        "en": "A friend says, “I do not want to compete again.” Hei immediately lists ten training methods, but the friend grows quieter. Later Hei asks, “Would you like me to listen first or help think of options?” The friend explains that a conflict with a teammate—not skill—is the problem."
+      },
+      "concept": {
+        "zh": "同理不是猜中別人的心，而是願意確認。用自己的話簡短重述，再讓對方修正。別人可以不想講，你也不必獨自承擔所有困難。",
+        "en": "Empathy is not mind-reading; it involves checking. Briefly reflect what you heard in your own words and allow correction. Others may choose not to talk, and you do not have to carry every difficulty alone."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句最能確認朋友的需要？",
+            "en": "Which response best checks the friend’s need?"
+          },
+          "options": [
+            {
+              "zh": "你只是練習不夠",
+              "en": "You simply have not practised enough"
+            },
+            {
+              "zh": "聽起來很難受。你想我聽，還是一起想方法？",
+              "en": "That sounds difficult. Would listening or thinking together help?"
+            },
+            {
+              "zh": "我完全知道你所有感受",
+              "en": "I know exactly everything you feel"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這把原因先定了，可能錯過真正的困擾。",
+              "en": "This assumes the cause and may miss the actual concern."
+            },
+            {
+              "zh": "它提供選擇，也讓朋友保留決定權。",
+              "en": "This offers choices and keeps the decision with the friend."
+            },
+            {
+              "zh": "即使有類似經驗，也可能感受不同；可以改說「我想了解多一點」。",
+              "en": "Even similar experiences can feel different. Try “I would like to understand more.”"
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "安排一個聆聽流程。",
+            "en": "Arrange a listening routine."
+          },
+          "items": [
+            {
+              "zh": "問對方現在是否想談",
+              "en": "Ask whether they want to talk now"
+            },
+            {
+              "zh": "聆聽並簡短重述",
+              "en": "Listen and briefly reflect back"
+            },
+            {
+              "zh": "確認理解，再問需要哪種支持",
+              "en": "Check understanding, then ask what support they want"
+            }
+          ],
+          "explanation": {
+            "zh": "不逼問、不搶着解決，也不承諾把危險情況保密；安全問題應找可信成人幫忙。",
+            "en": "Do not pressure or rush to solve. Do not promise secrecy about danger; involve a trusted adult for safety concerns."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想練習哪種聆聽行動？",
+          "en": "Which listening action would I like to practise?"
+        },
+        "options": [
+          {
+            "zh": "不急着給建議",
+            "en": "Not rushing into advice"
+          },
+          {
+            "zh": "用一句話確認理解",
+            "en": "Checking my understanding in one sentence"
+          },
+          {
+            "zh": "尊重對方暫時不想說",
+            "en": "Respecting a wish not to talk yet"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "在普通對話中先讓對方說完。",
+          "en": "Let the other person finish in an ordinary conversation."
+        },
+        {
+          "zh": "用「我聽到你說＿＿，對嗎？」確認。",
+          "en": "Check with “I heard you say __; is that right?”"
+        },
+        {
+          "zh": "讓對方更正，不把更正視為失敗。",
+          "en": "Allow correction without treating it as failure."
+        }
+      ],
+      "home": {
+        "zh": "你想我先聆聽，還是一起想辦法？",
+        "en": "Would you prefer listening first or thinking together?"
+      }
+    },
+    {
+      "day": 122,
+      "unit": 4,
+      "title": {
+        "zh": "說「不」也可以有禮貌",
+        "en": "A respectful no"
+      },
+      "story": {
+        "zh": "同學請嘉把完整功課傳給他抄，說：「是朋友就幫我。」嘉想保留友誼，也不想違反學習規則。陽陽提醒她，關心朋友和保留界線可以同時存在。嘉回覆：「我不會傳答案，但可以和你一起看第一題的做法。」",
+        "en": "A classmate asks Ka to send completed homework to copy: “A real friend would help.” Ka values the friendship but does not want to break learning rules. Sunny reminds her that care and boundaries can coexist. Ka replies, “I will not send answers, but I can work through the first question with you.”"
+      },
+      "concept": {
+        "zh": "界線描述自己願意或不願意做甚麼，不是控制對方。你可以簡短、清楚地拒絕；不一定要提出替代方案，也不用用私人理由換取別人批准。",
+        "en": "A boundary describes what you are or are not willing to do; it does not control another person. A refusal can be brief and clear. Alternatives are optional, and you do not owe private reasons to obtain permission."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句既清楚又尊重？",
+            "en": "Which statement is clear and respectful?"
+          },
+          "options": [
+            {
+              "zh": "好吧，但你要永遠感激我",
+              "en": "Fine, but you must always be grateful"
+            },
+            {
+              "zh": "我不會傳答案，可以一起討論做法",
+              "en": "I will not send answers; we can discuss the method"
+            },
+            {
+              "zh": "你是個很差的人",
+              "en": "You are a terrible person"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "答應不願做的事，可能留下壓力和不滿。可直接表達界線。",
+              "en": "Agreeing against your wishes can leave pressure and resentment. State the boundary directly."
+            },
+            {
+              "zh": "它把拒絕放在行為上，並提供一個可選的合宜幫助。",
+              "en": "This refuses the action rather than attacking the person, with an optional suitable form of help."
+            },
+            {
+              "zh": "人身批評容易升級爭執；可改說自己不願做的事。",
+              "en": "A personal attack can escalate conflict. State what you are unwilling to do instead."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "整理一次表達界線的練習。",
+            "en": "Build a boundary-setting practice."
+          },
+          "items": [
+            {
+              "zh": "辨認自己不願意做的事",
+              "en": "Identify the action you are unwilling to take"
+            },
+            {
+              "zh": "用簡短句子說清楚",
+              "en": "State it in a short, clear sentence"
+            },
+            {
+              "zh": "若持續施壓，重申界線並尋求支持",
+              "en": "If pressure continues, restate it and seek support"
+            }
+          ],
+          "explanation": {
+            "zh": "拒絕不需要贏得辯論。若有威脅、欺凌或不安全感，離開並告訴可信成人。",
+            "en": "Refusal does not require winning a debate. If threatened, bullied or unsafe, leave and tell a trusted adult."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想為自己保留甚麼空間？",
+          "en": "What space would I like to protect?"
+        },
+        "options": [
+          {
+            "zh": "思考後才答應的時間",
+            "en": "Time to think before agreeing"
+          },
+          {
+            "zh": "不分享私人資料的選擇",
+            "en": "The choice not to share private information"
+          },
+          {
+            "zh": "用合適方法幫人的界線",
+            "en": "Boundaries around appropriate help"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用虛構情境練習，不必面對真實衝突。",
+          "en": "Practise with a fictional situation, not a real conflict."
+        },
+        {
+          "zh": "說一句「我不會＿＿，但可以＿＿」。替代方案可省略。",
+          "en": "Try “I will not __; I can __.” The alternative is optional."
+        },
+        {
+          "zh": "留意句子能否更短、更清楚。",
+          "en": "Notice whether it can be shorter and clearer."
+        }
+      ],
+      "home": {
+        "zh": "當我需要時間考慮時，可以用哪句說話？",
+        "en": "What could I say when I need time to consider?"
+      }
+    },
+    {
+      "day": 123,
+      "unit": 4,
+      "title": {
+        "zh": "把需要說清楚：我訊息工作室",
+        "en": "Say what you need: the I-message studio"
+      },
+      "story": {
+        "zh": "小組討論時，瑩還未說完，隊友已轉到下一個話題。她想喊「你從來不尊重我」。陽陽陪她把句子拆開：剛才發生甚麼？她有甚麼感受？希望對方做甚麼？瑩改說：「剛才我還未說完就轉話題，我有點失落。可以給我半分鐘講完嗎？」這不能保證對方一定配合，但較清楚表達了需要。",
+        "en": "In a group discussion, the team changes topic before Ying finishes. She wants to shout, “You never respect me.” Sunny helps separate what happened, how she feels and what she is asking. Ying tries, “The topic changed before I finished, and I felt disappointed. Could I have half a minute to finish?” This cannot guarantee agreement, but it makes her request clearer."
+      },
+      "concept": {
+        "zh": "「我訊息」不是把指責前面加一個「我」。它通常描述具體事件、自己的感受和可回應的請求。對方仍可有不同意見；遇到持續欺凌或威脅時，溝通技巧不能代替成人支援。",
+        "en": "An I-message is not an accusation with “I” added. It usually describes a specific event, your feeling and a request someone can respond to. Others may disagree; persistent bullying or threats require adult support, not communication skills alone."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句請求最具體？",
+            "en": "Which request is most specific?"
+          },
+          "options": [
+            {
+              "zh": "你要永遠尊重我所有意見",
+              "en": "You must always respect every opinion I have"
+            },
+            {
+              "zh": "可以讓我用半分鐘完成這個想法嗎？",
+              "en": "Could I have half a minute to finish this idea?"
+            },
+            {
+              "zh": "我覺得你就是一個自私的人",
+              "en": "I feel that you are a selfish person"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "「尊重」可以有很多意思，也不能要求別人同意所有意見。",
+              "en": "“Respect” can mean many things, and others need not agree with every view."
+            },
+            {
+              "zh": "它指出一個可實行、可商量的行動，對方較容易回應。",
+              "en": "This identifies an actionable, negotiable request that is easier to respond to."
+            },
+            {
+              "zh": "這仍是在評價對方，不是描述你自己的感受。",
+              "en": "This still judges the other person rather than describing your own feeling."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把句子配到它的作用。",
+            "en": "Match each sentence to its purpose."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "剛才我還未說完就轉了話題",
+                "en": "The topic changed before I finished"
+              },
+              "right": {
+                "zh": "描述具體事件",
+                "en": "Describe a specific event"
+              }
+            },
+            {
+              "left": {
+                "zh": "我有點失落",
+                "en": "I feel a little disappointed"
+              },
+              "right": {
+                "zh": "表達自己的感受",
+                "en": "Express my feeling"
+              }
+            },
+            {
+              "left": {
+                "zh": "可以給我半分鐘講完嗎？",
+                "en": "Could I have half a minute to finish?"
+              },
+              "right": {
+                "zh": "提出可回應的請求",
+                "en": "Make an actionable request"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "事件、感受、請求可以令句子更清晰。也可以先說需要暫停，稍後再談；安全和自願比套用句式重要。",
+            "en": "Event, feeling and request can clarify a message. You can also pause and talk later; safety and willingness matter more than following a formula."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想練習把哪一部分說得更清楚？",
+          "en": "Which part would I like to express more clearly?"
+        },
+        "options": [
+          {
+            "zh": "發生過的具體事件",
+            "en": "The specific event"
+          },
+          {
+            "zh": "自己的感受而非對人的評價",
+            "en": "My feeling rather than a judgement about someone"
+          },
+          {
+            "zh": "希望下一步怎樣做",
+            "en": "What I would like to happen next"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選一個虛構、輕微的意見不同情境。",
+          "en": "Choose a fictional, mild disagreement."
+        },
+        {
+          "zh": "用事件、感受、請求各寫或想一句。",
+          "en": "Write or think one sentence for event, feeling and request."
+        },
+        {
+          "zh": "看看請求是否具體，也讓對方有回應空間。",
+          "en": "Check that the request is specific and leaves room for a response."
+        }
+      ],
+      "home": {
+        "zh": "當彼此不同意時，我們可以怎樣提出一個小而清楚的請求？",
+        "en": "When we disagree, how could we make a small, clear request?"
+      }
+    },
+    {
+      "day": 124,
+      "unit": 4,
+      "title": {
+        "zh": "文字沒有表情：群組解碼",
+        "en": "Text has no face: decoding group chats"
+      },
+      "story": {
+        "zh": "群組有人回覆珊：「隨便你。」珊覺得對方在生氣，準備傳一張嘲諷圖片。陽陽指出，同一句文字可能是同意、疲累、趕時間，也可能是不滿，單靠這四個字未能確定。珊先問：「你是沒有偏好，還是覺得這個安排不合適？」對方說正在乘車，只是打得簡短。",
+        "en": "Someone replies “Whatever you want” in Shan’s group chat. She reads it as anger and prepares a mocking image. Sunny notes that the same text could express agreement, tiredness, haste or frustration. Shan asks, “Do you have no preference, or does this plan not work for you?” The other person explains they are travelling and typing briefly."
+      },
+      "concept": {
+        "zh": "文字缺少聲線和表情，容易令我們補上語氣。先確認意思，再處理不同意見；若內容已有明確侮辱或威脅，不用替它找藉口，可以保留相關證據並尋求成人支援。",
+        "en": "Text lacks tone and facial cues, so we often supply them. Clarify meaning before addressing disagreement. Explicit insults or threats do not need excuses; preserve relevant evidence and seek adult support."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪個回覆較能補足缺少的資訊？",
+            "en": "Which reply best fills the information gap?"
+          },
+          "options": [
+            {
+              "zh": "你每次都這樣，算吧",
+              "en": "You always do this; forget it"
+            },
+            {
+              "zh": "你是沒有偏好，還是想換一個安排？",
+              "en": "Do you have no preference, or would you like a different plan?"
+            },
+            {
+              "zh": "把對話轉發到大群組請大家評理",
+              "en": "Forward it to a bigger group for judgement"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "「每次」容易把這次意思不清變成更大的爭執。",
+              "en": "“Always” can turn one unclear message into a larger argument."
+            },
+            {
+              "zh": "它提供兩個可能意思，也讓對方說出第三種解釋。",
+              "en": "This offers possible meanings while leaving room for another explanation."
+            },
+            {
+              "zh": "公開轉傳可能侵犯私隱並令衝突升級；先在合適範圍確認。",
+              "en": "Public forwarding can compromise privacy and escalate conflict. Clarify within an appropriate setting first."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "替一則意思不清、沒有威脅的訊息安排下一步。",
+            "en": "Arrange a response to an unclear, non-threatening message."
+          },
+          "items": [
+            {
+              "zh": "先不傳嘲諷或責罵回覆",
+              "en": "Do not send a mocking or accusatory reply"
+            },
+            {
+              "zh": "提出簡短的意思確認問題",
+              "en": "Ask a brief clarifying question"
+            },
+            {
+              "zh": "按確認後的意思討論安排",
+              "en": "Discuss the plan using the clarified meaning"
+            }
+          ],
+          "explanation": {
+            "zh": "不是每次都要即時回覆。也可以約在較方便的時間談，避免在缺少資訊時不斷猜測。",
+            "en": "An immediate reply is not always needed. Arrange a better time rather than repeatedly guessing with limited information."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想在哪一刻停一停？",
+          "en": "When would I like to pause?"
+        },
+        "options": [
+          {
+            "zh": "看到很短的回覆時",
+            "en": "When I see a very short reply"
+          },
+          {
+            "zh": "想用表情圖諷刺別人時",
+            "en": "When I want to mock someone with an image"
+          },
+          {
+            "zh": "想把私人對話轉傳時",
+            "en": "When I want to forward a private conversation"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用故事中的一句訊息練習。",
+          "en": "Practise with a message from the story."
+        },
+        {
+          "zh": "想兩個可能意思，不把任何一個當事實。",
+          "en": "Think of two possible meanings without treating either as fact."
+        },
+        {
+          "zh": "寫一句不帶指責的確認問題。",
+          "en": "Write one clarifying question without blame."
+        }
+      ],
+      "home": {
+        "zh": "同一句文字，用不同語氣讀，意思會怎樣改變？",
+        "en": "How does the same text change when read in different tones?"
+      }
+    },
+    {
+      "day": 125,
+      "unit": 4,
+      "title": {
+        "zh": "修補小失誤：道歉後可以做甚麼？",
+        "en": "Repairing a small mistake: after sorry"
+      },
+      "story": {
+        "zh": "分組時，航不小心把隊友的草稿刪了。他立刻說「對不起」，又擔心承認更多會被責怪，便想當事情完了。糯米提醒他，修補包括承認發生了甚麼、聆聽影響和商量可行行動。航說清楚是自己誤刪，提出一起找備份；他也知道，隊友不必立即說「沒關係」。",
+        "en": "During group work, Hong accidentally deletes a teammate’s draft. He quickly apologises and hopes that ends the matter because he fears blame. Mochi suggests that repair also involves naming what happened, listening to its impact and discussing an action. Hong acknowledges the deletion and offers to look for a backup together. He understands that his teammate need not immediately say it is fine."
+      },
+      "concept": {
+        "zh": "道歉不等於要求對方立即原諒。可以承認自己的行動而不貶低整個自己，再提出實際修補和預防方法。事故、責任和人的價值是不同的事。",
+        "en": "An apology does not require immediate forgiveness. Acknowledge your action without dismissing your whole self, then discuss repair and prevention. An accident, responsibility and a person’s worth are different things."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句較完整地承認行動與影響？",
+            "en": "Which statement more fully acknowledges action and impact?"
+          },
+          "options": [
+            {
+              "zh": "如果你不開心，那就對不起吧",
+              "en": "Sorry if you happen to be upset"
+            },
+            {
+              "zh": "我誤刪了你的草稿，令你失去剛才的工作。我們可一起找備份嗎？",
+              "en": "I deleted your draft by mistake and lost your work. Could we look for a backup together?"
+            },
+            {
+              "zh": "我已說對不起，你不能再生氣",
+              "en": "I apologised, so you cannot be angry"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這把焦點放在對方的反應，未說清楚自己的行動。",
+              "en": "This focuses on the other person’s reaction without naming your action."
+            },
+            {
+              "zh": "它承認發生的事和影響，並提出可選的修補。",
+              "en": "This names what happened and its impact, with an optional repair action."
+            },
+            {
+              "zh": "感受不能由道歉自動取消。對方可以需要時間。",
+              "en": "An apology cannot cancel someone’s feelings. They may need time."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "整理一次小失誤的修補流程。",
+            "en": "Arrange a repair process for a small mistake."
+          },
+          "items": [
+            {
+              "zh": "清楚承認發生的行動",
+              "en": "Clearly acknowledge the action"
+            },
+            {
+              "zh": "聆聽影響，商量可行修補",
+              "en": "Listen to its impact and discuss a practical repair"
+            },
+            {
+              "zh": "落實安排，找方法減少再次發生",
+              "en": "Follow through and reduce the chance of repetition"
+            }
+          ],
+          "explanation": {
+            "zh": "修補的規模應配合實際情況。不是答應所有要求，也不是獨自承擔本來不屬於自己的責任。",
+            "en": "Repair should fit the situation. It does not mean agreeing to every demand or taking responsibility that is not yours."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想練習哪一種修補能力？",
+          "en": "Which repair skill would I like to practise?"
+        },
+        "options": [
+          {
+            "zh": "說清楚自己做了甚麼",
+            "en": "Naming what I did"
+          },
+          {
+            "zh": "聽見影響而不立即辯解",
+            "en": "Hearing the impact without immediately defending"
+          },
+          {
+            "zh": "提出和落實一個可行行動",
+            "en": "Offering and following through on a practical action"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用虛構的刪錯文件故事練習。",
+          "en": "Practise with the fictional deleted-file story."
+        },
+        {
+          "zh": "寫一句承認行動，再提一個修補選項。",
+          "en": "Write one acknowledgement and offer one repair option."
+        },
+        {
+          "zh": "留一句容許對方需要時間的說話。",
+          "en": "Leave room for the other person to need time."
+        }
+      ],
+      "home": {
+        "zh": "除了「對不起」，甚麼實際行動能幫助修補？",
+        "en": "Besides “sorry,” what practical action can help repair a mistake?"
+      }
+    },
+    {
+      "day": 126,
+      "unit": 4,
+      "title": {
+        "zh": "分享之前，問一問",
+        "en": "Ask before sharing"
+      },
+      "story": {
+        "zh": "班級活動後，子晴找到一張朋友扮鬼臉的合照，覺得很有趣，想放上小組群組。朋友之前答應拍照，但沒有談過分享。子晴問：「我可以把這張放在我們的小組群嗎？不想也沒關係。」朋友說寧願不要。子晴把照片留在私人相簿，沒有追問理由，也不叫其他人轉發。陽陽提醒，答應拍照不等於答應所有用途；已經答應的人也可能改變想法，需要一起找補救方法。",
+        "en": "After a class activity, Ching finds a funny group photo and wants to put it in a group chat. Her friend agreed to be photographed, but they did not discuss sharing. Ching asks: “May I post this one in our small group? It is okay to say no.” The friend prefers not to, so Ching does not post it or ask others to forward it. Sunny points out that agreeing to a photo does not mean agreeing to every use. Someone may also change their mind, in which case they can work on a repair together."
+      },
+      "concept": {
+        "zh": "分享照片、錄音或別人的故事前，要清楚問用途和對象，接受拒絕。這個活動不需要上載任何真實照片或私人內容。",
+        "en": "Before sharing a photo, recording or another person’s story, clarify the use and audience and accept a no. This activity needs no real photo or private content."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "朋友說不想分享，怎樣回應較尊重？",
+            "en": "What respects a friend who does not want the photo shared?"
+          },
+          "options": [
+            {
+              "zh": "只有幾個人看，照放也沒問題。",
+              "en": "Only a few people will see it, so post anyway."
+            },
+            {
+              "zh": "好，我不放；我們可以選不包含你的圖片。",
+              "en": "Okay, I will not post it; we can choose an image without you."
+            },
+            {
+              "zh": "你一定要講出原因才可以拒絕。",
+              "en": "You must explain why before you can refuse."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "小群組仍然是分享範圍，不能代替當事人同意。",
+              "en": "A small group is still an audience; its size does not replace permission."
+            },
+            {
+              "zh": "接受界線，同時尋找不需要施壓的替代方案。",
+              "en": "This accepts a boundary and offers an alternative without pressure."
+            },
+            {
+              "zh": "拒絕不應以披露私人理由作條件。",
+              "en": "Refusing should not depend on revealing private reasons."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "配對每個情況的下一步。",
+            "en": "Match each situation to a next step."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "只同意拍攝，未問分享",
+                "en": "Agreed to taking, not sharing, a photo"
+              },
+              "right": {
+                "zh": "先問清分享用途和對象",
+                "en": "Ask about the use and audience first"
+              }
+            },
+            {
+              "left": {
+                "zh": "對方不想公開",
+                "en": "The person does not want it posted"
+              },
+              "right": {
+                "zh": "不發布，接受界線",
+                "en": "Do not post; accept the boundary"
+              }
+            },
+            {
+              "left": {
+                "zh": "不小心已經發布",
+                "en": "It was accidentally posted"
+              },
+              "right": {
+                "zh": "停止轉發、盡快移除並求助處理",
+                "en": "Stop forwarding, remove it promptly and seek help"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "移除不保證網上副本都消失。如果被威脅、嘲笑或感到不安全，找可信任成人或學校協助，不用獨自處理。",
+            "en": "Removing a post does not guarantee every copy disappears. Seek a trusted adult or school support for threats, ridicule or unsafe situations."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想記住哪個分享前問題？",
+          "en": "Which pre-sharing question would I like to remember?"
+        },
+        "options": [
+          {
+            "zh": "對方有同意這個用途嗎？",
+            "en": "Did they agree to this use?"
+          },
+          {
+            "zh": "誰會看見或再轉發？",
+            "en": "Who may see or forward it?"
+          },
+          {
+            "zh": "有沒有不含私人內容的替代品？",
+            "en": "Is there a non-private alternative?"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用虛構照片卡，不用開啟私人相簿。",
+          "en": "Use an imaginary photo card, not your private gallery."
+        },
+        {
+          "zh": "寫一句包含用途、對象和可拒絕的詢問。",
+          "en": "Write a request naming use, audience and permission to decline."
+        },
+        {
+          "zh": "想一個被拒絕後也能繼續活動的替代方案。",
+          "en": "Think of an alternative that keeps the activity going after a no."
+        }
+      ],
+      "home": {
+        "zh": "家中分享孩子照片前，可以怎樣先取得孩子意見？",
+        "en": "How could family ask for a child’s views before sharing their photo?"
+      }
+    },
+    {
+      "day": 127,
+      "unit": 4,
+      "title": {
+        "zh": "先問清楚，再找交集",
+        "en": "Ask, then find common ground"
+      },
+      "story": {
+        "zh": "小組想在午間辦活動。阿森想要熱鬧的問答遊戲，慧琳卻提議安靜的拼圖角。阿森原本以為她不喜歡和大家玩。慧琳解釋，午間很吵，她想有一個可以慢慢參與的地方；阿森則想讓新同學容易加入。糯米把兩人的想法放在地圖上：不同形式，可能有相同的歡迎目的。他們試辦兩個小區，參加者可自行選擇，之後再看看人數與動線，而不是要求其中一人承認自己想錯。",
+        "en": "The group plans a lunchtime activity. Sam wants a lively quiz, while Wai Lam suggests a quiet puzzle corner. Sam first assumes she dislikes joining others. Wai Lam explains that lunchtime is noisy and she wants a space where people can join slowly. Sam wants newcomers to feel included. Mochi places both ideas on a map: different formats can share a welcoming purpose. They try two small zones with free choice and later review attendance and movement, rather than requiring either person to admit that their preference is wrong."
+      },
+      "concept": {
+        "zh": "同理不等於必須同意。先了解對方在乎的條件，再找可以共存或小規模試驗的安排；也可能仍有分歧。",
+        "en": "Empathy does not require agreement. Understand what matters to each person, then look for coexistence or a small trial; disagreement may remain."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪個問題能幫助了解慧琳？",
+            "en": "Which question helps understand Wai Lam?"
+          },
+          "options": [
+            {
+              "zh": "你係咪根本不喜歡大家？",
+              "en": "Do you just dislike everyone?"
+            },
+            {
+              "zh": "你想讓參加者有怎樣的體驗？",
+              "en": "What experience would you like participants to have?"
+            },
+            {
+              "zh": "多數人想玩問答，你不用說了。",
+              "en": "Most want a quiz, so stop talking."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這把偏好解讀成人際評價，可能令她更難解釋。",
+              "en": "This turns a preference into a judgement about relationships."
+            },
+            {
+              "zh": "問題聚焦她重視的體驗，不先假設原因。",
+              "en": "This asks about what matters without assuming the reason."
+            },
+            {
+              "zh": "多數選擇不能代替聆聽不同需要。",
+              "en": "A majority preference does not replace listening to different needs."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "替兩種提議安排一次公平的討論。",
+            "en": "Arrange a fair discussion of two proposals."
+          },
+          "items": [
+            {
+              "zh": "各自說明在乎的條件，不猜動機",
+              "en": "Each person explains conditions that matter, without guessed motives"
+            },
+            {
+              "zh": "找共同目的和仍有分歧之處",
+              "en": "Identify shared aims and remaining differences"
+            },
+            {
+              "zh": "商量可行試驗，約定回顧方式",
+              "en": "Agree a feasible trial and how to review it"
+            }
+          ],
+          "explanation": {
+            "zh": "共同目的不會自動消除空間或時間限制；需要具體安排，也可以請老師協助。",
+            "en": "Shared aims do not remove limits on space or time; practical planning or teacher help may be needed."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "有分歧時，我想多練哪一步？",
+          "en": "What would I like to practise during disagreement?"
+        },
+        "options": [
+          {
+            "zh": "問對方在乎甚麼",
+            "en": "Asking what matters to the other person"
+          },
+          {
+            "zh": "清楚表達自己的條件",
+            "en": "Explaining my own conditions"
+          },
+          {
+            "zh": "容許兩種方式並存",
+            "en": "Allowing two approaches to coexist"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用故事中的兩種午間活動列出不同條件。",
+          "en": "List the different conditions for the story’s two lunchtime activities."
+        },
+        {
+          "zh": "找一個共同目的；如果找不到，可以寫暫時未知。",
+          "en": "Find one shared aim, or write “not yet known”."
+        },
+        {
+          "zh": "設計一個小試驗和一個回顧問題，不評分人的性格。",
+          "en": "Design a small trial and one review question, without rating personalities."
+        }
+      ],
+      "home": {
+        "zh": "同一家庭裡，不同的休息方式可以怎樣共存？",
+        "en": "How can different ways of resting coexist in one family?"
+      }
+    },
+    {
+      "day": 128,
+      "unit": 4,
+      "title": {
+        "zh": "幫忙，也可以有範圍",
+        "en": "Helping can have a boundary"
+      },
+      "story": {
+        "zh": "阿晴答應教同學做一道數學題。同學後來把整份功課傳給她，希望她晚上逐題解答。阿晴想維持友誼，卻也需要完成自己的事情。陽陽拿出三張合作卡：可提供的協助、可用時間、其他支援。阿晴回覆：「我可以花十分鐘講第一題的方法，其他題你先試，明天可問老師。」她沒有承諾隨時在線，也沒有把對方當成麻煩。清楚的範圍讓協助更容易持續。",
+        "en": "Ching agrees to help a classmate understand one maths problem. Later the classmate sends the whole worksheet and asks for explanations that evening. Ching wants to support the friendship but has her own work. Sunny lays out three cards: available help, available time and other support. Ching says she can spend ten minutes explaining the first method; the classmate can try the rest and ask the teacher tomorrow. She promises neither constant availability nor unlimited work. A clear scope makes help more sustainable."
+      },
+      "concept": {
+        "zh": "願意幫忙不等於無限供應時間或代做。清楚說明範圍、時間和其他支援，能同時尊重雙方。",
+        "en": "Willingness to help does not mean unlimited time or doing the work for someone. Scope, timing and other support can respect both people."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "如果阿晴今晚真的沒有時間，哪種回應可用？",
+            "en": "If Ching genuinely has no time tonight, which response could work?"
+          },
+          "options": [
+            {
+              "zh": "今晚不行，明天小息可一起看第一題。",
+              "en": "Not tonight; we could look at the first problem during tomorrow’s break."
+            },
+            {
+              "zh": "今晚我不能幫，你可以先記下卡住的步驟再問老師。",
+              "en": "I cannot help tonight; note where you are stuck and ask the teacher."
+            },
+            {
+              "zh": "我可以指出課本的例題位置，但不能逐題解答。",
+              "en": "I can point to the textbook example, but cannot explain every question."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "提供具體可行的時間，但只在真的願意和有空時承諾。",
+              "en": "Offer a specific time only if it is genuinely available and wanted."
+            },
+            {
+              "zh": "拒絕當下協助仍可提供其他方向，不用替對方負責全部進度。",
+              "en": "Declining immediate help can still offer a direction without owning their whole progress."
+            },
+            {
+              "zh": "小範圍資訊支援也是幫助，不必等同代做功課。",
+              "en": "A small piece of information can help without doing the assignment."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "整理一個清楚的協助提議。",
+            "en": "Arrange a clear offer of help."
+          },
+          "items": [
+            {
+              "zh": "確認自己願意和能提供的部分",
+              "en": "Check what help you want and are able to offer"
+            },
+            {
+              "zh": "說明範圍與時間",
+              "en": "State the scope and timing"
+            },
+            {
+              "zh": "需要時指出其他支援，不替對方承諾",
+              "en": "Suggest other support without making promises for someone else"
+            }
+          ],
+          "explanation": {
+            "zh": "對方可能失望，但這不代表界線錯了。如果對方持續施壓或威脅，找可信任成人協助。",
+            "en": "The other person may feel disappointed; that does not make the boundary wrong. Seek adult help for persistent pressure or threats."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "幫忙時，我想更清楚甚麼？",
+          "en": "What would I like to clarify when helping?"
+        },
+        "options": [
+          {
+            "zh": "可以提供的範圍",
+            "en": "The scope I can offer"
+          },
+          {
+            "zh": "自己的可用時間",
+            "en": "My available time"
+          },
+          {
+            "zh": "其他可求助方向",
+            "en": "Other sources of support"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構人物選一個小協助，不用代做真實功課。",
+          "en": "Choose a small offer for a fictional character, not someone’s real homework."
+        },
+        {
+          "zh": "用一句話加入範圍和時間。",
+          "en": "Add scope and timing in one sentence."
+        },
+        {
+          "zh": "檢查有沒有承諾別人一定會幫，改成可詢問的方向。",
+          "en": "Check that you have not promised someone else’s help; suggest asking instead."
+        }
+      ],
+      "home": {
+        "zh": "家人互相幫忙時，怎樣先問「你現在方便嗎」？",
+        "en": "How can family check whether someone is available before asking for help?"
+      }
+    },
+    {
+      "day": 129,
+      "unit": 4,
+      "title": {
+        "zh": "叫對名字，留心對方",
+        "en": "Names, care and a small repair"
+      },
+      "story": {
+        "zh": "交換活動來了一位新同學，子朗第一次介紹他時讀錯了名字。有人笑了，子朗也覺得尷尬。陽陽遞來一張修補卡：「不好意思，我想讀對。你願意再說一次嗎？」新同學示範後，子朗跟著試一次，沒有要求對方再講自己的背景。他也請旁邊同學停止拿名字開玩笑。小失誤可以修正，重點是留心對方希望如何被稱呼，而不是用很長的道歉讓對方反過來安慰自己。",
+        "en": "At an exchange activity, Long mispronounces a new classmate’s name while introducing them. Someone laughs, and Long feels embarrassed. Sunny offers a repair card: “Sorry, I would like to say it correctly. Would you be willing to say it again?” The classmate demonstrates, and Long tries once without asking for personal background. He also asks others to stop joking about the name. A small mistake can be repaired by attending to how someone wants to be addressed, rather than making a long apology that requires them to provide reassurance."
+      },
+      "concept": {
+        "zh": "尊重可以是一個小而具體的修正：詢問、聆聽和按對方意願稱呼。不要求對方披露背景，也不把陌生的名字當笑話。",
+        "en": "Respect can be a small concrete repair: ask, listen and use the person’s preferred form of address. Do not demand background details or treat an unfamiliar name as a joke."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "子朗可以怎樣完成這次修補？",
+            "en": "How could Long follow through on the repair?"
+          },
+          "options": [
+            {
+              "zh": "簡短道歉，問對方希望怎樣稱呼",
+              "en": "Apologise briefly and ask how they would like to be addressed"
+            },
+            {
+              "zh": "如果對方願意，聽一次示範再嘗試",
+              "en": "If they are willing, listen to an example and try again"
+            },
+            {
+              "zh": "停止名字玩笑，繼續正常邀請對方參與",
+              "en": "Stop name jokes and continue including them normally"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "把注意力放在對方的選擇，不需要追問私人原因。",
+              "en": "Focus on their choice without asking for private reasons."
+            },
+            {
+              "zh": "練習可以表示用心，但對方沒有義務反覆教到你滿意。",
+              "en": "Practice can show care, but the person is not obliged to teach repeatedly until you are satisfied."
+            },
+            {
+              "zh": "修補不只是一句話，也包括之後怎樣相處。",
+              "en": "Repair includes what happens next, not just a sentence."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "整理一次簡短、尊重的修正。",
+            "en": "Arrange a brief respectful correction."
+          },
+          "items": [
+            {
+              "zh": "承認小失誤，不責怪對方名字難讀",
+              "en": "Acknowledge the mistake without blaming the name"
+            },
+            {
+              "zh": "詢問對方願意提供的稱呼或示範",
+              "en": "Ask for a form of address or example they wish to offer"
+            },
+            {
+              "zh": "按對方意願使用，回到正常互動",
+              "en": "Use their preference and return to normal interaction"
+            }
+          ],
+          "explanation": {
+            "zh": "可用故事中的虛構名字練習，不需要輸入真實同學姓名或背景。持續嘲笑應找老師協助處理。",
+            "en": "Use fictional names; no real classmates’ names or backgrounds are needed. Seek teacher help for persistent ridicule."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想留意哪個小細節？",
+          "en": "Which small detail would I like to notice?"
+        },
+        "options": [
+          {
+            "zh": "按對方意願稱呼",
+            "en": "Using someone’s preferred form of address"
+          },
+          {
+            "zh": "讓道歉簡短而具體",
+            "en": "Keeping an apology brief and concrete"
+          },
+          {
+            "zh": "不把差異當笑話",
+            "en": "Not treating differences as jokes"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構人物寫一句修正說話。",
+          "en": "Write a correction for a fictional character."
+        },
+        {
+          "zh": "檢查是否要求對方安慰自己或交代背景。",
+          "en": "Check whether it demands reassurance or background details."
+        },
+        {
+          "zh": "加上一個之後可做的尊重行動。",
+          "en": "Add one respectful follow-up action."
+        }
+      ],
+      "home": {
+        "zh": "犯小失誤後，怎樣把注意力放回對方需要，而不是只顧自己的尷尬？",
+        "en": "After a small mistake, how can we attend to the other person instead of only our own embarrassment?"
+      }
+    },
+    {
+      "day": 130,
+      "unit": 4,
+      "title": {
+        "zh": "被聽見，不等於一定被採納",
+        "en": "Being heard is not always being chosen"
+      },
+      "story": {
+        "zh": "小隊最後選了短劇，而不是阿熙提議的問答。他有點失望，也懷疑大家根本沒有聽。他們回看討論紀錄，發現問答需要的器材當天借不到，但可以保留其中兩條問題作結尾。糯米提醒，聆聽不一定等於採納，卻應讓人知道考慮了甚麼和為甚麼。阿熙仍可不喜歡結果，也可以要求下次先說清比較準則，讓不同想法被公平看見。",
+        "en": "The team chooses a short play rather than Hei’s quiz idea. He feels disappointed and wonders whether anyone listened. Their notes show that the quiz equipment is unavailable that day, but two questions could become the ending. Mochi explains that listening does not always mean adopting an idea, yet people should understand what was considered and why. Hei may still dislike the result and ask for clearer comparison criteria next time so different ideas receive a fair hearing."
+      },
+      "concept": {
+        "zh": "尊重討論包括理解、說明理由和公平機會，不保證每個提議都被選。可以對結果失望，也繼續清楚表達需要。",
+        "en": "Respectful discussion includes understanding, reasons and a fair opportunity, not a guarantee that every proposal is selected."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "阿熙想知道是否被認真考慮，可以怎樣問？",
+            "en": "How could Hei ask whether his idea was seriously considered?"
+          },
+          "options": [
+            {
+              "zh": "可以說明這次比較了哪些條件嗎？",
+              "en": "Could you explain which conditions were compared?"
+            },
+            {
+              "zh": "我的提議有哪部分能保留或下次再試？",
+              "en": "Is there a part to keep or try another time?"
+            },
+            {
+              "zh": "下次可否先讓每人完整說明，再作決定？",
+              "en": "Could everyone explain fully before a decision next time?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "詢問理由能增加透明度，不等於要求推翻所有安排。",
+              "en": "Asking for reasons improves transparency without demanding a complete reversal."
+            },
+            {
+              "zh": "保留部分想法是可能選項，但不是必須的安慰獎。",
+              "en": "Keeping part of an idea is an option, not a required consolation prize."
+            },
+            {
+              "zh": "把需要轉成可實行的程序，比猜測別人不重視自己更清楚。",
+              "en": "A practical process request is clearer than guessing that others do not value you."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把討論中的行動配到它的目的。",
+            "en": "Match discussion actions to their purposes."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "重述提議的重點",
+                "en": "Restate the proposal’s main point"
+              },
+              "right": {
+                "zh": "確認理解",
+                "en": "Check understanding"
+              }
+            },
+            {
+              "left": {
+                "zh": "交代器材限制",
+                "en": "Explain the equipment constraint"
+              },
+              "right": {
+                "zh": "說明決定理由",
+                "en": "Explain a decision"
+              }
+            },
+            {
+              "left": {
+                "zh": "留時間給較少發言的人",
+                "en": "Make time for quieter contributors"
+              },
+              "right": {
+                "zh": "提供參與機會",
+                "en": "Provide an opportunity to participate"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "這些行動支持公平過程，但不保證所有結果令人滿意。",
+            "en": "These actions support a fair process without guaranteeing everyone likes the result."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "討論時，我較在乎哪個部分？",
+          "en": "Which part of discussion matters to me now?"
+        },
+        "options": [
+          {
+            "zh": "有完整表達機會",
+            "en": "A full chance to explain"
+          },
+          {
+            "zh": "知道考慮的條件",
+            "en": "Knowing the conditions considered"
+          },
+          {
+            "zh": "可以提出下一次改進",
+            "en": "Being able to suggest improvements"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用故事寫一句詢問理由的問題。",
+          "en": "Write a question about the story’s decision."
+        },
+        {
+          "zh": "選一個可以改善的討論步驟。",
+          "en": "Choose one discussion step to improve."
+        },
+        {
+          "zh": "分開「不喜歡結果」和「過程是否公平」兩個問題。",
+          "en": "Separate disliking the result from asking whether the process was fair."
+        }
+      ],
+      "home": {
+        "zh": "家庭作決定後，可以怎樣交代理由，讓未被選的意見也被尊重？",
+        "en": "How can family explain decisions while respecting ideas not selected?"
+      }
+    },
+    {
+      "day": 131,
+      "unit": 4,
+      "title": {
+        "zh": "看見被冷落的人",
+        "en": "Noticing someone left out"
+      },
+      "story": {
+        "zh": "分組時，新同學站在旁邊，幾次想開口都沒有空隙。芷恩想幫忙，又怕突然公開點名令對方更尷尬。陽陽給她幾個低壓選擇：私下問是否想加入、留一個可選角色、請老師協助分組。她先輕聲說：「我們這裡還有位置，你想一起嗎？不想也可以。」對方點頭後，她簡單介紹正在做的事。若冷落是持續針對或伴隨嘲笑，她知道應找老師，不必自己處理所有關係問題。",
+        "en": "During grouping, a new classmate stands nearby and cannot find a gap to speak. Tsz Yan wants to help without publicly singling them out. Sunny offers low-pressure choices: ask privately whether they want to join, offer a role or ask the teacher to support grouping. She quietly says there is space and asks if they would like to join, with room to decline. When they agree, she explains the current task. Persistent targeting or ridicule would need teacher support rather than solving every relationship issue herself."
+      },
+      "concept": {
+        "zh": "包容可以從小邀請和清楚起步開始，但不替別人決定感受或逼他參與。持續排斥或欺凌需要可信任成人協助。",
+        "en": "Inclusion can begin with a small invitation and clear starting point without deciding someone’s feelings or forcing participation. Persistent exclusion or bullying needs trusted adult support."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "想降低對方加入的壓力，可以怎樣做？",
+            "en": "What could reduce pressure when inviting someone?"
+          },
+          "options": [
+            {
+              "zh": "私下給一個可拒絕的邀請",
+              "en": "Offer a private invitation that can be declined"
+            },
+            {
+              "zh": "簡單說明正在做的事，讓他知道怎樣開始",
+              "en": "Briefly explain the task so they know how to start"
+            },
+            {
+              "zh": "請老師協助安排分組，而不公開猜測原因",
+              "en": "Ask the teacher to help with grouping without public guesses about why"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "保留選擇權，不把接受邀請當作感謝你的條件。",
+              "en": "Keep the choice open; accepting is not a condition of gratitude."
+            },
+            {
+              "zh": "具體資訊可減少入門困難，不需要對方立即熱情表現。",
+              "en": "Concrete information can ease entry without demanding instant enthusiasm."
+            },
+            {
+              "zh": "合適的成人支援可以處理整體安排，不需學生獨力解決。",
+              "en": "Appropriate adult support can address the wider arrangement."
+            }
+          ]
+        },
+        {
+          "type": "pick",
+          "question": {
+            "zh": "替故事小隊選兩張友善起步卡。",
+            "en": "Choose two welcoming-start cards for the fictional team."
+          },
+          "choose": 2,
+          "options": [
+            {
+              "zh": "可選的小角色",
+              "en": "An optional small role"
+            },
+            {
+              "zh": "一句清楚的任務介紹",
+              "en": "A clear one-sentence task introduction"
+            },
+            {
+              "zh": "不公開追問私人原因",
+              "en": "No public questioning of private reasons"
+            },
+            {
+              "zh": "需要時請老師協助",
+              "en": "Teacher support when needed"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "小角色能提供起點，但不應永遠把新人留在邊緣。",
+              "en": "A small role offers a start but should not keep newcomers peripheral forever."
+            },
+            {
+              "zh": "說明目前做到哪一步，比只說加入吧更具體。",
+              "en": "Explaining the current step is clearer than simply saying join us."
+            },
+            {
+              "zh": "尊重私人空間，不代表忽略持續的不友善行為。",
+              "en": "Respecting privacy does not mean ignoring persistent unkindness."
+            },
+            {
+              "zh": "遇到持續排斥或不安全情況，不必獨自調解。",
+              "en": "Persistent exclusion or unsafe situations do not require mediation alone."
+            }
+          ],
+          "explanation": {
+            "zh": "選卡是故事練習，不要求你接近不安全的人或公開任何同學經歷。",
+            "en": "Card choices are a story exercise; no approaching unsafe people or revealing classmates’ experiences is required."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想多留意哪種加入門檻？",
+          "en": "Which barrier to joining would I like to notice?"
+        },
+        "options": [
+          {
+            "zh": "不知道怎樣開始",
+            "en": "Not knowing how to start"
+          },
+          {
+            "zh": "沒有發言空隙",
+            "en": "No gap to speak"
+          },
+          {
+            "zh": "缺少可選角色",
+            "en": "No available role choices"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構小隊寫一句低壓邀請。",
+          "en": "Write a low-pressure invitation for the fictional team."
+        },
+        {
+          "zh": "加入可拒絕和可求助的安排。",
+          "en": "Include room to decline and seek help."
+        },
+        {
+          "zh": "想一個清楚起步的方法，不需要找真實同學試驗。",
+          "en": "Think of a clear starting point without testing it on a real classmate."
+        }
+      ],
+      "home": {
+        "zh": "怎樣提供陪伴而不替別人決定他一定寂寞？",
+        "en": "How can we offer company without deciding someone must be lonely?"
+      }
+    },
+    {
+      "day": 132,
+      "unit": 4,
+      "title": {
+        "zh": "先問：你想在哪裡聽回饋？",
+        "en": "Where would you like feedback?"
+      },
+      "story": {
+        "zh": "家朗替校園展覽試講介紹詞，中途讀錯了一個名稱。朋友在大家面前即時大聲糾正，他更難繼續。朋友原意是幫忙，但家朗想先把整段練完，再私下聽建議。Sunny拿出兩張卡：「內容」和「方式」。同一項有用資訊，選擇不同時機和地方，可以有不同效果。家朗可以說明希望怎樣收回饋；朋友也可以先問他要即時提示還是事後整理。這不代表所有回饋只能私下說；若涉及即時安全，應及時提醒並找適當協助，而不是等表演結束。",
+        "en": "Ka Long is rehearsing an introduction for a school exhibition and misreads a name. A friend corrects him loudly in front of everyone, making it harder to continue. The friend means to help, but Ka Long would prefer to finish and hear suggestions privately. Sunny sets out two cards: content and delivery. The same useful information can have a different effect depending on timing and setting. Ka Long can explain his preference, and the friend can ask whether he wants immediate cues or a later summary. This does not mean every correction must wait: an immediate safety issue should be raised promptly with appropriate help."
+      },
+      "concept": {
+        "zh": "回饋要考慮內容、時機和對方的選擇。尊重不等於只說好話，也不等於要求對方接受令人難堪的方式。",
+        "en": "Feedback involves content, timing and the recipient’s choice. Respect means neither praise alone nor accepting an embarrassing delivery."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "朋友下次可以先怎樣問？",
+            "en": "What could the friend ask before the next rehearsal?"
+          },
+          "options": [
+            {
+              "zh": "你想我即時提示，還是完成後說？",
+              "en": "Would you like cues now or comments afterwards?"
+            },
+            {
+              "zh": "你今天想先練哪一部分？",
+              "en": "Which part would you like to practise today?"
+            },
+            {
+              "zh": "我有一項觀察，你現在方便聽嗎？",
+              "en": "I noticed one thing; is now a useful time?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這讓練習方式可事先商量，而不是猜對方需要。",
+              "en": "This agrees a practice format instead of guessing."
+            },
+            {
+              "zh": "先知道目標，可避免一次提出太多無關建議。",
+              "en": "Knowing the aim helps avoid too many unrelated suggestions."
+            },
+            {
+              "zh": "讓對方選擇時機，但即時安全提醒不應被延誤。",
+              "en": "It offers a choice of timing without delaying urgent safety warnings."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "安排一次普通的練習回饋。",
+            "en": "Arrange ordinary rehearsal feedback."
+          },
+          "items": [
+            {
+              "zh": "先問目標和合適時機",
+              "en": "Ask about the aim and timing"
+            },
+            {
+              "zh": "描述一項看見的具體行動",
+              "en": "Describe one observable action"
+            },
+            {
+              "zh": "一起選擇是否及怎樣試下一步",
+              "en": "Choose together whether and how to try a next step"
+            }
+          ],
+          "explanation": {
+            "zh": "「你剛才讀得較快」比「你總是很差」具體；可以不同意建議並詢問理由。",
+            "en": "“You read that part quickly” is more specific than “You are always bad.” Suggestions can be questioned or declined."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "收取或提供回饋時，我想多留意甚麼？",
+          "en": "What would I notice more when giving or receiving feedback?"
+        },
+        "options": [
+          {
+            "zh": "適合的時間與地方",
+            "en": "Suitable timing and setting"
+          },
+          {
+            "zh": "具體而非標籤的說法",
+            "en": "Specific rather than labelling words"
+          },
+          {
+            "zh": "先問對方的目標",
+            "en": "Asking about the person’s aim"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "把一句籠統批評改寫成可觀察的描述。",
+          "en": "Rewrite a vague criticism as an observable description."
+        },
+        {
+          "zh": "替虛構練習寫一個詢問時機的句子。",
+          "en": "Write a question about timing for a fictional rehearsal."
+        },
+        {
+          "zh": "加一句可選擇試或不試的下一步。",
+          "en": "Add a next step that the learner may try or decline."
+        }
+      ],
+      "home": {
+        "zh": "我們想怎樣讓家裡的建議更容易聽見，又保留拒絕的空間？",
+        "en": "How could advice at home become easier to hear while leaving room to decline?"
+      }
+    },
+    {
+      "day": 133,
+      "unit": 4,
+      "title": {
+        "zh": "你想我聽，還是一起想？",
+        "en": "Listen, or think it through together?"
+      },
+      "story": {
+        "zh": "芊芊說她的小組練習很不順利。浩然立刻給她三個解決方法，她卻說不想再談。浩然很困惑：自己明明想幫忙。Sunny示範先停一下：「你想我先聽，還是一起想下一步？」芊芊表示想先把事情講完，之後才看要不要建議。浩然可以聆聽，也可說清自己現在只能談幾分鐘。關心並不要求一個同學成為唯一支援；如果涉及安全或難以承擔的情況，可以找可信任的大人，不需承諾把所有事情永遠保密。",
+        "en": "Chin Chin says her group rehearsal went badly. Ho Yin immediately offers three solutions, but she no longer wants to talk. He is confused because he meant to help. Sunny demonstrates a pause: “Would you like me to listen first, or think about a next step together?” Chin Chin wants to finish explaining before deciding about suggestions. Ho Yin can listen while being honest that he has only a few minutes. Caring does not require one classmate to become the only source of support. Safety concerns or situations beyond a friend’s capacity can be taken to a trusted adult without a promise of absolute secrecy."
+      },
+      "concept": {
+        "zh": "先確認對方需要哪種支持，能減少好意與需要的錯配。聆聽、共同想方法和尋求成人協助各有位置。",
+        "en": "Checking the kind of support wanted can prevent a mismatch between good intentions and needs. Listening, thinking together and adult help each have a place."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "浩然可以怎樣重新開口？",
+            "en": "How could Ho Yin restart the conversation?"
+          },
+          "options": [
+            {
+              "zh": "剛才我太快給建議，你想先說完嗎？",
+              "en": "I offered advice quickly; would you like to finish first?"
+            },
+            {
+              "zh": "我可以聽一會，你希望我怎樣陪你？",
+              "en": "I can listen for a while; what would help?"
+            },
+            {
+              "zh": "現在不想談也可以，之後再看看",
+              "en": "It is okay not to talk now; we can check later"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "承認自己的動作，比要求對方感謝好意更有幫助。",
+              "en": "Acknowledging an action helps more than demanding gratitude for good intentions."
+            },
+            {
+              "zh": "交代可提供的時間，同時讓對方選擇支持方式。",
+              "en": "It states available time while offering a choice of support."
+            },
+            {
+              "zh": "不追問可以保留關係；如有即時安全疑慮，應找成人協助。",
+              "en": "Not pressing can protect the relationship; immediate safety concerns call for adult help."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "練習一個有界線的支持回應。",
+            "en": "Practise a support response with boundaries."
+          },
+          "items": [
+            {
+              "zh": "詢問現在想要哪種支持",
+              "en": "Ask what kind of support is wanted now"
+            },
+            {
+              "zh": "說清自己能提供的部分",
+              "en": "Explain what you can offer"
+            },
+            {
+              "zh": "需要時一起找更多合適協助",
+              "en": "Seek additional appropriate help when needed"
+            }
+          ],
+          "explanation": {
+            "zh": "對方可以改變主意，自己也可以休息。這不是輔導訓練，不需要收集同學的私密故事。",
+            "en": "Either person may change their mind or take a break. This is not counselling training and requires no classmates’ private stories."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "陪伴別人時，我想先練習哪一步？",
+          "en": "Which step would I practise when supporting someone?"
+        },
+        "options": [
+          {
+            "zh": "先問而非立即猜",
+            "en": "Ask instead of guessing"
+          },
+          {
+            "zh": "說清自己的時間界線",
+            "en": "State my time boundaries"
+          },
+          {
+            "zh": "知道不必獨自承擔",
+            "en": "Remember I need not carry it alone"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用虛構練習不順利的情境寫一句詢問。",
+          "en": "Write a support question for a fictional difficult rehearsal."
+        },
+        {
+          "zh": "加一句自己可提供的時間或方式。",
+          "en": "Add the time or kind of support available."
+        },
+        {
+          "zh": "列出一個可找成人協助的途徑，不用寫真實姓名。",
+          "en": "Name a route to adult help without giving real names."
+        }
+      ],
+      "home": {
+        "zh": "當家人說起困難時，我們可否先問想被聆聽還是想一起找方法？",
+        "en": "When family members mention a difficulty, could we ask whether they want listening or shared problem-solving?"
+      }
+    },
+    {
+      "day": 134,
+      "unit": 4,
+      "title": {
+        "zh": "幫忙前，先問物品的主人",
+        "en": "Ask before helping with someone’s belongings"
+      },
+      "story": {
+        "zh": "卓希看到朋友的書桌很亂，想趁朋友去拿水時幫他整理。她把貼滿便條的筆記疊好，卻令朋友找不到原本放在某頁的提醒。卓希覺得委屈，因為自己花了心力。Mochi把「有幫助的用意」和「對方需要的安排」分成兩格。卓希可以承認移動了物品，問怎樣協助復原，下次先徵求同意。朋友也可以說明哪些部分可以幫忙，不需要展示筆記內容。好意不會自動取代物主的選擇；若物品有即時危險，則應先提醒並找大人協助。",
+        "en": "Cheuk Hei notices a friend’s untidy desk and tries to organise it while the friend gets water. She neatly stacks a notebook covered in sticky notes, but the friend loses a reminder placed at a particular page. Cheuk Hei feels hurt because she made an effort. Mochi separates helpful intention from the arrangement the other person needs. Cheuk Hei can acknowledge moving the items, ask how to restore them and seek permission next time. The friend can specify what help is welcome without showing private notes. Good intentions do not replace the owner’s choice; immediate hazards call for warning and adult help."
+      },
+      "concept": {
+        "zh": "物品和筆記有個人的使用方式與私隱。先問再幫忙，能保留選擇，也減少好意造成的額外工作。",
+        "en": "Belongings and notes involve personal organisation and privacy. Asking before helping preserves choice and reduces unintended extra work."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "卓希現在可以怎樣修補？",
+            "en": "How could Cheuk Hei repair the situation now?"
+          },
+          "options": [
+            {
+              "zh": "承認移動了便條，問如何協助找回位置",
+              "en": "Acknowledge moving notes and ask how to restore their place"
+            },
+            {
+              "zh": "先停止整理，讓朋友自己決定下一步",
+              "en": "Stop organising and let the friend choose the next step"
+            },
+            {
+              "zh": "道歉並提議以不接觸筆記的方式幫忙",
+              "en": "Apologise and offer help that does not touch the notes"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "修補聚焦發生了甚麼，不需要爭論自己的用意有多好。",
+              "en": "Repair focuses on what happened, not proving how good the intention was."
+            },
+            {
+              "zh": "停止是尊重界線，不必立即再做更多事證明誠意。",
+              "en": "Stopping respects a boundary; more action is not always proof of sincerity."
+            },
+            {
+              "zh": "對方可以接受或拒絕，不欠一個讓你補救的機會。",
+              "en": "The person may accept or decline and does not owe a repair opportunity."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "安排一次獲同意的協助。",
+            "en": "Plan help that has been agreed."
+          },
+          "items": [
+            {
+              "zh": "問對方需不需要幫忙及範圍",
+              "en": "Ask whether help is wanted and its scope"
+            },
+            {
+              "zh": "只處理同意的部分，不翻看私人內容",
+              "en": "Handle only agreed items without reading private content"
+            },
+            {
+              "zh": "完成後確認位置，接受對方改變主意",
+              "en": "Confirm placement afterwards and accept a change of mind"
+            }
+          ],
+          "explanation": {
+            "zh": "不用在現實中整理別人的物品。先用虛構桌面卡練習，也不要拍攝同學筆記。",
+            "en": "Practise with fictional desk cards, not someone’s actual belongings or photographs of their notes."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "提供幫忙時，我想更清楚問甚麼？",
+          "en": "What would I ask more clearly before helping?"
+        },
+        "options": [
+          {
+            "zh": "是否想要幫忙？",
+            "en": "Is help wanted?"
+          },
+          {
+            "zh": "哪部分可以處理？",
+            "en": "Which parts may be handled?"
+          },
+          {
+            "zh": "對方想怎樣安排？",
+            "en": "How does the person want it arranged?"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫三件虛構桌面物品。",
+          "en": "Draw three fictional desk items."
+        },
+        {
+          "zh": "替物主寫出可幫忙與不想被碰的部分。",
+          "en": "Write what help the owner welcomes and what should stay untouched."
+        },
+        {
+          "zh": "練習一句先問範圍的說法。",
+          "en": "Practise a question about the scope of help."
+        }
+      ],
+      "home": {
+        "zh": "家人互相整理物品前，哪些界線值得先說清楚？",
+        "en": "Which boundaries should a family clarify before organising one another’s belongings?"
+      }
+    },
+    {
+      "day": 135,
+      "unit": 4,
+      "title": {
+        "zh": "不同意想法，也能尊重人",
+        "en": "Disagree with an idea and respect the person"
+      },
+      "story": {
+        "zh": "班上設計閱讀角，有人喜歡安靜自然的主題，有人想要熱鬧的遊戲風格。凱晴以為同理就是必須說兩個方案都一樣好，於是沒有提出自己擔心走道被道具阻塞的問題。Mochi把「理解喜歡的原因」和「接受所有安排」分開。凱晴可以承認遊戲主題很有趣，同時指出走道需要保持暢通，請老師確認場地要求。對風格可商量，對安全和尊重不能假裝只是各有道理。理解別人的觀點，仍可以清楚反對某個做法，並一起尋找可行版本。",
+        "en": "The class designs a reading corner. Some prefer a quiet nature theme, while others want a lively game style. Hoi Ching assumes empathy means saying both plans are equally good, so she stays silent about props blocking a walkway. Mochi separates understanding why someone likes an idea from accepting every arrangement. Hoi Ching can acknowledge the appeal of the game theme while explaining that the walkway must remain clear and asking the teacher about space requirements. Style preferences can be negotiated; safety and respect should not be dismissed as merely two opinions. Understanding a view still permits a clear objection to an action."
+      },
+      "concept": {
+        "zh": "同理不是同意所有做法。可以理解理由、提出具體疑慮，並區分偏好與不可忽略的安全或尊重條件。",
+        "en": "Empathy is not agreement with every action. Understand reasons, raise concrete concerns and distinguish preferences from essential safety or respect."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "凱晴可以怎樣清楚表達疑慮？",
+            "en": "How could Hoi Ching express the concern clearly?"
+          },
+          "options": [
+            {
+              "zh": "我理解主題有趣，但這裡要留通道",
+              "en": "I see the theme’s appeal, but we need a clear walkway"
+            },
+            {
+              "zh": "可否先查場地要求，再改道具位置？",
+              "en": "Could we check the space requirements and move the props?"
+            },
+            {
+              "zh": "我不同意擋路的版本，但想一起找其他擺法",
+              "en": "I disagree with blocking the path and would like another layout"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "先理解再指出限制，不需要先說對方整個想法很差。",
+              "en": "Understand and identify the constraint without rejecting the entire person or idea."
+            },
+            {
+              "zh": "用可確認的條件，避免只爭論誰比較喜歡甚麼。",
+              "en": "Verifiable conditions avoid arguing only about preferences."
+            },
+            {
+              "zh": "清楚反對具體做法，仍可保留共同解難。",
+              "en": "A clear objection to an action can preserve shared problem-solving."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "替討論卡分清問題類別。",
+            "en": "Sort the discussion cards by question type."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "自然色或鮮豔色",
+                "en": "Natural or bright colours"
+              },
+              "right": {
+                "zh": "可以比較的偏好",
+                "en": "Preferences to compare"
+              }
+            },
+            {
+              "left": {
+                "zh": "道具擋住通道",
+                "en": "Props block a walkway"
+              },
+              "right": {
+                "zh": "要先處理的安全條件",
+                "en": "Safety condition to address"
+              }
+            },
+            {
+              "left": {
+                "zh": "嘲笑不喜歡同一主題的人",
+                "en": "Mocking someone for a different preference"
+              },
+              "right": {
+                "zh": "不能用投票合理化的不尊重",
+                "en": "Disrespect that voting cannot justify"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "真實場地安排由老師或負責人確認。不要為測試故事而擺放障礙物。",
+            "en": "Teachers or responsible staff confirm real layouts. Do not place obstacles to test the story."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "表達不同意時，我想練習甚麼？",
+          "en": "What would I practise when disagreeing?"
+        },
+        "options": [
+          {
+            "zh": "反對做法而不是貶低人",
+            "en": "Challenge an action without belittling a person"
+          },
+          {
+            "zh": "說清具體條件",
+            "en": "State concrete conditions"
+          },
+          {
+            "zh": "保留尋找替代的空間",
+            "en": "Leave room for alternatives"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一張虛構閱讀角，不放真人資料。",
+          "en": "Draw a fictional reading corner without personal data."
+        },
+        {
+          "zh": "圈出一項偏好和一項不能忽略的條件。",
+          "en": "Circle one preference and one essential condition."
+        },
+        {
+          "zh": "寫一句有尊重也有清楚界線的反對說法。",
+          "en": "Write a respectful objection with a clear boundary."
+        }
+      ],
+      "home": {
+        "zh": "我們怎樣讓「我不同意這個做法」不被聽成「我不尊重你」？",
+        "en": "How can “I disagree with this action” be distinguished from “I do not respect you”?"
+      }
+    },
+    {
+      "day": 136,
+      "unit": 4,
+      "title": {
+        "zh": "傳聞先停在這裡",
+        "en": "Let a rumour stop here"
+      },
+      "story": {
+        "zh": "午息時，同學告訴雅琳，另一位同學沒有參加活動是因為被老師處分，還叫她轉告朋友。雅琳其實只知道那位同學當天缺席，並沒有聽過本人或老師的說明。Mochi把「缺席」和「被處分」放在不同卡上：前者是看見的情況，後者是未確認的私人推測。雅琳不需要當偵探追問對方，也可以說自己不知道原因，所以不轉傳。若擔心同學需要幫助，可以向可信任的老師提出關心，不公開猜測或要求對方證明清白。",
+        "en": "At lunch, a classmate tells Nga Lam that another student missed an activity because of punishment and asks her to pass it on. Nga Lam only knows the student was absent; she has heard no explanation from the student or teacher. Mochi separates absence from punishment: one is an observation and the other is an unverified private claim. Nga Lam need not become a detective or question the student. She can say the reason is unknown and decline to spread it. If concerned about the student’s welfare, she can speak to a trusted teacher without public guesses or demands to prove innocence."
+      },
+      "concept": {
+        "zh": "未知的私人原因不需要被群組填滿。分清已知與推測，停止轉傳，比追查別人的私事更尊重。",
+        "en": "A group does not need to fill in unknown private reasons. Separating facts from guesses and not forwarding them respects privacy more than investigating someone."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "雅琳可以怎樣回應轉傳要求？",
+            "en": "How could Nga Lam respond to the request to spread the claim?"
+          },
+          "options": [
+            {
+              "zh": "我只知道他缺席，不知道原因，所以不轉傳",
+              "en": "I only know about the absence, not the reason, so I will not pass it on"
+            },
+            {
+              "zh": "這可能是私人事情，我們不用猜",
+              "en": "This may be private; we do not need to guess"
+            },
+            {
+              "zh": "若真擔心，可以向老師表達關心",
+              "en": "If we are worried, we can tell a teacher"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "清楚說出已知邊界，不需替傳聞找更多材料。",
+              "en": "State the boundary of knowledge without collecting more rumour material."
+            },
+            {
+              "zh": "不猜不是不關心，而是保留對方的私隱。",
+              "en": "Not guessing can protect privacy rather than signal indifference."
+            },
+            {
+              "zh": "求助應以需要為主，不把未證實指控當事實。",
+              "en": "Seek support around needs rather than present unverified allegations as facts."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "分類三張午息訊息卡。",
+            "en": "Classify three lunchtime message cards."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "今天活動時他不在場",
+                "en": "He was not present at the activity today"
+              },
+              "right": {
+                "zh": "有限的已知情況",
+                "en": "Limited known observation"
+              }
+            },
+            {
+              "left": {
+                "zh": "一定是被處分",
+                "en": "It must be punishment"
+              },
+              "right": {
+                "zh": "未確認的推論",
+                "en": "Unconfirmed inference"
+              }
+            },
+            {
+              "left": {
+                "zh": "不傳私人猜測",
+                "en": "Do not spread private guesses"
+              },
+              "right": {
+                "zh": "可選的尊重行動",
+                "en": "A respectful action"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "不需提供真實同學名字、截圖或傳聞。若涉及欺凌或安全疑慮，可向學校求助，不自行調查。",
+            "en": "No real names, screenshots or rumours are needed. Seek school help for bullying or safety concerns rather than investigating yourself."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "聽到未確認消息時，我想先做甚麼？",
+          "en": "What would I do first with an unverified claim?"
+        },
+        "options": [
+          {
+            "zh": "分開已知與猜測",
+            "en": "Separate facts and guesses"
+          },
+          {
+            "zh": "不繼續轉傳",
+            "en": "Avoid forwarding it"
+          },
+          {
+            "zh": "必要時找合適成人協助",
+            "en": "Seek appropriate adult help when needed"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用虛構人物寫一句只包含已知資訊的話。",
+          "en": "Write one sentence containing only known information about a fictional character."
+        },
+        {
+          "zh": "加一句拒絕轉傳但不羞辱傳話者的回應。",
+          "en": "Add a refusal to spread it without humiliating the speaker."
+        },
+        {
+          "zh": "不收集或分享任何真實同學資料。",
+          "en": "Collect or share no real classmates’ information."
+        }
+      ],
+      "home": {
+        "zh": "家裡談到別人的消息時，我們如何保留「不知道，也不必知道」的空間？",
+        "en": "When discussing others at home, how can we leave room for “we do not know and need not know”?"
+      }
+    },
+    {
+      "day": 137,
+      "unit": 4,
+      "title": {
+        "zh": "安靜一下，不一定是不願意",
+        "en": "A quiet moment does not always mean refusal"
+      },
+      "story": {
+        "zh": "家朗問新組員是否願意介紹海報，對方停了幾秒沒有回答。家朗差點說「你不想做就算了」。Sunny請他留出一點時間，因為對方可能在想內容、聽清問題，或選擇怎樣表達，也可能真的不想介紹。家朗可以改用較清楚的問題：「你想介紹第一段、先看草稿，還是這次不介紹？」對方可以用說話、指卡或稍後回答。這不需要猜對方的文化、能力或人格；看見停頓，先提供理解和選擇，而不是替對方下結論。",
+        "en": "Ka Long asks a new teammate whether they want to present the poster. After a few silent seconds, he nearly says, “Forget it if you do not want to.” Sunny suggests leaving room: the person may be thinking, checking the question or choosing words, or may genuinely prefer not to present. Ka Long can offer a clearer question: present the first paragraph, look at the draft first, or pass this time? The teammate may speak, point to a card or reply later. No assumption about culture, ability or personality is needed; a pause can invite clarity and choice rather than a verdict."
+      },
+      "concept": {
+        "zh": "回應速度不等於意願或能力。問題清楚、選項可理解並容許拒絕，有助真正的溝通。",
+        "en": "Response speed does not establish willingness or ability. Clear questions, understandable options and room to decline support communication."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "家朗可以怎樣讓問題更容易回應？",
+            "en": "How could Ka Long make the question easier to answer?"
+          },
+          "options": [
+            {
+              "zh": "一次只問一件事，留出思考時間",
+              "en": "Ask one thing at a time and leave thinking time"
+            },
+            {
+              "zh": "提供說話或指卡的選擇",
+              "en": "Offer speaking or pointing to a card"
+            },
+            {
+              "zh": "確認可以稍後回答或不參與這部分",
+              "en": "Confirm that replying later or passing is allowed"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "不用反覆催促或把停頓當成錯誤。",
+              "en": "Avoid repeated prompting or treating a pause as a mistake."
+            },
+            {
+              "zh": "多一種方式是支援，不是判斷對方屬於哪類學生。",
+              "en": "Another format is support, not a student-type judgement."
+            },
+            {
+              "zh": "選擇要真實可行，不能說可以拒絕卻事後責怪。",
+              "en": "The choice must be genuine, without blame after someone declines."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "整理一個有回應空間的邀請。",
+            "en": "Build an invitation with room to respond."
+          },
+          "items": [
+            {
+              "zh": "把要求說清楚，避免一次多個問題",
+              "en": "Make the request clear without multiple questions at once"
+            },
+            {
+              "zh": "提供可行方式並留出回應空間",
+              "en": "Offer workable formats and room to answer"
+            },
+            {
+              "zh": "確認理解，接受對方的選擇",
+              "en": "Check understanding and accept the choice"
+            }
+          ],
+          "explanation": {
+            "zh": "不設反應速度分數，也不需要讓真實同學接受測試。可以只用虛構卡片演練。",
+            "en": "There is no reaction-speed score or testing of real classmates. Fictional cards are sufficient."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "聽到停頓時，我想少做哪一種猜測？",
+          "en": "Which assumption would I make less during a pause?"
+        },
+        "options": [
+          {
+            "zh": "太慢就是不願意",
+            "en": "Slow means unwilling"
+          },
+          {
+            "zh": "不說話就是沒有想法",
+            "en": "Silence means no ideas"
+          },
+          {
+            "zh": "要即時回答才算合作",
+            "en": "Cooperation requires an immediate answer"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "把一個含三件事的虛構問題拆成一件。",
+          "en": "Reduce a fictional three-part question to one request."
+        },
+        {
+          "zh": "加上兩個可行回應方式，包括拒絕。",
+          "en": "Add workable response options, including declining."
+        },
+        {
+          "zh": "練習等待和確認，不測量任何人的反應時間。",
+          "en": "Practise waiting and checking without measuring anyone’s response time."
+        }
+      ],
+      "home": {
+        "zh": "家裡提問時，我們能否讓「我想一想再答」成為可接受的回應？",
+        "en": "Can “let me think before answering” be an accepted response at home?"
+      }
+    },
+    {
+      "day": 138,
+      "unit": 4,
+      "title": {
+        "zh": "我聽到的是這個意思嗎？",
+        "en": "Is this what you meant?"
+      },
+      "story": {
+        "zh": "老師請小組把展品放在入口旁，家朗理解成門前，悅彤卻以為是旁邊桌子。兩人各自搬了紙上模型後才發現不同。Sunny提供一句核對：「我聽到要放在入口右邊的桌上，不是通道，對嗎？」這不是測試老師說得夠不夠好，而是讓自己的理解被看見。對方可以修正，家朗也可以用簡圖確認。真正搬動物品前仍要由負責人確認位置與安全；不熟悉或很重的物品不應因為聽懂指令就自行操作。故事只使用紙卡。",
+        "en": "The teacher asks the group to place a display near the entrance. Ka Long imagines directly in front of the door, while Yuet Tung thinks of the side table. Their paper-model arrangements reveal the difference. Sunny offers a check-back: “I understood the table to the right of the entrance, not the walkway. Is that right?” This does not test whether the teacher explained well; it makes the listener’s understanding visible. A quick sketch can help and the teacher may correct it. Real placement still needs the responsible adult’s safety approval; understanding an instruction is not permission to move heavy or unfamiliar objects alone."
+      },
+      "concept": {
+        "zh": "用自己的話簡短核對，可以及早發現理解差異。重點是確認任務，不是把對方或自己變成答錯的人。",
+        "en": "A brief check-back in your own words can reveal differences early. The aim is shared understanding, not deciding who answered wrongly."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪個核對最能指出具體差異？",
+            "en": "Which check-back identifies the difference clearly?"
+          },
+          "options": [
+            {
+              "zh": "是右邊桌子，不是門前，對嗎？",
+              "en": "The right-hand table rather than in front of the door, correct?"
+            },
+            {
+              "zh": "我畫了兩個位置，可以指出你指哪個嗎？",
+              "en": "I drew two locations; could you point to the intended one?"
+            },
+            {
+              "zh": "我未確定旁邊指哪裡，先不要搬可以嗎？",
+              "en": "I am unsure which side you mean; may we wait before moving?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "具體比較讓對方容易確認或修改。",
+              "en": "A specific contrast makes confirmation or correction easier."
+            },
+            {
+              "zh": "圖示提供另一種理解方式，不要求人人只靠口頭。",
+              "en": "A sketch offers another format beyond speech alone."
+            },
+            {
+              "zh": "先停下核實，比帶着不確定執行更合適。",
+              "en": "Checking first is preferable to acting on uncertainty."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "為紙上展品安排一個核對步驟。",
+            "en": "Add a check-back for the paper display."
+          },
+          "items": [
+            {
+              "zh": "聽清或讀清要求，指出不確定處",
+              "en": "Read or listen and identify uncertainty"
+            },
+            {
+              "zh": "用短句或草圖說出自己的理解",
+              "en": "State your understanding in a short sentence or sketch"
+            },
+            {
+              "zh": "獲確認並符合安全要求後才進行",
+              "en": "Proceed only after confirmation and safety requirements"
+            }
+          ],
+          "explanation": {
+            "zh": "不要在現實中移動展品或阻擋出口。用虛構紙卡即可完成這課。",
+            "en": "Do not move real displays or block exits. Fictional paper cards are sufficient."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "聽指令時，我想更敢做哪一步？",
+          "en": "Which step would I feel more able to take with instructions?"
+        },
+        "options": [
+          {
+            "zh": "說出不確定",
+            "en": "Name uncertainty"
+          },
+          {
+            "zh": "用自己的話核對",
+            "en": "Check in my own words"
+          },
+          {
+            "zh": "先確認再行動",
+            "en": "Confirm before acting"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫一句含「旁邊」的虛構指示。",
+          "en": "Write a fictional instruction containing “beside”."
+        },
+        {
+          "zh": "畫兩種可能理解，指出差別。",
+          "en": "Sketch two interpretations and their difference."
+        },
+        {
+          "zh": "寫一個簡短核對問題，不操作真實物品。",
+          "en": "Write a brief check-back without handling real objects."
+        }
+      ],
+      "home": {
+        "zh": "家裡安排任務時，我們怎樣把核對當成合作，而不是嫌對方問太多？",
+        "en": "How can task check-backs at home be seen as cooperation rather than too many questions?"
+      }
+    },
+    {
+      "day": 139,
+      "unit": 4,
+      "title": {
+        "zh": "一句道歉之後，還可以怎樣修補？",
+        "en": "What can follow an apology?"
+      },
+      "story": {
+        "zh": "借給同伴的書角被壓皺了，家朗說了對不起，卻不知道之後能做甚麼。對方仍然失望，他便以為道歉沒有用。Sunny提醒他，別人的感受不一定隨道歉立刻改變。家朗可以先說清發生了甚麼、問對方希望怎樣處理，再向老師或家長詢問合適做法；不能為了表現誠意就自行付款、修補或答應不可能的賠償。對方也可以暫時不談。修補是負責任的過程，不是一句話換取原諒的交易，之後的借用安排可以重新商量。",
+        "en": "A borrowed book’s corner is creased. Ka Long apologises but does not know what comes next. The owner remains disappointed, so he assumes the apology failed. Sunny explains that feelings need not change immediately after an apology. Ka Long can describe what happened, ask how the owner would like it handled and consult a teacher or parent about suitable steps. He should not independently pay, attempt a repair or promise impossible compensation to prove sincerity. The owner may also choose not to discuss it yet. Repair is a responsible process, not a transaction in which words purchase forgiveness; future borrowing arrangements can be reconsidered."
+      },
+      "concept": {
+        "zh": "道歉、修補和原諒是不同的事。可以負責和協商，但不能要求對方立即原諒或抹去感受。",
+        "en": "Apology, repair and forgiveness are different. Responsibility and negotiation do not entitle someone to immediate forgiveness or erased feelings."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "家朗可以怎樣提出下一步？",
+            "en": "How could Ka Long offer a next step?"
+          },
+          "options": [
+            {
+              "zh": "我知道書角受損，你想先怎樣處理？",
+              "en": "I see the corner is damaged; how would you like to proceed?"
+            },
+            {
+              "zh": "我們可否請老師幫忙看合適的修補方法？",
+              "en": "Could a teacher help us consider a suitable repair?"
+            },
+            {
+              "zh": "你現在不想談也可以，我願意稍後商量",
+              "en": "It is okay not to talk now; I am willing to discuss it later"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "先確認影響和意願，不把自己的方便當唯一標準。",
+              "en": "Start with the impact and wishes, not only your convenience."
+            },
+            {
+              "zh": "尋求合適協助，比隨便處理物品或自行承諾金錢更穩妥。",
+              "en": "Appropriate help is better than an improvised repair or independent financial promise."
+            },
+            {
+              "zh": "留空間不是不負責，之後仍可依約跟進。",
+              "en": "Space does not remove responsibility; agreed follow-up can still happen."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "替虛構借書事件安排修補對話。",
+            "en": "Plan a repair conversation for the fictional borrowed book."
+          },
+          "items": [
+            {
+              "zh": "具體承認發生的事和影響",
+              "en": "Acknowledge the event and its impact specifically"
+            },
+            {
+              "zh": "詢問對方意願並找合適成人協助",
+              "en": "Ask about wishes and seek appropriate adult help"
+            },
+            {
+              "zh": "按商定方式跟進，不催促原諒",
+              "en": "Follow the agreed plan without demanding forgiveness"
+            }
+          ],
+          "explanation": {
+            "zh": "不需帶來損壞物品或作真實付款。若事件涉及威脅、勒索或不安全要求，應向可信任成人求助。",
+            "en": "No damaged item or real payment is needed. Threats, extortion or unsafe demands call for trusted adult help."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "修補關係時，我想分清甚麼？",
+          "en": "What would I distinguish during repair?"
+        },
+        "options": [
+          {
+            "zh": "負責不等於控制對方感受",
+            "en": "Responsibility does not control another’s feelings"
+          },
+          {
+            "zh": "承諾要現實可行",
+            "en": "Promises must be feasible"
+          },
+          {
+            "zh": "原諒不是即時交換",
+            "en": "Forgiveness is not an immediate exchange"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫一句具體而不找藉口的虛構道歉。",
+          "en": "Write a specific fictional apology without excuses."
+        },
+        {
+          "zh": "加一個要先商量的修補選項。",
+          "en": "Add a repair option that needs agreement."
+        },
+        {
+          "zh": "保留對方暫時不談的空間，不需演出真實衝突。",
+          "en": "Leave room not to talk yet without reenacting a real conflict."
+        }
+      ],
+      "home": {
+        "zh": "家中出錯後，我們怎樣協助修補，又不逼人立刻說沒關係？",
+        "en": "How can we support repair at home without forcing an immediate “it is okay”?"
+      }
+    },
+    {
+      "day": 140,
+      "unit": 4,
+      "title": {
+        "zh": "溝通修理站：聽、問、說清界線",
+        "en": "Communication repair station: listen, ask and set a boundary"
+      },
+      "story": {
+        "zh": "紙劇場小組出現三個小誤會：有人以為「待會再說」等於拒絕，另一人未問就改了同伴的文字，還有人想幫忙卻連續給太多建議。Sunny把三個情境放到修理站，沒有要找誰最不懂溝通。Mochi邀請大家選一處開始：問清再談的安排、確認可改動的範圍，或先問對方想被聆聽還是一起找方法。每次修理都需要對方有選擇，不一定立即達成共識。可以不同意、稍後再談或找老師支援；這站只用虛構情境，不要求重演真實衝突。",
+        "en": "Three misunderstandings arise in a paper-theatre group: someone hears talk later as rejection, another changes a teammate’s text without asking, and a helper gives too much advice. Sunny brings the situations to a repair station without ranking communication ability. Mochi invites one starting point: clarify a later check-in, agree the editing scope or ask whether listening or problem-solving is wanted. Each repair preserves the other person’s choice and may not bring immediate agreement. Disagreement, a later conversation or teacher support remain possible. The station uses fictional situations rather than reenacting real conflicts."
+      },
+      "concept": {
+        "zh": "溝通方法不是保證對方配合的技巧，而是令理解、需要與界線更清楚。可以修補，也要尊重不即時回答。",
+        "en": "Communication tools do not guarantee compliance; they clarify understanding, needs and boundaries. Repair can respect a delayed response."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把每個誤會配上一個修理起點。",
+            "en": "Match each misunderstanding with a repair starting point."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "把待會再談當成拒絕",
+                "en": "Treating talk later as rejection"
+              },
+              "right": {
+                "zh": "詢問合適再聯絡方式",
+                "en": "Ask about a suitable check-in"
+              }
+            },
+            {
+              "left": {
+                "zh": "未問便修改同伴文字",
+                "en": "Editing a teammate’s text without asking"
+              },
+              "right": {
+                "zh": "承認改動並確認可修改範圍",
+                "en": "Acknowledge the change and agree scope"
+              }
+            },
+            {
+              "left": {
+                "zh": "對方只想說完，卻收到很多建議",
+                "en": "Giving many suggestions when the person wants to finish speaking"
+              },
+              "right": {
+                "zh": "先問要聆聽還是一起想方法",
+                "en": "Ask whether listening or shared solutions are wanted"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "配對提供起點，不保證和好。若有欺凌或威脅，不需要靠更會說話獨自處理。",
+            "en": "These are starting points, not guarantees of reconciliation. Bullying or threats need support rather than perfect wording alone."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "如果一次對話仍未解決，哪個下一步保留選擇？",
+            "en": "If one conversation does not resolve things, which next step preserves choice?"
+          },
+          "options": [
+            {
+              "zh": "記下已理解和仍待確認的部分",
+              "en": "Note what is understood and what remains uncertain"
+            },
+            {
+              "zh": "約定雙方願意的稍後時間",
+              "en": "Agree a later time both accept"
+            },
+            {
+              "zh": "請合適老師協助釐清",
+              "en": "Ask an appropriate teacher to help clarify"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "不是所有事情都要一次說完；可以保留未知。",
+              "en": "Not everything must be settled at once; unknowns can remain."
+            },
+            {
+              "zh": "再談要有同意，不是用約定迫對方公開私事。",
+              "en": "A later conversation needs agreement, not forced disclosure."
+            },
+            {
+              "zh": "支援可以令互動更安全，不代表誰輸了。",
+              "en": "Support can make interaction safer without deciding who lost."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "面對誤會，我想先練哪個小動作？",
+          "en": "Which small action would I practise with misunderstanding?"
+        },
+        "options": [
+          {
+            "zh": "先確認意思",
+            "en": "Check meaning first"
+          },
+          {
+            "zh": "說清範圍與界線",
+            "en": "Clarify scope and boundaries"
+          },
+          {
+            "zh": "問需要哪種支持",
+            "en": "Ask what support is wanted"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "挑一個虛構誤會，畫成兩格漫畫。",
+          "en": "Choose a fictional misunderstanding and draw two panels."
+        },
+        {
+          "zh": "在第二格寫一句修理對話，不要求完美結果。",
+          "en": "Add one repair line without requiring a perfect outcome."
+        },
+        {
+          "zh": "再畫一個可以暫停或求助的出口。",
+          "en": "Draw an option to pause or seek help."
+        }
+      ],
+      "home": {
+        "zh": "我們處理誤會時，能否先看清問題，而不急着選誰對誰錯？",
+        "en": "Can we understand a misunderstanding before rushing to choose a winner and loser?"
+      }
+    },
+    {
+      "day": 141,
+      "unit": 4,
+      "title": {
+        "zh": "朋友有新伙伴，我仍可說出需要",
+        "en": "A friend has new company; I can still express a need"
+      },
+      "story": {
+        "zh": "午息時，芷晴的好朋友和新同學一起做模型，沒有像平常那樣立刻來找她。芷晴有點失落，想發訊息說「你有新朋友就不要我了」。Sunny先把已知放在桌上：朋友現在在做模型，並沒有說不再做朋友。芷晴仍可以想念原本的相處，也可以問另一個一起聊天的時間。她不需要搶回全部注意，或要求朋友停止與別人交往。這次情境只是一個普通安排改變；若經常被排斥或受嘲笑，則可找可信任成人支持，不把所有問題都怪在自己的感受上。",
+        "en": "At lunch, Tsz Ching’s close friend makes a model with a new classmate instead of coming over immediately. Tsz Ching feels disappointed and wants to send a message saying she has been replaced. Sunny separates what is known: the friend is working on a model and has not ended the friendship. Tsz Ching may miss their usual time and ask when they could talk together. She need not reclaim all attention or demand that the friend stop seeing others. This story concerns one ordinary arrangement change; repeated exclusion or ridicule deserves trusted adult support rather than blaming every problem on her feelings."
+      },
+      "concept": {
+        "zh": "友誼可以容納多段連結，也可以商量相處需要。一次安排改變不必立即變成關係的結論。",
+        "en": "Friendship can include several connections and discussion of time together. One changed arrangement need not become a verdict on the relationship."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "芷晴可以怎樣說出需要而不控制朋友？",
+            "en": "How could Tsz Ching state a need without controlling the friend?"
+          },
+          "options": [
+            {
+              "zh": "我想和你聊聊，今天哪個時間方便？",
+              "en": "I would like to talk with you; what time works today?"
+            },
+            {
+              "zh": "今天和原本不同，我有點失落，但你可以繼續做模型",
+              "en": "Today is different and I feel disappointed; you can still work on the model"
+            },
+            {
+              "zh": "如果今天不行，我們可以再商量另一時間",
+              "en": "If today does not work, we can discuss another time"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "提出具體邀請，讓對方有選擇，不要求證明最重視誰。",
+              "en": "Make an invitation with choice rather than demand proof of who matters most."
+            },
+            {
+              "zh": "表達感受不等於要求朋友立即停止另一段互動。",
+              "en": "Expressing a feeling need not require stopping another interaction."
+            },
+            {
+              "zh": "可以協商，但對方未必能立即承諾，自己也可找其他合適活動。",
+              "en": "A plan can be discussed without immediate guarantees; other activities remain possible."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "分開這次午息的三種卡片。",
+            "en": "Separate three cards about this lunch break."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "朋友正在和新同學做模型",
+                "en": "The friend is making a model with a new classmate"
+              },
+              "right": {
+                "zh": "已看見的行動",
+                "en": "Observed action"
+              }
+            },
+            {
+              "left": {
+                "zh": "我再也不重要了",
+                "en": "I never matter anymore"
+              },
+              "right": {
+                "zh": "未被證實的整體結論",
+                "en": "Unverified broad conclusion"
+              }
+            },
+            {
+              "left": {
+                "zh": "希望另找時間一起談",
+                "en": "Would like another time to talk"
+              },
+              "right": {
+                "zh": "可商量的需要",
+                "en": "A need to discuss"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "不需要列出真實朋友、讀取聊天紀錄或比較親密度。",
+            "en": "No real friend lists, chat records or closeness rankings are required."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "朋友安排改變時，我想先做甚麼？",
+          "en": "What would I do first when a friend’s plans change?"
+        },
+        "options": [
+          {
+            "zh": "分清行動與猜想",
+            "en": "Separate action and guess"
+          },
+          {
+            "zh": "提出具體相處邀請",
+            "en": "Offer a specific invitation"
+          },
+          {
+            "zh": "需要時找支持",
+            "en": "Seek support when needed"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構人物寫一句未下定論的感受描述。",
+          "en": "Write a feeling description without a final verdict for a fictional person."
+        },
+        {
+          "zh": "設計一個可以接受或拒絕的邀請。",
+          "en": "Design an invitation that may be accepted or declined."
+        },
+        {
+          "zh": "加一個自己的可選活動，不測試真實朋友。",
+          "en": "Add an optional activity for the character without testing real friends."
+        }
+      ],
+      "home": {
+        "zh": "我們談友誼時，怎樣同時支持相處需要和彼此的選擇自由？",
+        "en": "How can friendship conversations support time together and each person’s freedom of choice?"
+      }
+    },
+    {
+      "day": 142,
+      "unit": 4,
+      "title": {
+        "zh": "已讀不回，仍然有未知",
+        "en": "A read receipt still leaves unknowns"
+      },
+      "story": {
+        "zh": "嘉敏在虛構群組問下次練習時間，看到「已讀」卻沒有回覆，便以為其他人故意不理她。Mochi提醒她，畫面只表示某種已讀狀態，不會告訴她對方是否方便、是否知道答案，或是否已處理內容。她可以確認問題是否清楚，等到合理的再查問時機，或使用原本約定的正式渠道。不需要不停查看狀態、試探友情或要求同學證明自己正在忙。如果事情涉及即時安全，就不要只等群組回覆，應找合適成人協助。",
+        "en": "Ka Man asks a fictional group about the next rehearsal. A read indicator appears without a reply, and she assumes deliberate rejection. Mochi notes that the indicator does not explain availability, whether someone knows the answer or whether they have dealt with the content. She can check that the question is clear, choose a reasonable follow-up point or use the agreed official channel. Constant status checks, friendship tests or demands to prove busyness are unnecessary. An immediate safety concern should go to an appropriate adult rather than depend on a group reply."
+      },
+      "concept": {
+        "zh": "數位狀態不是完整意圖。把可見資訊與猜想分開，選擇清楚、合比例的跟進方法。",
+        "en": "A digital status is not a complete intention. Separate visible information from guesses and choose clear, proportionate follow-up."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把群組情境放進三個欄位。",
+            "en": "Place the group-chat situation in three categories."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "畫面顯示已讀，沒有回覆",
+                "en": "A read indicator appears without a reply"
+              },
+              "right": {
+                "zh": "有限可見資訊",
+                "en": "Limited visible information"
+              }
+            },
+            {
+              "left": {
+                "zh": "大家一定在排斥我",
+                "en": "Everyone must be excluding me"
+              },
+              "right": {
+                "zh": "仍未證實的推論",
+                "en": "An unverified inference"
+              }
+            },
+            {
+              "left": {
+                "zh": "按約定途徑確認練習安排",
+                "en": "Check rehearsal through the agreed channel"
+              },
+              "right": {
+                "zh": "與任務相關的跟進",
+                "en": "Task-related follow-up"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "不要拿真實群組截圖或測試同學回覆速度。本課不連接聊天平台。",
+            "en": "Do not use real chat screenshots or test classmates’ response speed. This lesson connects to no chat platform."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "若普通練習問題仍未答，嘉敏可以怎樣跟進？",
+            "en": "If the ordinary rehearsal question remains unanswered, what could Ka Man do?"
+          },
+          "options": [
+            {
+              "zh": "把問題縮成一項需要確認的安排",
+              "en": "Reduce it to one arrangement needing confirmation"
+            },
+            {
+              "zh": "在約定時間向負責老師核實",
+              "en": "Check with the responsible teacher at the agreed time"
+            },
+            {
+              "zh": "先看已有公告，避免重複猜測",
+              "en": "Review existing notices rather than repeatedly guess"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "問題具體較容易回答，但不保證即時回覆。",
+              "en": "A specific question is easier to answer without guaranteeing an instant response."
+            },
+            {
+              "zh": "找正式途徑是處理安排，不是告發誰沒有理自己。",
+              "en": "An official route addresses the arrangement rather than accusing someone of ignoring you."
+            },
+            {
+              "zh": "已有資訊仍要確認是否適用，不能只看一個狀態。",
+              "en": "Existing information still needs checking for applicability."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "看見數位狀態時，我想提醒自己甚麼？",
+          "en": "What would I remind myself about digital status?"
+        },
+        "options": [
+          {
+            "zh": "狀態不等於意圖",
+            "en": "Status is not intention"
+          },
+          {
+            "zh": "不需用回覆速度測友情",
+            "en": "Response speed is not a friendship test"
+          },
+          {
+            "zh": "按事情需要選渠道",
+            "en": "Choose a channel for the task"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一則虛構普通詢問，不使用真實名字。",
+          "en": "Draw a fictional ordinary enquiry without real names."
+        },
+        {
+          "zh": "寫兩項不能從已讀狀態得知的事。",
+          "en": "Write two things a read indicator cannot establish."
+        },
+        {
+          "zh": "選一個合比例跟進，不發送任何訊息。",
+          "en": "Choose a proportionate follow-up without sending a message."
+        }
+      ],
+      "home": {
+        "zh": "我們怎樣商量訊息期待，而不把每次延遲都解讀成不重視？",
+        "en": "How can message expectations avoid treating every delay as lack of care?"
+      }
+    },
+    {
+      "day": 143,
+      "unit": 4,
+      "title": {
+        "zh": "同一句訊息，可以換一種表達",
+        "en": "The same message can travel in another form"
+      },
+      "story": {
+        "zh": "小組要向新同學解釋紙模型。子朗越說越快，對方仍不知道先摺哪一邊。子朗以為自己只要提高聲量就可以，陽陽卻指出，不明白不一定是聽不到。小組詢問對方想看圖、看一次示範，還是逐步文字。對方選圖示，大家便在第一條摺線加箭嘴，再請他指出想先試的一步，而不是要求他在全班前重述全部內容。他們沒有追問任何診斷或能力標籤。換表達方式不是把人當幼稚，而是和接收者一起找較容易使用的入口。",
+        "en": "The group explains a paper model to a new classmate. Tsz Long speaks faster, but the classmate still cannot tell which edge to fold first. Tsz Long assumes he should speak louder. Sunny points out that not understanding is not always a hearing problem. The group asks whether a diagram, one demonstration or written steps would help. The classmate chooses a diagram, so they add an arrow to the first fold and invite him to indicate one step he wants to try. They do not demand a public retelling or ask about diagnoses. Changing the format means finding a usable entry point together, not treating someone as less capable."
+      },
+      "concept": {
+        "zh": "溝通是共同確認意思，不只是重複同一方式；先問偏好，不猜測診斷或能力。",
+        "en": "Communication involves checking meaning together, not only repeating one format. Ask about preferences without guessing a diagnosis or ability."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "哪個做法回應哪種需要？",
+            "en": "Match each move to the communication need."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "在第一條摺線加箭嘴",
+                "en": "Add an arrow to the first fold"
+              },
+              "right": {
+                "zh": "位置不清楚",
+                "en": "The location is unclear"
+              }
+            },
+            {
+              "left": {
+                "zh": "每次只展示一步",
+                "en": "Show one step at a time"
+              },
+              "right": {
+                "zh": "資訊一次太多",
+                "en": "Too much information at once"
+              }
+            },
+            {
+              "left": {
+                "zh": "問想看圖還是示範",
+                "en": "Ask about a diagram or demonstration"
+              },
+              "right": {
+                "zh": "表達方式需要協商",
+                "en": "The format needs agreement"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "這是故事中的配對，不代表某種人永遠只能用某種方式學習。",
+            "en": "These are story connections, not permanent learning-type labels."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "如何溫和確認說明有沒有幫助？",
+            "en": "How could the group gently check whether the explanation helped?"
+          },
+          "options": [
+            {
+              "zh": "問「哪一部分仍不清楚？」",
+              "en": "Ask “Which part is still unclear?”"
+            },
+            {
+              "zh": "邀請指出下一步，也可先再看一次",
+              "en": "Invite one next step, with the option to watch again"
+            },
+            {
+              "zh": "請對方評自己是否聰明",
+              "en": "Ask the classmate to rate their intelligence"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "把注意放在訊息，而不是把不明白當人的缺點。",
+              "en": "Focus on the message rather than treating confusion as a personal defect."
+            },
+            {
+              "zh": "確認保留選擇與時間，不設公開能力測試。",
+              "en": "A check leaves choice and time; it is not a public ability test."
+            },
+            {
+              "zh": "能力評分不能指出哪一步需改善，也可能令人不安。",
+              "en": "An intelligence rating does not identify which step needs improvement and may cause discomfort."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想在解釋時試哪個改變？",
+          "en": "What change would I try when explaining?"
+        },
+        "options": [
+          {
+            "zh": "先問合適方式",
+            "en": "Ask about a suitable format"
+          },
+          {
+            "zh": "把資訊分段",
+            "en": "Break information into parts"
+          },
+          {
+            "zh": "檢查哪裏仍不清楚",
+            "en": "Check what remains unclear"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一個三步紙模型說明，不需真的摺。",
+          "en": "Draw three fictional model-making steps; no folding is required."
+        },
+        {
+          "zh": "把其中一步改成圖或簡短文字。",
+          "en": "Change one step into a diagram or short text."
+        },
+        {
+          "zh": "寫一句不責怪接收者的確認問題。",
+          "en": "Write a checking question that does not blame the receiver."
+        }
+      ],
+      "home": {
+        "zh": "家人不明白指示時，我們可先換表達方式，而不是立即提高聲量嗎？",
+        "en": "When a family member misses an instruction, could we change its form before raising our voice?"
+      }
+    },
+    {
+      "day": 144,
+      "unit": 4,
+      "title": {
+        "zh": "玩笑有人不舒服，就需要重新商量",
+        "en": "A joke needs reconsidering when someone is uncomfortable"
+      },
+      "story": {
+        "zh": "小息時，同學把梓瑜走錯課室的事反覆叫成綽號。最初她跟着笑，後來已不想再聽。她擔心曾經笑過，就沒有資格改口。糯米提醒她，之前的反應不是永久同意。她可說「那件事我不想再被叫了，請用我的名字」，也可以先請老師協助，不必獨自向一群人解釋。同學若只是想逗樂，可以停止並換話題，而不是要求她證明受傷。若綽號持續、帶威嚇或刻意排斥，便需要可信任成人介入，不能只叫她更有幽默感。",
+        "en": "During break, classmates repeatedly use a nickname about Tsz Yu entering the wrong classroom. She laughed at first but no longer wants to hear it. She worries that having laughed removes her right to change her mind. Mochi points out that an earlier reaction is not permanent consent. She can ask people to use her name, or seek teacher support first rather than explain herself alone to a group. Classmates who intended fun can stop and change the subject instead of demanding proof of hurt. If the nickname continues, threatens or deliberately excludes her, trusted-adult support is needed, not a demand for a better sense of humour."
+      },
+      "concept": {
+        "zh": "同意可以改變；停止令人不舒服的玩笑不需要對方證明傷害，也不必由被取笑者獨自處理。",
+        "en": "Consent can change. Stopping an uncomfortable joke does not require proof of harm, and the targeted person need not handle it alone."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "聽見梓瑜說不想再被這樣叫，同伴可以怎樣做？",
+            "en": "After Tsz Yu asks for the nickname to stop, what could a companion do?"
+          },
+          "options": [
+            {
+              "zh": "停止稱呼，改用她的名字",
+              "en": "Stop and use her name"
+            },
+            {
+              "zh": "說「你之前有笑」，繼續要求她接受",
+              "en": "Say “You laughed before” and insist she accept it"
+            },
+            {
+              "zh": "不加入起鬨，需要時陪她找老師",
+              "en": "Avoid joining in and offer to seek a teacher together"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "直接尊重界線，不需要先爭論是不是玩笑。",
+              "en": "Respect the boundary without first debating whether it was a joke."
+            },
+            {
+              "zh": "過去笑過不等於今天同意，人的界線可以改變。",
+              "en": "Earlier laughter is not consent today; boundaries can change."
+            },
+            {
+              "zh": "支持不需要公開她的私人感受或替她報復。",
+              "en": "Support needs neither public disclosure of private feelings nor retaliation."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把回應和作用連起來。",
+            "en": "Connect a response with its function."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "請用我的名字",
+                "en": "Please use my name"
+              },
+              "right": {
+                "zh": "清楚提出界線",
+                "en": "State a clear boundary"
+              }
+            },
+            {
+              "left": {
+                "zh": "我會停止，不再轉傳",
+                "en": "I will stop and not pass it on"
+              },
+              "right": {
+                "zh": "改變自己的行為",
+                "en": "Change one’s behaviour"
+              }
+            },
+            {
+              "left": {
+                "zh": "反覆發生時找老師處理",
+                "en": "Seek teacher help when it persists"
+              },
+              "right": {
+                "zh": "增加成人支持",
+                "en": "Add adult support"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "可直接求助，不必先成功說服對方；安全和尊重不是遊戲選項。",
+            "en": "Help is available without first persuading the other person. Safety and respect are not optional game choices."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "這個故事讓我想記得甚麼？",
+          "en": "What would I remember from this story?"
+        },
+        "options": [
+          {
+            "zh": "曾經答應也可以改變",
+            "en": "Earlier agreement can change"
+          },
+          {
+            "zh": "停止比爭辯意圖重要",
+            "en": "Stopping matters more than debating intent"
+          },
+          {
+            "zh": "可以不用獨自處理",
+            "en": "I do not have to handle it alone"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構角色寫一句停止綽號的話。",
+          "en": "Write a boundary sentence for the fictional character."
+        },
+        {
+          "zh": "再寫一句聽到界線後的尊重回應。",
+          "en": "Write a respectful reply to that boundary."
+        },
+        {
+          "zh": "列一種成人支持，不需重演或收集真實綽號。",
+          "en": "Name adult support; do not reenact or collect real nicknames."
+        }
+      ],
+      "home": {
+        "zh": "孩子說「不好笑」時，我們能否先停止，而不要求他更大方？",
+        "en": "When a child says a joke is not funny, could we stop without demanding that they be more accommodating?"
+      }
+    },
+    {
+      "day": 145,
+      "unit": 4,
+      "title": {
+        "zh": "打斷之後，把發言位置還回去",
+        "en": "After interrupting, return the speaking space"
+      },
+      "story": {
+        "zh": "討論班會時，俊賢想到好點子，立即接着講。曉恩的句子還未說完，便把筆放下。陽陽注意到不是每次打斷都有惡意，但影響仍需要修補。俊賢可以停下來說「我剛才接得太快，你想先完成嗎？」曉恩也可以選擇稍後說或寫下來，不必接受公開道歉表演。小組把新點子先寫在便條，避免怕忘記就不斷搶話。修補不是要求被打斷的人安慰自己，也不是從此不准熱情發言；是讓其他人的意思仍有機會完整出現。",
+        "en": "During class-meeting planning, Chun Yin has an idea and immediately starts speaking. Hiu Yan has not finished her sentence and puts down her pen. Sunny notices that interruption is not always malicious, but its effect still needs repair. Chun Yin can pause and ask, “I jumped in too quickly; would you like to finish?” Hiu Yan may prefer to speak later or write instead, without participating in a public apology performance. The group parks new ideas on notes so fear of forgetting does not become constant interruption. Repair does not require the interrupted person to offer reassurance, nor forbid enthusiasm; it restores room for another person’s meaning."
+      },
+      "concept": {
+        "zh": "承認影響、歸還選擇和調整方法，比只說自己沒有惡意更有幫助。",
+        "en": "Acknowledge the effect, return choice and adjust the method; intent alone does not repair an interruption."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "替俊賢排一個簡短修補步驟。",
+            "en": "Arrange a short repair for Chun Yin."
+          },
+          "items": [
+            {
+              "zh": "停下並指出剛才接得太快",
+              "en": "Pause and acknowledge jumping in"
+            },
+            {
+              "zh": "邀請對方完成，也接受稍後或文字方式",
+              "en": "Invite completion while accepting later or written contributions"
+            },
+            {
+              "zh": "記下自己的點子，等合適空間再提",
+              "en": "Note the idea and wait for a suitable opening"
+            }
+          ],
+          "explanation": {
+            "zh": "這是參考，不必背固定句；對方不需要立即原諒或接着說。",
+            "en": "This is a guide, not a script to memorise. The other person need not immediately forgive or continue."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "曉恩說想稍後才講，俊賢可以怎樣？",
+            "en": "Hiu Yan wants to speak later. What could Chun Yin do?"
+          },
+          "options": [
+            {
+              "zh": "接受，留下稍後回來的空間",
+              "en": "Accept and leave room to return later"
+            },
+            {
+              "zh": "要求她現在講，不然道歉沒有用",
+              "en": "Demand she speak now so the apology counts"
+            },
+            {
+              "zh": "問是否希望由主持人稍後再邀請",
+              "en": "Ask whether she would like the facilitator to invite her later"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "歸還位置也包括不使用這個位置的選擇。",
+              "en": "Returning space includes the option not to use it immediately."
+            },
+            {
+              "zh": "道歉不是換取對方配合的交易。",
+              "en": "An apology is not a transaction for compliance."
+            },
+            {
+              "zh": "先問意願，不替她答應公開發言。",
+              "en": "Ask her preference rather than committing her to public speaking."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "討論時，我想練習哪個小動作？",
+          "en": "Which small discussion move would I practise?"
+        },
+        "options": [
+          {
+            "zh": "把急想到的點子記下",
+            "en": "Note an urgent idea"
+          },
+          {
+            "zh": "留意句子是否完成",
+            "en": "Notice whether a sentence has finished"
+          },
+          {
+            "zh": "打斷後歸還選擇",
+            "en": "Return choice after interrupting"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫一段兩個虛構角色的對話，標出打斷位置。",
+          "en": "Write a two-character dialogue and mark the interruption."
+        },
+        {
+          "zh": "補上一句短修補，不要求對方安慰。",
+          "en": "Add a short repair without demanding reassurance."
+        },
+        {
+          "zh": "設計一張暫放點子的便條圖示。",
+          "en": "Design a note symbol for parking an idea."
+        }
+      ],
+      "home": {
+        "zh": "家人互相打斷時，我們可否示範停下和歸還選擇，而不是只要求孩子有禮？",
+        "en": "When family members interrupt, could adults model pausing and returning choice rather than only requiring children to be polite?"
+      }
+    },
+    {
+      "day": 146,
+      "unit": 4,
+      "title": {
+        "zh": "先問想不想聽建議",
+        "en": "Ask whether advice is wanted first"
+      },
+      "story": {
+        "zh": "敏兒把漫畫草稿給朋友看，說今天終於畫到結尾。朋友立即列出五個要改的地方，她把本子合上。陽陽發現，她這次可能想分享完成的喜悅，不一定在徵求修改。朋友可以問「你想我一起看看故事，還是給一點建議？」敏兒可選現在只分享，另一天才問意見；也可指定只看對白。不想即時聽建議，不等於拒絕成長。當安全真的有問題，仍需要合適成人協助，不把所有提醒都當可有可無；但普通創作分享可以先商量回應方式。",
+        "en": "Man Yi shows a friend her comic draft and says she finally reached the ending. The friend immediately lists five changes, and she closes the notebook. Sunny notices that this may be a moment of sharing achievement rather than requesting edits. The friend can ask whether Man Yi wants company reading the story or a little advice. She may choose sharing now and feedback another day, or ask only about dialogue. Not wanting advice immediately does not mean rejecting growth. A genuine safety issue still calls for appropriate adult help; not every necessary warning is optional. Ordinary creative sharing, however, can begin by agreeing what kind of response is wanted."
+      },
+      "concept": {
+        "zh": "回應先配合對方此刻的目的和同意；建議可以限範圍、限時間，也可以稍後。",
+        "en": "Match the response to the person’s purpose and consent. Advice may have a limited scope, happen later or be declined."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把分享目的和回應方式配對。",
+            "en": "Match a sharing purpose with a response."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "想讓你知道終於完成",
+                "en": "Wants you to know it is finished"
+              },
+              "right": {
+                "zh": "先聽和承認努力",
+                "en": "Listen and acknowledge the effort first"
+              }
+            },
+            {
+              "left": {
+                "zh": "只想知道對白是否清楚",
+                "en": "Wants feedback only on dialogue clarity"
+              },
+              "right": {
+                "zh": "聚焦已同意的部分",
+                "en": "Focus on the agreed part"
+              }
+            },
+            {
+              "left": {
+                "zh": "今天不想改，改天再問",
+                "en": "Does not want edits today and may ask later"
+              },
+              "right": {
+                "zh": "尊重時機",
+                "en": "Respect the timing"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "配對是故事線索；真實情況仍可先問，不靠表情猜定。",
+            "en": "These are story clues; in real situations ask rather than decide from an expression."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "朋友已說太多建議，可以如何調整？",
+            "en": "The friend has already offered too much advice. What could they do?"
+          },
+          "options": [
+            {
+              "zh": "停一下，問剛才是否誤解了分享目的",
+              "en": "Pause and ask whether they misunderstood the purpose"
+            },
+            {
+              "zh": "說「為你好」就繼續講完",
+              "en": "Continue because the advice is “for your own good”"
+            },
+            {
+              "zh": "問敏兒現在想先分享還是暫停",
+              "en": "Ask whether Man Yi wants to keep sharing or pause"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "承認可能誤解，給對方重新選擇。",
+              "en": "Acknowledge a possible misunderstanding and return choice."
+            },
+            {
+              "zh": "好意不取代同意，更多建議未必更有幫助。",
+              "en": "Good intentions do not replace consent; more advice may not help."
+            },
+            {
+              "zh": "可以停止而不要求對方立刻感激或解釋私事。",
+              "en": "Stopping need not require immediate gratitude or private explanations."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "朋友分享作品時，我想先問哪句？",
+          "en": "What would I ask when a friend shares work?"
+        },
+        "options": [
+          {
+            "zh": "你想我怎樣陪你看？",
+            "en": "How would you like me to look at it with you?"
+          },
+          {
+            "zh": "你想聽哪一部分的意見？",
+            "en": "Which part would you like feedback on?"
+          },
+          {
+            "zh": "今天想分享還是想修改？",
+            "en": "Is today for sharing or revising?"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "為虛構漫畫寫一個分享目的。",
+          "en": "Write a sharing purpose for a fictional comic."
+        },
+        {
+          "zh": "擬一句可回答「現在不想」的邀請。",
+          "en": "Draft an invitation that allows “not now”."
+        },
+        {
+          "zh": "練習一個尊重拒絕的回應，不展示真人作品。",
+          "en": "Practise a respectful response to no without displaying real people’s work."
+        }
+      ],
+      "home": {
+        "zh": "孩子分享成果時，我們可以先問想被聆聽還是想要意見嗎？",
+        "en": "When a child shares an achievement, could we ask whether they want listening or advice?"
+      }
+    },
+    {
+      "day": 147,
+      "unit": 4,
+      "title": {
+        "zh": "轉述別人的說話，也要留意同意和原意",
+        "en": "Retelling someone’s words needs permission and meaning"
+      },
+      "story": {
+        "zh": "小組討論時，欣怡提過一個未完成的點子。第二天，組員想在班會說「欣怡認為應取消活動」，但她原句其實是「如果沒人能值班，要不要考慮改期？」糯米發現，省掉條件會令意思不同，而且欣怡還未同意被點名。組員可以先問是否可用匿名方式介紹這個可能方案，並保留「如果」和問號。若她不想被引用，可由小組重新討論方案本身，不假稱得到支持。準確轉述不只是字句相似，也包括條件、語氣和是否已作決定。",
+        "en": "During a group discussion, Yan Yi offers an unfinished idea. The next day someone plans to tell the class, “Yan Yi thinks we should cancel the event.” Her actual question was whether a date change might be considered if no helpers were available. Mochi notices that removing the condition changes the meaning, and Yan Yi has not agreed to being named. The group can ask about an anonymous description that preserves the “if” and the question. If she does not want a quotation, they can discuss the option themselves without claiming her endorsement. Accurate retelling includes conditions, tone and whether a decision was actually made."
+      },
+      "concept": {
+        "zh": "轉述先確認原意和分享範圍；假設、疑問和決定不能互相代替。",
+        "en": "Before retelling, check meaning and the agreed sharing scope. A possibility, question and decision are not interchangeable."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把三種說法分清。",
+            "en": "Distinguish three kinds of statement."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "如果沒人值班，可以改期嗎？",
+                "en": "If no helpers are available, could we change the date?"
+              },
+              "right": {
+                "zh": "有條件的提問",
+                "en": "A conditional question"
+              }
+            },
+            {
+              "left": {
+                "zh": "我們已決定改期",
+                "en": "We have decided to change the date"
+              },
+              "right": {
+                "zh": "已作出的決定",
+                "en": "A decision already made"
+              }
+            },
+            {
+              "left": {
+                "zh": "可否不點名分享這個想法？",
+                "en": "May we share the idea without naming you?"
+              },
+              "right": {
+                "zh": "確認分享範圍",
+                "en": "Checking the sharing scope"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "不要把未決定的想法說成同意，也不用公開真人對話練習。",
+            "en": "Do not turn an undecided idea into consent or use a real private conversation for practice."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "欣怡說不想被引用，組員可怎樣？",
+            "en": "Yan Yi does not want to be quoted. What could the group do?"
+          },
+          "options": [
+            {
+              "zh": "尊重決定，由小組重新討論方案而不假稱她支持",
+              "en": "Respect that and discuss the option without claiming her support"
+            },
+            {
+              "zh": "只改名字就可保留所有私人細節",
+              "en": "Change only her name and keep every private detail"
+            },
+            {
+              "zh": "問清可分享的公共任務資訊，不追問私人原因",
+              "en": "Clarify public task information without demanding private reasons"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "方案可以討論，個人支持不能捏造。",
+              "en": "An option can be discussed; personal endorsement cannot be invented."
+            },
+            {
+              "zh": "改名字不一定保護私隱，也不取代同意。",
+              "en": "Changing a name does not necessarily protect privacy or replace permission."
+            },
+            {
+              "zh": "先限定必要內容，對方也可選擇不再說明。",
+              "en": "Limit the content to what is necessary; further explanation may be declined."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "轉述前，我想檢查哪部分？",
+          "en": "What would I check before retelling?"
+        },
+        "options": [
+          {
+            "zh": "條件和問號是否保留",
+            "en": "Whether conditions and uncertainty remain"
+          },
+          {
+            "zh": "有沒有得到分享同意",
+            "en": "Whether sharing is agreed"
+          },
+          {
+            "zh": "是不是假稱別人已支持",
+            "en": "Whether endorsement is being assumed"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫一句帶「如果」的虛構提問。",
+          "en": "Write a fictional question using “if”."
+        },
+        {
+          "zh": "比較刪去條件後如何改變意思。",
+          "en": "Compare how removing the condition changes its meaning."
+        },
+        {
+          "zh": "寫一句詢問分享範圍的話，不轉發真實訊息。",
+          "en": "Write a question about sharing scope; do not forward real messages."
+        }
+      ],
+      "home": {
+        "zh": "家人向別人說孩子的想法前，可否先核對原意和願意分享的範圍？",
+        "en": "Before sharing a child’s idea with others, could family check its meaning and agreed scope?"
+      }
+    },
+    {
+      "day": 148,
+      "unit": 4,
+      "title": {
+        "zh": "先找共同意思，再處理不同方案",
+        "en": "Find shared meaning before comparing different plans"
+      },
+      "story": {
+        "zh": "小組想讓新同學認識閱讀角。佩怡提議畫地圖，家朗提議拍介紹片，兩人愈講愈像在爭誰的點子較好。陽陽問他們共同希望新同學做到甚麼。原來兩人都想讓人找到借書位置和知道怎樣還書。糯米把這個共同目的寫在中間，再列出兩個方案需要的時間和許可。小組可以比較紙上地圖與不用拍真人的分鏡，不急着拍攝或發布。共同目的不代表分歧消失，卻讓討論由支持誰，轉回哪個方案在目前條件較能完成任務。",
+        "en": "The group wants new students to understand the reading corner. Pui Yi proposes a map and Ka Long proposes a video. Their discussion becomes a contest over whose idea is better. Sunny asks what they both want a newcomer to do. Both want people to find the borrowing point and understand returns. Mochi writes that shared purpose in the middle, then lists the time and permissions each plan needs. The group can compare a paper map with a storyboard that films no real people, without recording or publishing anything. A shared purpose does not remove disagreement, but redirects attention from loyalty to usefulness under present conditions."
+      },
+      "concept": {
+        "zh": "共同目的可以作比較標準；不同方案仍可討論，不需要把選擇變成人際陣營。",
+        "en": "A shared purpose can guide comparison. Different plans remain discussable without turning choices into social sides."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "把小組討論轉回任務。",
+            "en": "Bring the group discussion back to the task."
+          },
+          "items": [
+            {
+              "zh": "各說一個希望使用者做到的事",
+              "en": "Each names something the user should be able to do"
+            },
+            {
+              "zh": "寫出共同目的和必要限制",
+              "en": "Write the shared purpose and necessary constraints"
+            },
+            {
+              "zh": "用同一標準比較兩個紙上方案",
+              "en": "Compare both paper-based plans using the same criteria"
+            }
+          ],
+          "explanation": {
+            "zh": "若有不同目的，也可清楚列出；不用假裝所有人已同意。",
+            "en": "Different purposes can also be recorded; do not pretend everyone already agrees."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句主持話較能減少站隊？",
+            "en": "Which facilitation prompt reduces taking sides?"
+          },
+          "options": [
+            {
+              "zh": "先看哪個方案讓人找到借書位置，不投誰較聰明",
+              "en": "Compare finding the borrowing point, not who is cleverer"
+            },
+            {
+              "zh": "支持我就必須選影片",
+              "en": "If you support me, you must choose video"
+            },
+            {
+              "zh": "兩個點子各有甚麼條件和未知？",
+              "en": "What conditions and unknowns does each idea have?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "標準指向任務效果，不判斷人的價值。",
+              "en": "The criterion concerns task effects, not personal worth."
+            },
+            {
+              "zh": "友誼不應成為投票壓力；可以不同意方案仍尊重人。",
+              "en": "Friendship should not pressure a vote; disagree with a plan while respecting a person."
+            },
+            {
+              "zh": "讓各方案都接受相同查問，資訊較完整。",
+              "en": "Apply the same questions to both options for a fuller comparison."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "意見不同時，我想先問甚麼？",
+          "en": "What would I ask first when plans differ?"
+        },
+        "options": [
+          {
+            "zh": "共同想完成甚麼",
+            "en": "What we want to achieve together"
+          },
+          {
+            "zh": "目前有哪些限制",
+            "en": "What constraints apply"
+          },
+          {
+            "zh": "比較的是方案還是人",
+            "en": "Whether we compare plans or people"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫兩個虛構閱讀角方案，不拍攝真人。",
+          "en": "Write two fictional reading-corner plans without filming anyone."
+        },
+        {
+          "zh": "在中間寫共同目的。",
+          "en": "Write their shared purpose between them."
+        },
+        {
+          "zh": "每個方案列一項優點和一個待查條件。",
+          "en": "Give each a benefit and a condition to check."
+        }
+      ],
+      "home": {
+        "zh": "家庭意見不同時，可否先說共同需要，再比較做法而不是判斷誰較有道理？",
+        "en": "When family plans differ, could we name the shared need before comparing methods rather than judging who is better?"
+      }
+    },
+    {
+      "day": 149,
+      "unit": 4,
+      "title": {
+        "zh": "答應之前，先弄清楚做甚麼",
+        "en": "Before agreeing, clarify what is being asked"
+      },
+      "story": {
+        "zh": "同學問宇軒能否「幫一陣」，他答應後才知道要留下整理整個攤位，會錯過原定接送。宇軒覺得答應過就不能改口。糯米提醒他，要求的範圍原本不清楚，可以重新說明自己理解的時間和限制。他可說「我以為是收兩盒卡，十分鐘後要去指定接送處」，再和老師商量剩下工作由誰處理，不自行延誤接送。下次答應前可問工作內容、大約時間和需要誰同意。清楚承諾不是不願幫忙，而是讓合作不用靠猜測。",
+        "en": "A classmate asks Yu Hin to help “for a bit”. After agreeing, he learns that it means clearing the whole stall and missing his arranged pickup. He thinks agreement cannot be revised. Mochi notes that the scope was unclear, so Yu Hin can explain the time and limits he understood: he expected to pack two boxes and must reach the designated pickup point in ten minutes. A teacher can help arrange the remaining work; he should not delay pickup on his own. Next time he can ask about the task, duration and permissions before agreeing. Clear commitments make cooperation less dependent on guessing, not less generous."
+      },
+      "concept": {
+        "zh": "承諾需要清楚範圍和限制；新資訊出現時可及早重談，不用用不安全安排兌現模糊答應。",
+        "en": "Commitment needs clear scope and limits. New information can prompt early renegotiation rather than an unsafe attempt to honour an unclear yes."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "把一個模糊邀請問清楚。",
+            "en": "Clarify a vague request."
+          },
+          "items": [
+            {
+              "zh": "問具體工作和大約時間",
+              "en": "Ask about the specific task and approximate time"
+            },
+            {
+              "zh": "檢查自己的安排及必要成人同意",
+              "en": "Check personal arrangements and required adult permission"
+            },
+            {
+              "zh": "說明能答應的範圍或婉拒",
+              "en": "State the scope that is possible or decline"
+            }
+          ],
+          "explanation": {
+            "zh": "已答應但發現不安全或不合適，也可直接求助，不需硬撐。",
+            "en": "If an earlier agreement turns out unsafe or unsuitable, seek help rather than endure it."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "宇軒發現時間不合，哪句回應較清楚？",
+            "en": "When the timing does not fit, which response is clearer?"
+          },
+          "options": [
+            {
+              "zh": "我能收這兩盒，之後要按原安排離開，其他請老師協調",
+              "en": "I can pack these two boxes, then must leave as arranged; the teacher can coordinate the rest"
+            },
+            {
+              "zh": "答應過就要偷偷改接送安排",
+              "en": "Agreement means secretly changing pickup arrangements"
+            },
+            {
+              "zh": "我剛才理解不同，想現在說清楚限制",
+              "en": "I understood differently and want to clarify the limit now"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "有限度幫忙加清楚交接，不擅改安全安排。",
+              "en": "Bounded help and a handover preserve the safety arrangement."
+            },
+            {
+              "zh": "模糊承諾不取消安全和成人安排。",
+              "en": "An unclear promise does not cancel safety or adult arrangements."
+            },
+            {
+              "zh": "及早指出差異，比失聯或默默承受更可協調。",
+              "en": "Early clarification is easier to coordinate than disappearing or silently bearing it."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "答應幫忙前，我想多問哪項？",
+          "en": "What would I ask before agreeing to help?"
+        },
+        "options": [
+          {
+            "zh": "具體做甚麼",
+            "en": "What exactly is involved"
+          },
+          {
+            "zh": "需要多少時間",
+            "en": "How much time is needed"
+          },
+          {
+            "zh": "哪些安排不能自行改",
+            "en": "Which arrangements cannot be changed alone"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫一個虛構「幫一陣」邀請。",
+          "en": "Write a fictional “help for a bit” request."
+        },
+        {
+          "zh": "加工作、時間、限制三項資訊。",
+          "en": "Add task, time and limits."
+        },
+        {
+          "zh": "寫一句清楚但不責怪的答應或婉拒。",
+          "en": "Write a clear acceptance or refusal without blame."
+        }
+      ],
+      "home": {
+        "zh": "家人請孩子幫忙時，可否說明內容和時間，不讓答應變成無限延長？",
+        "en": "When asking a child to help, could family specify task and time rather than let agreement expand indefinitely?"
+      }
+    },
+    {
+      "day": 150,
+      "unit": 4,
+      "title": {
+        "zh": "意見沒有一致，也可以有尊重的下一步",
+        "en": "Disagreement can end with a respectful next step"
+      },
+      "story": {
+        "zh": "閱讀小組討論小說結局，欣桐覺得主角應留下，柏朗覺得離開較合理。兩人已聽過彼此理由，仍不同意。陽陽沒有要求一定找到折衷結局，而是請他們各用一句話準確說出對方的理由，再說明自己保留的看法。小組可在展示上並列兩個解讀，注明這是作品討論，不是假裝全部人同意。若有嘲諷或人身攻擊，則要停下並找老師協助。尊重不是答應所有意見，也不需要為了維持關係而放棄自己的閱讀理解。",
+        "en": "The reading group debates a novel’s ending. Yan Tung thinks the character should stay; Pak Long thinks leaving makes sense. They have heard each other and still disagree. Sunny does not require a compromise ending. Instead, each accurately summarises the other’s reason before explaining the view they keep. Their display can present both interpretations without pretending unanimous agreement. This is discussion of a fictional work, not permission to accept ridicule or personal attacks, which need a pause and teacher support. Respect does not require agreement with every opinion, and preserving a relationship need not mean abandoning one’s interpretation."
+      },
+      "concept": {
+        "zh": "理解不等於同意；可準確轉述、保留差異和決定下一步，傷害行為仍需處理。",
+        "en": "Understanding is not agreement. Summarise accurately, retain differences and choose a next step while still addressing harmful behaviour."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "把不同意的結尾說清楚。",
+            "en": "Arrange a clear ending to a disagreement."
+          },
+          "items": [
+            {
+              "zh": "核對自己是否理解對方理由",
+              "en": "Check understanding of the other reason"
+            },
+            {
+              "zh": "說明仍保留哪個不同看法",
+              "en": "Name the difference that remains"
+            },
+            {
+              "zh": "商量並列、稍後再談或請老師協助",
+              "en": "Agree to present both, revisit later or seek teacher help"
+            }
+          ],
+          "explanation": {
+            "zh": "不必每次強求共識；必要安全和尊重要求不能用不同意作藉口。",
+            "en": "Consensus is not always required; disagreement does not excuse breaches of safety or respect."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句話容許不同而不攻擊人？",
+            "en": "Which sentence permits difference without attacking a person?"
+          },
+          "options": [
+            {
+              "zh": "我明白你重視承諾；我仍覺得主角需要離開，我們可並列理由",
+              "en": "I understand you value the promise; I still think the character should leave, so let us present both reasons"
+            },
+            {
+              "zh": "不贊成我就不是朋友",
+              "en": "If you disagree, you are not a friend"
+            },
+            {
+              "zh": "我們已聽過彼此，今天可以先停在這裏",
+              "en": "We have heard each other and can pause here today"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "理解和保留意見並存，不假稱已同意。",
+              "en": "Understanding and a differing view coexist without false agreement."
+            },
+            {
+              "zh": "友誼不應用作逼迫同意的條件。",
+              "en": "Friendship should not be used to force agreement."
+            },
+            {
+              "zh": "暫停可以尊重，無需持續爭到有人放棄。",
+              "en": "A respectful pause avoids arguing until someone gives up."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "不同意時，我想練習甚麼？",
+          "en": "What would I practise when disagreeing?"
+        },
+        "options": [
+          {
+            "zh": "準確理解理由",
+            "en": "Understand the reason accurately"
+          },
+          {
+            "zh": "保留自己的想法",
+            "en": "Keep my own view"
+          },
+          {
+            "zh": "選一個尊重的下一步",
+            "en": "Choose a respectful next step"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫兩個虛構小說結局的理由。",
+          "en": "Write reasons for two fictional story endings."
+        },
+        {
+          "zh": "替每邊寫一句不扭曲對方的摘要。",
+          "en": "Write an accurate summary for each side."
+        },
+        {
+          "zh": "設計並列展示，不投票判定誰是好人。",
+          "en": "Design a side-by-side display without voting on who is good."
+        }
+      ],
+      "home": {
+        "zh": "家庭看法不同時，能否先承認理解不等於同意，讓對話可以有尊重的停頓？",
+        "en": "When family views differ, could we recognise that understanding is not agreement and allow a respectful pause?"
+      }
+    },
+    {
+      "day": 151,
+      "unit": 4,
+      "title": {
+        "zh": "朋友回來了，可以歡迎而不追問",
+        "en": "Welcome someone back without demanding their story"
+      },
+      "story": {
+        "zh": "同學敏俊缺席幾天後回來，小組有人立即問「你究竟去了哪裏？」敏俊只說想先看功課。陽陽提醒大家，歡迎可以是留座位、說明今天做到哪裏、問是否想看公共筆記，不需要查明私人原因。敏俊可以選現在只接上任務，稍後想說再說。若有功課或安全安排需要確認，由老師按合適方式處理，不讓同學代替學校調查。關心不一定是知道最多；讓人不用交出故事也能重新參與，是另一種照顧。",
+        "en": "Man Chun returns after several days away, and a group member immediately asks where he has been. He says he wants to look at the work first. Sunny reminds the group that welcome can mean a seat, an update on today’s task or an offer of public lesson notes, without establishing the private reason for absence. Man Chun can reconnect with the task now and speak later if he wishes. Required schoolwork or safety arrangements belong with the teacher through appropriate procedures, not a classmate’s investigation. Care need not mean knowing the most; helping someone rejoin without surrendering a story is another form of support."
+      },
+      "concept": {
+        "zh": "歡迎與追問不同；提供任務資訊和選擇，不用私人原因交換參與。",
+        "en": "Welcoming differs from interrogation. Offer task information and choice without exchanging participation for private reasons."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句歡迎較尊重敏俊？",
+            "en": "Which welcome respects Man Chun?"
+          },
+          "options": [
+            {
+              "zh": "歡迎回來，我們做到這一頁，你想先看筆記嗎？",
+              "en": "Welcome back; we are on this page—would you like the notes first?"
+            },
+            {
+              "zh": "先告訴我們原因才可以加入",
+              "en": "Tell us the reason before joining"
+            },
+            {
+              "zh": "現在不想說也可以，需要任務資料就告訴我",
+              "en": "No need to explain now; let me know if task information would help"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "提供實際入口，不預設對方必須公開私事。",
+              "en": "Provide a practical entry without presuming private disclosure."
+            },
+            {
+              "zh": "參與不應以交出私人故事為條件。",
+              "en": "Participation should not depend on surrendering a private story."
+            },
+            {
+              "zh": "讓支持可取得，也保留不接受的空間。",
+              "en": "Make support available while allowing it to be declined."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把小組可以做和應交給成人的事分清。",
+            "en": "Distinguish peer help from adult responsibility."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "說明今天公共任務做到哪裏",
+                "en": "Explain the current public task"
+              },
+              "right": {
+                "zh": "可提供的學習協助",
+                "en": "Learning help that can be offered"
+              }
+            },
+            {
+              "left": {
+                "zh": "追查私人缺席原因",
+                "en": "Investigate a private absence reason"
+              },
+              "right": {
+                "zh": "不應由同伴逼問",
+                "en": "Not for peer interrogation"
+              }
+            },
+            {
+              "left": {
+                "zh": "需要正式補課或安全安排",
+                "en": "Official catch-up or safety arrangements"
+              },
+              "right": {
+                "zh": "請負責老師協助",
+                "en": "Seek the responsible teacher’s help"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "不猜疾病、家庭情況或身份；故事只練習尊重的歡迎。",
+            "en": "Do not guess illness, family circumstances or identity; the story practises a respectful welcome."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "迎接回來的同伴，我想提供甚麼？",
+          "en": "What would I offer a returning peer?"
+        },
+        "options": [
+          {
+            "zh": "清楚的公共資訊",
+            "en": "Clear public information"
+          },
+          {
+            "zh": "不追問的歡迎",
+            "en": "A welcome without interrogation"
+          },
+          {
+            "zh": "可以選擇的協助",
+            "en": "Optional help"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構回校角色寫一句歡迎。",
+          "en": "Write a welcome for a fictional returning learner."
+        },
+        {
+          "zh": "加一項任務資訊，刪去私人原因問題。",
+          "en": "Add task information and remove questions about private reasons."
+        },
+        {
+          "zh": "列一項需要老師處理的安排。",
+          "en": "Name one arrangement for a teacher to handle."
+        }
+      ],
+      "home": {
+        "zh": "孩子不想解釋某段經歷時，家人如何保留關心，同時不把沉默當成不信任？",
+        "en": "When a child does not want to explain an experience, how can family care without treating silence as distrust?"
+      }
+    },
+    {
+      "day": 152,
+      "unit": 4,
+      "title": {
+        "zh": "同意合照，不等於同意公開所有地方",
+        "en": "Agreeing to a photo is not permission for every audience"
+      },
+      "story": {
+        "zh": "小組完成紙偶後，大家在故事中同意拍一張記念照。宇晴想把照片放到公開海報，以為既然已答應拍照就不用再問。陽陽指出，拍攝、在班內展示和公開發布是不同範圍。小組可以先用紙偶本身的圖像，不放真人照片；若真實活動需要展示，應由老師按學校安排確認同意。有人不想入鏡或改變想法，不應被指責破壞團隊。共同回憶可以有不公開身份的方法，完成作品也不需要以交出肖像作交換。",
+        "en": "In a fictional group activity, classmates agree to a keepsake photograph with their paper puppets. Yu Ching wants to place it on a public poster and assumes agreement to the photograph covers that too. Sunny separates taking a photograph, classroom display and public publication. The group could show the puppets alone instead of real people; any real display should follow teacher-led school consent arrangements. Someone who declines a photograph or changes their mind should not be blamed for harming the team. Shared memories can avoid revealing identities, and finishing a project does not require surrendering an image as the price of belonging."
+      },
+      "concept": {
+        "zh": "同意要有清楚用途、對象和範圍；不參與影像分享也能屬於小組。",
+        "en": "Consent needs a clear purpose, audience and scope. Declining image sharing does not remove group membership."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把分享範圍分清。",
+            "en": "Distinguish sharing scopes."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "只留一張小組記念照",
+                "en": "Keep one group photograph"
+              },
+              "right": {
+                "zh": "原本商量的用途",
+                "en": "The originally discussed purpose"
+              }
+            },
+            {
+              "left": {
+                "zh": "改放公開海報",
+                "en": "Use it on a public poster"
+              },
+              "right": {
+                "zh": "需要重新確認的範圍",
+                "en": "A scope needing fresh confirmation"
+              }
+            },
+            {
+              "left": {
+                "zh": "只展示紙偶、不放人像",
+                "en": "Show puppets without portraits"
+              },
+              "right": {
+                "zh": "保留作品的替代方式",
+                "en": "An alternative preserving the work"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "本課不用拍照、上傳或查看真人照片；真實活動按老師和學校安排。",
+            "en": "This lesson takes, uploads and views no real photographs; real activities follow teacher and school arrangements."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "有同學不想公開照片，小組可以怎樣？",
+            "en": "A classmate does not want a public photograph. What could the group do?"
+          },
+          "options": [
+            {
+              "zh": "改展示作品或匿名圖示，仍承認全組參與",
+              "en": "Show the work or anonymous symbols while recognising everyone’s participation"
+            },
+            {
+              "zh": "說不公開就是不合群",
+              "en": "Say declining means not belonging"
+            },
+            {
+              "zh": "請老師處理正式同意，不由同學施壓",
+              "en": "Ask the teacher to handle formal consent without peer pressure"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "回憶和貢獻可被保留，不需要公開肖像。",
+              "en": "Memories and contributions can remain without public portraits."
+            },
+            {
+              "zh": "群體參與不能成為強迫影像同意的理由。",
+              "en": "Group membership should not coerce image consent."
+            },
+            {
+              "zh": "正式安排由負責成人處理，個人選擇仍須尊重。",
+              "en": "Responsible adults handle formal arrangements while respecting individual choice."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "分享前，我想先確認甚麼？",
+          "en": "What would I check before sharing?"
+        },
+        "options": [
+          {
+            "zh": "用途",
+            "en": "Purpose"
+          },
+          {
+            "zh": "誰會看見",
+            "en": "Audience"
+          },
+          {
+            "zh": "有沒有可拒絕的替代",
+            "en": "An alternative allowing refusal"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一張只含虛構紙偶的海報，不放真人。",
+          "en": "Draw a poster with fictional puppets only, not real people."
+        },
+        {
+          "zh": "寫清展示對象和用途。",
+          "en": "State the audience and purpose."
+        },
+        {
+          "zh": "設計一個不公開身份也能記念合作的方法。",
+          "en": "Design a way to remember teamwork without public identity."
+        }
+      ],
+      "home": {
+        "zh": "家人分享孩子照片前，可否說清楚用途和對象，並尊重不想公開的選擇？",
+        "en": "Before family shares a child’s photograph, could they explain its purpose and audience and respect a choice not to publish?"
+      }
+    },
+    {
+      "day": 153,
+      "unit": 4,
+      "title": {
+        "zh": "兩段指示不一樣時",
+        "en": "When instructions do not match"
+      },
+      "story": {
+        "zh": "午間活動前，一位同伴說要先把椅子排成圓圈，另一位卻說要保留中間通道。樂兒不知道該聽誰，擔心問問題會被認為拖慢進度。陽陽陪她把兩段說話分開：哪一句是老師確認的？哪一句只是大家的猜測？樂兒沒有自行搬動大型物件，而是請負責老師確認通道和座位安排。她再用自己的話重述一次，讓同伴知道大家現在採用哪個版本。原來澄清不是挑戰任何人的地位，而是減少互相誤會。若事情涉及安全，不能用多數票或最快的做法代替負責成人的指示。",
+        "en": "Before a lunchtime activity, one classmate said to arrange chairs in a circle, while another said to keep the centre clear. Lok worried that asking would delay everyone. Sunny helped her separate the messages: which instruction had a teacher confirmed, and which was a guess? Lok did not move large furniture herself. She asked the responsible teacher to clarify the walkway and seating arrangement, then repeated the confirmed plan in her own words for the group. Clarification was not a challenge to anyone's status; it reduced misunderstanding. Where safety was involved, a majority vote or the fastest option could not replace responsible adult guidance."
+      },
+      "concept": {
+        "zh": "指示有衝突時，先確認來源、版本和負責人；不靠猜測處理安全問題。",
+        "en": "When instructions conflict, check the source, version and responsible person. Do not guess about safety."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "樂兒可以按甚麼次序澄清？",
+            "en": "How could Lok clarify the instructions?"
+          },
+          "items": [
+            {
+              "zh": "暫停未確認的搬動，指出兩段指示的差異。",
+              "en": "Pause unconfirmed moving and identify the difference."
+            },
+            {
+              "zh": "向負責老師確認通道和安排。",
+              "en": "Check the walkway and arrangement with the responsible teacher."
+            },
+            {
+              "zh": "重述確認版本，再依指示行動。",
+              "en": "Repeat the confirmed version, then follow it."
+            }
+          ],
+          "explanation": {
+            "zh": "練習只需排列文字卡，不需要搬椅子或其他大型物件。",
+            "en": "Practise with text cards only; do not move chairs or other large objects."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句澄清比較清楚？",
+            "en": "Which clarification is clearest?"
+          },
+          "options": [
+            {
+              "zh": "你們總是講錯。",
+              "en": "You always get things wrong."
+            },
+            {
+              "zh": "我聽到兩種安排，請問老師確認的是哪一個？",
+              "en": "I heard two arrangements. Which has the teacher confirmed?"
+            },
+            {
+              "zh": "誰聲音最大就跟誰。",
+              "en": "Let's follow whoever is loudest."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "概括責備容易引起爭論，卻沒有指出需要確認的地方。",
+              "en": "Broad blame may start an argument without identifying what needs checking."
+            },
+            {
+              "zh": "說明具體差異，並向合適的人確認，有助共同理解。",
+              "en": "Naming the difference and checking with the appropriate person builds shared understanding."
+            },
+            {
+              "zh": "音量不代表指示正確，也不能代替安全確認。",
+              "en": "Loudness does not make an instruction correct or replace a safety check."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "哪個澄清工具你較想練習？",
+          "en": "Which clarification tool would you practise?"
+        },
+        "options": [
+          {
+            "zh": "分開記下兩個版本",
+            "en": "Note the two versions separately"
+          },
+          {
+            "zh": "問清楚負責人",
+            "en": "Check with the responsible person"
+          },
+          {
+            "zh": "用自己的話重述",
+            "en": "Repeat in my own words"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫兩段對虛構活動有差異的指示。",
+          "en": "Write two different instructions for a fictional activity."
+        },
+        {
+          "zh": "圈出需要確認的地方，不猜測誰故意說錯。",
+          "en": "Circle what needs checking without guessing anyone's motives."
+        },
+        {
+          "zh": "寫一句澄清問題及一句確認後的重述。",
+          "en": "Write a clarification question and a restatement after confirmation."
+        }
+      ],
+      "home": {
+        "zh": "討論遇到不同版本的集合時間時，可以向誰確認，而不是讓所有人各自猜測。",
+        "en": "Discuss who could confirm conflicting meeting times instead of having everyone guess."
+      }
+    },
+    {
+      "day": 154,
+      "unit": 4,
+      "title": {
+        "zh": "說到一半，可以重新開始",
+        "en": "Restarting a sentence kindly"
+      },
+      "story": {
+        "zh": "朗晴想提醒朋友把借來的書放好，一開口卻說成「你每次都這樣」。她看見朋友皺眉，自己也知道「每次」並不準確。陽陽提醒她，不需要為了保住面子把整句說到底。朗晴停一下，說「我剛才說得太概括，我想重新講：這本借來的書放在椅邊，我擔心會掉下去，可以一起找個位置嗎？」朋友仍然可以不同意她的安排，但現在知道她指的是甚麼。重來一句不是抹去剛才的影響；她可以承認用詞不當，再練習更具體的描述，讓對話有機會繼續。",
+        "en": "Long wanted to ask a friend to store a borrowed book carefully but began with you always do this. The friend frowned, and Long realised always was inaccurate. Sunny reminded her that saving face did not require finishing the accusation. Long paused and said she had spoken too broadly and wanted to restart. She described the book near the chair's edge, explained her concern that it might fall, and suggested finding a place together. The friend could still disagree about the arrangement, but the issue was clearer. Restarting did not erase the earlier impact; it acknowledged poor wording and opened a more specific conversation."
+      },
+      "concept": {
+        "zh": "發現用詞不準確時，可以承認並重述；具體事件比「永遠」「每次」更容易討論。",
+        "en": "When wording is inaccurate, acknowledge it and restate. A specific event is easier to discuss than always or every time."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "把一句概括責備改成可討論的說話。",
+            "en": "Turn a broad accusation into a discussable statement."
+          },
+          "items": [
+            {
+              "zh": "承認剛才的說法太概括。",
+              "en": "Acknowledge that the wording was too broad."
+            },
+            {
+              "zh": "描述眼前具體事件和自己的關注。",
+              "en": "Describe the specific event and personal concern."
+            },
+            {
+              "zh": "提出可商量的請求，讓對方回應。",
+              "en": "Make a negotiable request and allow a response."
+            }
+          ],
+          "explanation": {
+            "zh": "對方不必立即接受，重述只是改善表達，不是取得服從的技巧。",
+            "en": "The other person need not agree immediately; restating improves expression rather than securing obedience."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句重新開始較合適？",
+            "en": "Which restart is more suitable?"
+          },
+          "options": [
+            {
+              "zh": "算了，都是你太敏感。",
+              "en": "Forget it; you are too sensitive."
+            },
+            {
+              "zh": "我剛才說得太概括，我想講清楚這一次的事。",
+              "en": "I spoke too broadly; I want to describe this particular event."
+            },
+            {
+              "zh": "我換個說法，你就必須答應。",
+              "en": "If I rephrase, you must agree."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "把責任推給對方感受，沒有修正原來的不準確。",
+              "en": "Blaming the other person's feelings does not correct the inaccurate statement."
+            },
+            {
+              "zh": "這承認自己的用詞，也把對話拉回可觀察的事情。",
+              "en": "This owns the wording and returns to an observable event."
+            },
+            {
+              "zh": "尊重表達不會取消對方拒絕或提出其他方案的權利。",
+              "en": "Respectful wording does not remove the other person's right to disagree or suggest alternatives."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你想練習哪種重述？",
+          "en": "Which restatement would you practise?"
+        },
+        "options": [
+          {
+            "zh": "把每次改成這一次",
+            "en": "Change always to this time"
+          },
+          {
+            "zh": "承認用詞不準確",
+            "en": "Acknowledge inaccurate wording"
+          },
+          {
+            "zh": "提出可商量的請求",
+            "en": "Make a negotiable request"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構人物寫一句太概括的說話。",
+          "en": "Write a broad statement for a fictional character."
+        },
+        {
+          "zh": "加上承認和具體事件，改寫一次。",
+          "en": "Rewrite it with acknowledgement and a specific event."
+        },
+        {
+          "zh": "檢查是否仍留有對方回應和不同意的空間。",
+          "en": "Check that the other person can respond and disagree."
+        }
+      ],
+      "home": {
+        "zh": "一起把「你永遠不聽」改成一個具體、可商量的虛構情境。",
+        "en": "Together rewrite you never listen as a specific, negotiable fictional situation."
+      }
+    },
+    {
+      "day": 155,
+      "unit": 4,
+      "title": {
+        "zh": "先問這是一個邀請，還是一項安排",
+        "en": "Clarify an invitation or an agreed task"
+      },
+      "story": {
+        "zh": "小組聊天室出現一句「你來做主持吧」，志恩不知道這是建議、邀請，還是大家已替她決定。她既想試，又擔心準備時間不夠。陽陽提醒她，先問清楚不等於拒絕。她問：「這是邀請我試試，還是已確認的分工？要準備甚麼、何時需要完成？」同伴才發現大家沒有正式討論。小組重新說明主持的範圍，志恩可以在了解後同意、提出較小角色，或請老師協助安排。這個故事不是教人忽略安全指示；安全及正式課堂安排要向負責成人確認。清楚的邀請應容許對方了解要求，而不是用關係迫使答應。",
+        "en": "A group-chat message said that Chi should host the activity. She could not tell whether it was a suggestion, an invitation or a decision already made for her. She wanted to try but worried about preparation time. Sunny explained that clarifying was not automatically refusing. Chi asked whether the role was an invitation or a confirmed assignment, what preparation involved and when it was needed. The group realised it had not discussed this properly. After clarification, she could agree, suggest a smaller role or ask a teacher for help. This did not mean ignoring safety instructions or formal classroom arrangements, which needed checking with the responsible adult."
+      },
+      "concept": {
+        "zh": "答應前先了解要求和決定方式；關係不應取代清楚溝通與合適安排。",
+        "en": "Understand the request and how it was decided before agreeing. Relationships should not replace clear communication and appropriate arrangements."
+      },
+      "games": [
+        {
+          "type": "pick",
+          "question": {
+            "zh": "替志恩選兩個澄清問題；正式和安全安排仍需向老師確認。",
+            "en": "Choose two clarifying questions for Chi; formal and safety arrangements still need teacher confirmation."
+          },
+          "choose": 2,
+          "options": [
+            {
+              "zh": "這是邀請還是已確認的分工？",
+              "en": "Is this an invitation or a confirmed assignment?"
+            },
+            {
+              "zh": "主持需要做哪些事？",
+              "en": "What does hosting involve?"
+            },
+            {
+              "zh": "可以先試較小的一部分嗎？",
+              "en": "Could I try a smaller part first?"
+            },
+            {
+              "zh": "甚麼時候需要答覆？",
+              "en": "When is a reply needed?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "了解決定方式，有助知道需要和誰再商量。",
+              "en": "Understanding the decision helps identify who to discuss it with."
+            },
+            {
+              "zh": "具體範圍比角色名稱更能說明準備需要。",
+              "en": "Specific scope explains preparation better than a role title."
+            },
+            {
+              "zh": "可以提出建議，但不能假設小組或老師已同意。",
+              "en": "A smaller role can be proposed without assuming agreement."
+            },
+            {
+              "zh": "回應時間要確認，不用猜對方是否要求立即答應。",
+              "en": "Clarify timing rather than assume an immediate answer is required."
+            }
+          ],
+          "explanation": {
+            "zh": "問題可以組合使用，不會替你自動接受或拒絕真實任務。",
+            "en": "Questions can be combined; they do not accept or refuse real tasks for you."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "同伴說「是朋友就應該答應」，怎樣回應較有界線？",
+            "en": "A peer says friends should agree. Which response keeps a boundary?"
+          },
+          "options": [
+            {
+              "zh": "為了友誼，任何要求都要接受。",
+              "en": "Accept every request for friendship."
+            },
+            {
+              "zh": "不再與任何人合作。",
+              "en": "Never cooperate with anyone again."
+            },
+            {
+              "zh": "我重視合作，也需要先了解時間和範圍。",
+              "en": "I value working together and need to understand the time and scope."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "友誼不代表無限承諾，仍可以澄清和商量。",
+              "en": "Friendship is not an unlimited commitment; clarification remains valid."
+            },
+            {
+              "zh": "一個有壓力的要求不代表所有合作都要結束。",
+              "en": "One pressuring request need not end all cooperation."
+            },
+            {
+              "zh": "這同時表達關係的重要與需要了解的條件。",
+              "en": "This recognises the relationship and the conditions that need clarification."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "收到不清楚的要求時，你想先問哪方面？",
+          "en": "What would you clarify first about an unclear request?"
+        },
+        "options": [
+          {
+            "zh": "決定方式",
+            "en": "How it was decided"
+          },
+          {
+            "zh": "任務範圍",
+            "en": "Task scope"
+          },
+          {
+            "zh": "答覆和準備時間",
+            "en": "Reply and preparation time"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫一個虛構小組邀請，不真的發送訊息。",
+          "en": "Write a fictional group invitation without sending a message."
+        },
+        {
+          "zh": "圈出未說明的時間、範圍或決定方式。",
+          "en": "Circle missing timing, scope or decision details."
+        },
+        {
+          "zh": "加一句有禮的澄清，保留商量空間。",
+          "en": "Add a polite clarification that leaves room for discussion."
+        }
+      ],
+      "home": {
+        "zh": "用虛構角色討論：清楚的邀請與情緒壓力，有甚麼不同？",
+        "en": "Using fictional characters, discuss the difference between a clear invitation and emotional pressure."
+      }
+    },
+    {
+      "day": 156,
+      "unit": 4,
+      "title": {
+        "zh": "幫忙傳話，也要確認意思",
+        "en": "Check meaning before passing on a message"
+      },
+      "story": {
+        "zh": "兩位同伴對展示順序有不同想法，其中一人請凱文替他傳一句「隨便啦」。凱文不知道這是真正同意，還是暫時不想再談，擔心自己傳錯令爭論更大。糯米建議先問可否把要傳的意思寫成一句具體話，例如「我現在先休息，明天再確認順序」。如果對方不想傳話，凱文可以不代為解釋，也不需要猜測誰對誰錯。他可以提議兩人按合適時間直接澄清，或請老師協助。幫忙不是承擔所有關係結果；即使是朋友，也不應被要求改動別人的意思，或把私人內容傳給沒有需要知道的人。",
+        "en": "Two classmates disagreed about presentation order, and one asked Kevin to pass on whatever. Kevin could not tell whether this meant agreement or a wish to stop discussing it. He worried about making the disagreement worse. Mochi suggested asking for a specific message, such as taking a break now and confirming the order tomorrow. If the classmate did not want a message passed on, Kevin could avoid interpreting it for them. He could suggest direct clarification at a suitable time or teacher support. Helping did not make him responsible for every relationship outcome, and friendship did not require changing someone's meaning or spreading private details."
+      },
+      "concept": {
+        "zh": "傳話前確認內容、對象和是否願意傳；不確定時，不用替人補上動機。",
+        "en": "Before relaying a message, confirm content, recipient and permission. Uncertainty need not be filled with guessed motives."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "替凱文安排一個有界線的傳話流程。",
+            "en": "Arrange a bounded message-relay process."
+          },
+          "items": [
+            {
+              "zh": "先確認是否真的需要傳話，以及傳給誰。",
+              "en": "Confirm whether a message is wanted and to whom."
+            },
+            {
+              "zh": "用具體句子核對原意，不加自己的推測。",
+              "en": "Check the intended meaning in specific words without adding guesses."
+            },
+            {
+              "zh": "按同意範圍傳遞，或建議直接澄清與合適支援。",
+              "en": "Stay within permission or suggest direct clarification and suitable support."
+            }
+          ],
+          "explanation": {
+            "zh": "若內容涉及安全疑慮，可找可信成人協助；不必承諾替人永遠保密。",
+            "en": "If there is a safety concern, seek a trusted adult's help; no promise of absolute secrecy is required."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "凱文不肯定「隨便啦」的意思，應怎樣做？",
+            "en": "Kevin is unsure what whatever means. What should he do?"
+          },
+          "options": [
+            {
+              "zh": "自行加上「他很討厭你」。",
+              "en": "Add that the person dislikes the recipient."
+            },
+            {
+              "zh": "問清楚想傳的具體內容，也可以不做傳話者。",
+              "en": "Clarify the intended message, with the option not to relay it."
+            },
+            {
+              "zh": "把整段私人對話公開給全班。",
+              "en": "Share the entire private conversation with the class."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "加上動機可能扭曲原意，也增加誤會。",
+              "en": "Adding a motive may distort meaning and increase misunderstanding."
+            },
+            {
+              "zh": "幫忙可以有範圍，不需要靠猜測完成。",
+              "en": "Help can have limits and need not rely on guessing."
+            },
+            {
+              "zh": "傳話不等於獲准公開所有內容。",
+              "en": "Relaying a message does not authorise publishing everything."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "如果幫忙傳話，你想先確認哪一項？",
+          "en": "What would you clarify first before relaying a message?"
+        },
+        "options": [
+          {
+            "zh": "對方要表達的意思",
+            "en": "The intended meaning"
+          },
+          {
+            "zh": "同意傳給誰",
+            "en": "The authorised recipient"
+          },
+          {
+            "zh": "自己是否願意接這個角色",
+            "en": "Whether I want this role"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫一句模糊的虛構訊息，不用真實聊天室。",
+          "en": "Write an ambiguous fictional message without a real chat."
+        },
+        {
+          "zh": "提出兩個澄清問題，不猜測人物動機。",
+          "en": "Ask two clarification questions without guessing motives."
+        },
+        {
+          "zh": "寫一句可拒絕做傳話者的有禮說法。",
+          "en": "Write a polite way to decline the messenger role."
+        }
+      ],
+      "home": {
+        "zh": "用虛構人物練習把含糊訊息變清楚，同時討論哪些內容不需要轉傳。",
+        "en": "Use fictional characters to clarify an ambiguous message and discuss what does not need forwarding."
+      }
+    },
+    {
+      "day": 157,
+      "unit": 4,
+      "title": {
+        "zh": "我的類似故事，可以等一等",
+        "en": "My similar story can wait"
+      },
+      "story": {
+        "zh": "文希說起第一次上台時忘了開場白，家朗立刻想分享自己曾經更尷尬的經驗。他才說到一半，才發現文希原本的話沒有說完。陽陽請家朗把自己的故事暫時放在一旁，先問文希：「剛才你想接著說甚麼？」家朗的相似經驗可能有用，但不一定要立即變成對話中心。他可以在聽完後問對方是否想聽一個類似例子，也可以只陪著聽。文希不必說出全部細節，也不需要接受任何建議。讓對方保留自己的故事位置，不代表自己的經驗不重要，而是選擇現在先把注意力交還。",
+        "en": "When Man described forgetting an opening line on stage, Ka immediately wanted to share an even more embarrassing experience. Halfway through, he noticed that Man had not finished. Sunny invited Ka to set his own story aside and ask what Man had wanted to say next. A similar experience might be useful, but it did not need to become the centre of the conversation immediately. After listening, Ka could ask whether an example would be welcome or simply keep listening. Man did not owe every detail or acceptance of advice. Returning attention did not make Ka's experience unimportant; it respected whose story was being told now."
+      },
+      "concept": {
+        "zh": "相似經驗不必立即接管對話；先聽完，再問對方是否想聽例子。",
+        "en": "A similar experience need not take over the conversation. Listen first, then ask whether an example would be welcome."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "家朗發現自己打斷了故事，哪句可以交還空間？",
+            "en": "Ka notices he interrupted. Which sentence returns space?"
+          },
+          "options": [
+            {
+              "zh": "我的經驗更嚴重，所以先聽我。",
+              "en": "My experience was worse, so listen to me first."
+            },
+            {
+              "zh": "我剛才插了自己的故事，你原本想接著說甚麼？",
+              "en": "I inserted my own story; what were you about to say?"
+            },
+            {
+              "zh": "既然你不想聽我，以後都不說話。",
+              "en": "If you do not want my story, I will never speak again."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "比較嚴重程度容易令原來的分享被擠走。",
+              "en": "Comparing severity can push aside the original sharing."
+            },
+            {
+              "zh": "這承認插話，並把選擇繼續的機會交回對方。",
+              "en": "This acknowledges the interruption and returns the option to continue."
+            },
+            {
+              "zh": "對方需要先說完，不等於永遠拒絕你的經驗。",
+              "en": "Needing to finish is not a permanent rejection of your experience."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "排列一個容許雙方經驗的對話。",
+            "en": "Arrange a conversation that allows both experiences."
+          },
+          "items": [
+            {
+              "zh": "先交還空間，聽對方願意說的部分。",
+              "en": "Return space and hear what the person chooses to share."
+            },
+            {
+              "zh": "確認自己有沒有理解，不迫使補充私事。",
+              "en": "Check understanding without pressing for private details."
+            },
+            {
+              "zh": "如有相似例子，先問對方想不想聽。",
+              "en": "Ask whether a similar example would be welcome."
+            }
+          ],
+          "explanation": {
+            "zh": "對方可以選擇不聽例子；聆聽本身也可以是完整的支持。",
+            "en": "The person may decline an example; listening can itself be sufficient support."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你想先練習哪個聆聽動作？",
+          "en": "Which listening action would you practise first?"
+        },
+        "options": [
+          {
+            "zh": "讓故事說完",
+            "en": "Let the story finish"
+          },
+          {
+            "zh": "問有沒有理解",
+            "en": "Check understanding"
+          },
+          {
+            "zh": "分享自己之前先問",
+            "en": "Ask before sharing my example"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫一段兩位虛構人物的短對話。",
+          "en": "Write a short conversation between two fictional characters."
+        },
+        {
+          "zh": "標出一處被自己的故事打斷的位置。",
+          "en": "Mark where a personal example interrupts the other story."
+        },
+        {
+          "zh": "改寫成先交還空間，再詢問是否想聽例子。",
+          "en": "Rewrite it to return space before offering an example."
+        }
+      ],
+      "home": {
+        "zh": "輪流講一段虛構小故事，另一人練習不搶著比較，只問一個理解問題。",
+        "en": "Take turns telling a fictional story while the listener asks one understanding question without rushing to compare."
+      }
+    },
+    {
+      "day": 158,
+      "unit": 4,
+      "title": {
+        "zh": "分享小組消息，不等於分享私人原因",
+        "en": "A group update need not include private reasons"
+      },
+      "story": {
+        "zh": "佩怡告訴組長今天不能出席，願意讓小組知道需要調整分工，但沒有同意公開原因。組長想在群組解釋得很完整，差點把私人細節一併寫出。陽陽提醒他，小組需要知道的是哪部分工作要接續、甚麼時候再確認，而不一定需要知道對方的私人事情。組長先核對佩怡同意分享的範圍，再發展一段虛構更新：「今天需調整分工，請先確認誰接續資料卡；其他安排稍後再問。」他不代替佩怡承諾新的工作量。這個練習只在紙上寫訊息，不發送真實群組內容。清楚和尊重隱私，可以同時做到。",
+        "en": "Pei told the group leader she could not attend and agreed that the group should know roles needed adjusting, but did not authorise sharing her reason. The leader nearly included private details to make the update complete. Sunny pointed out that the group needed to know which work required a handover and when arrangements would be checked, not necessarily the personal reason. The leader checked Pei's permission and drafted a fictional update about task coverage and later clarification without promising extra work on her behalf. This exercise writes only paper messages, not real group posts. A useful update and respect for privacy could coexist."
+      },
+      "concept": {
+        "zh": "只分享任務所需和已同意的內容；不替缺席者公開原因或承諾額外工作。",
+        "en": "Share task-relevant, authorised information only. Do not disclose an absent person's reason or promise extra work for them."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "小組為調整工作最需要知道哪一項？",
+            "en": "What does the group most need to adjust the work?"
+          },
+          "options": [
+            {
+              "zh": "缺席者所有私人原因。",
+              "en": "Every private reason for the absence."
+            },
+            {
+              "zh": "哪項任務要接續，以及誰負責確認安排。",
+              "en": "Which task needs coverage and who will confirm the arrangement."
+            },
+            {
+              "zh": "由組長猜測缺席者的心情。",
+              "en": "The leader's guess about the absent person's mood."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "任務協調不代表有權知道所有私事。",
+              "en": "Task coordination does not grant access to every private detail."
+            },
+            {
+              "zh": "這提供行動線索，而不要求不必要的披露。",
+              "en": "This provides actionable information without unnecessary disclosure."
+            },
+            {
+              "zh": "猜測心情不是交接工作所需的可靠資料。",
+              "en": "A mood guess is not reliable handover information."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "分清可以先問的問題。",
+            "en": "Match each concern to a useful question."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "不知道哪些內容可以分享。",
+                "en": "Unsure what can be shared."
+              },
+              "right": {
+                "zh": "你同意我向小組說明哪些部分？",
+                "en": "Which parts may I explain to the group?"
+              }
+            },
+            {
+              "left": {
+                "zh": "不知道工作由誰接續。",
+                "en": "Unsure who will continue the work."
+              },
+              "right": {
+                "zh": "誰可以按已確認安排接這一步？",
+                "en": "Who can take this step under the agreed plan?"
+              }
+            },
+            {
+              "left": {
+                "zh": "想加上缺席者新的承諾。",
+                "en": "Want to add a new commitment for the absent person."
+              },
+              "right": {
+                "zh": "這一項有沒有先取得本人同意？",
+                "en": "Has the person agreed to this?"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "如果涉及安全疑慮，可找合適成人協助；不把保護隱私誤解成必須隱瞞危險。",
+            "en": "Seek appropriate adult help for safety concerns; privacy does not require hiding danger."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "寫小組更新時，你想先檢查甚麼？",
+          "en": "What would you check first in a group update?"
+        },
+        "options": [
+          {
+            "zh": "是否與任務有關",
+            "en": "Task relevance"
+          },
+          {
+            "zh": "是否已獲同意分享",
+            "en": "Permission to share"
+          },
+          {
+            "zh": "有沒有替人承諾",
+            "en": "Whether it promises on someone's behalf"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用虛構小組寫一段缺席更新，不使用真實姓名。",
+          "en": "Write a fictional absence update without real names."
+        },
+        {
+          "zh": "刪去不必要的私人原因，保留工作交接資訊。",
+          "en": "Remove unnecessary private reasons while keeping handover information."
+        },
+        {
+          "zh": "標出需要本人或老師確認的安排，不真的發送。",
+          "en": "Mark arrangements needing the person or teacher's confirmation; do not send."
+        }
+      ],
+      "home": {
+        "zh": "比較兩段虛構更新：哪一段能交代下一步，又沒有透露不必要的私事？",
+        "en": "Compare two fictional updates for clear next steps without unnecessary private disclosure."
+      }
+    },
+    {
+      "day": 159,
+      "unit": 4,
+      "title": {
+        "zh": "答應之後發現做不到，要更新安排",
+        "en": "Update an agreement when capacity changes"
+      },
+      "story": {
+        "zh": "星期一，浩文答應替小組整理六張資料卡。星期三，他發現另一個已確認的課堂任務需要同一段時間，剩下的工作無法按原計劃完成。他想先不說，等最後再道歉。陽陽請他想想，其他人何時最需要知道變化。浩文提早說明已完成兩張、剩下四張，以及可以再做的一小部分，並請小組和老師重新確認安排。他不把自己的改動當成別人必須接手的命令，也不公開不必要的私人原因。更新承諾不是只說做不到，而是提供真實狀態、說清楚限制，再一起決定合理下一步。",
+        "en": "On Monday, Ho agreed to organise six information cards. By Wednesday, another confirmed classroom task needed the same time, and the original plan no longer fitted. He considered staying silent and apologising at the end. Sunny asked when others most needed to know about the change. Ho explained early that two cards were done, four remained and he could still manage a smaller part, then asked the group and teacher to reconfirm arrangements. His change was not an order for someone else to take over, and unnecessary private reasons were not required. Updating a commitment meant giving an accurate status, explaining limits and agreeing a reasonable next step."
+      },
+      "concept": {
+        "zh": "情況改變時，盡早提供真實狀態和可商量方案；不把自己的限制自動變成別人的責任。",
+        "en": "When conditions change, provide an accurate status and discuss options early. Personal limits do not automatically become another person's responsibility."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "排列一次清楚的承諾更新。",
+            "en": "Arrange a clear commitment update."
+          },
+          "items": [
+            {
+              "zh": "說明已完成和仍未完成的部分。",
+              "en": "State what is complete and what remains."
+            },
+            {
+              "zh": "解釋相關限制，不必披露不必要的私事。",
+              "en": "Explain relevant limits without unnecessary private detail."
+            },
+            {
+              "zh": "提出可行範圍，與相關同伴或老師確認新安排。",
+              "en": "Offer feasible scope and confirm a new plan with peers or the teacher."
+            }
+          ],
+          "explanation": {
+            "zh": "及早溝通不能保證所有人滿意，但能提供調整需要的資訊。",
+            "en": "Early communication cannot guarantee everyone's approval, but it provides information needed for adjustments."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句更新最有助小組決定？",
+            "en": "Which update best helps the group decide?"
+          },
+          "options": [
+            {
+              "zh": "我不做了，其他人自己想辦法。",
+              "en": "I am stopping; everyone else can deal with it."
+            },
+            {
+              "zh": "全部差不多好了，即使其實未做。",
+              "en": "It is nearly all done, even when it is not."
+            },
+            {
+              "zh": "兩張已完成，四張未完成；我可再做一張，能否一起確認其餘安排？",
+              "en": "Two are done and four remain; I can do one more. Can we agree the rest?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "它沒有提供交接資訊，也把責任直接推走。",
+              "en": "This lacks handover information and directly shifts responsibility."
+            },
+            {
+              "zh": "不準確狀態會讓小組錯過調整時機。",
+              "en": "An inaccurate status can make the group miss its chance to adapt."
+            },
+            {
+              "zh": "具體狀態、限制和協商問題，有助安排下一步。",
+              "en": "Specific status, limits and a discussion question support the next step."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "更新安排時，你想先說清楚哪一部分？",
+          "en": "What would you clarify first in an updated arrangement?"
+        },
+        "options": [
+          {
+            "zh": "已完成的部分",
+            "en": "Completed work"
+          },
+          {
+            "zh": "目前可做的範圍",
+            "en": "Current feasible scope"
+          },
+          {
+            "zh": "需要共同確認的決定",
+            "en": "A decision needing agreement"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構人物寫一個原本承諾和新的時間限制。",
+          "en": "Write an original commitment and a new time limit for a fictional character."
+        },
+        {
+          "zh": "列出已完成、未完成和可再做的部分。",
+          "en": "List completed, remaining and feasible further work."
+        },
+        {
+          "zh": "寫一句提早更新，不真的更改任何小組承諾。",
+          "en": "Write an early update without changing any real group commitment."
+        }
+      ],
+      "home": {
+        "zh": "用虛構家庭安排練習提早更新，分辨「提出方案」與「命令別人接手」。",
+        "en": "Practise an early update for a fictional household arrangement and distinguish proposing from ordering others to take over."
+      }
+    },
+    {
+      "day": 160,
+      "unit": 4,
+      "title": {
+        "zh": "對話工作室：清楚、尊重、留空間",
+        "en": "Conversation studio: clarity, respect and room"
+      },
+      "story": {
+        "zh": "對話工作室收到一個虛構難題：兩位同伴都以為自己要做主持，其中一人很失望，另一人覺得被責怪。糯米沒有立刻選邊，而是請他們先分開已確認的安排、自己的感受和希望提出的請求。陽陽提醒，聽懂不等於必須同意，表達需要也不等於可以公開別人的私事。他們先核對分工，再按老師協助的安排商量輪流或其他角色，沒有保證所有人立即開心。今天只在紙上排練對話，玩家不需要修復真實朋友關係才能完成課節。帶走的是可練習的說法和界線，不是控制對方回應的技巧。",
+        "en": "The conversation studio received a fictional problem: two peers each thought they would host an activity. One felt disappointed; the other felt blamed. Mochi did not immediately take sides. They separated confirmed arrangements, personal feelings and requests. Sunny reminded them that understanding did not require agreement and expressing a need did not permit sharing someone else's private details. They checked the roles and discussed turns or alternatives with teacher support without promising instant happiness. Today involved rehearsing a paper conversation, not requiring players to repair real friendships before completing a lesson. The takeaway was language and boundaries to practise, not a technique for controlling another person's response."
+      },
+      "concept": {
+        "zh": "清楚描述、核對意思、尊重界線，再商量下一步；不同意仍可以有尊重。",
+        "en": "Describe clearly, check meaning, respect boundaries and discuss a next step. Disagreement can still be respectful."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "安排一段有空間的對話。",
+            "en": "Arrange a conversation that leaves room."
+          },
+          "items": [
+            {
+              "zh": "先核對已確認的分工，不猜動機。",
+              "en": "Check confirmed roles without guessing motives."
+            },
+            {
+              "zh": "讓雙方表達願意分享的感受與請求。",
+              "en": "Let both share feelings and requests they choose to express."
+            },
+            {
+              "zh": "在合適支持下商量下一步，容許仍有不同感受。",
+              "en": "Agree a next step with suitable support while allowing different feelings to remain."
+            }
+          ],
+          "explanation": {
+            "zh": "涉及安全或持續不尊重時，可尋求成人支援，不必獨自調解。",
+            "en": "For safety concerns or continuing disrespect, seek adult support rather than mediate alone."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句話同時表達自己和尊重對方？",
+            "en": "Which sentence expresses a need while respecting the other person?"
+          },
+          "options": [
+            {
+              "zh": "你一定是故意搶我的位置。",
+              "en": "You deliberately took my role."
+            },
+            {
+              "zh": "只要我說得有禮，你就必須答應。",
+              "en": "If I speak politely, you must agree."
+            },
+            {
+              "zh": "我原本以為由我主持，有點失望；我們可否先核對安排？",
+              "en": "I thought I would host and feel disappointed; could we check the arrangement first?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這先下動機結論，沒有核對資料。",
+              "en": "This assumes a motive before checking information."
+            },
+            {
+              "zh": "禮貌不會取消對方選擇和不同意的權利。",
+              "en": "Politeness does not remove another person's choice or right to disagree."
+            },
+            {
+              "zh": "它分開自己的理解、感受和可商量的請求。",
+              "en": "This separates understanding, feeling and a negotiable request."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你的虛構對話卡想保留哪個提醒？",
+          "en": "Which reminder would you keep on a fictional conversation card?"
+        },
+        "options": [
+          {
+            "zh": "先核對，不猜動機",
+            "en": "Check before guessing motives"
+          },
+          {
+            "zh": "請求不是命令",
+            "en": "A request is not an order"
+          },
+          {
+            "zh": "尊重不同和私人界線",
+            "en": "Respect difference and privacy"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替兩位虛構人物各寫一句想表達的話。",
+          "en": "Write one sentence each for two fictional characters."
+        },
+        {
+          "zh": "改成具體事件、可分享感受和可商量請求。",
+          "en": "Rewrite with a specific event, chosen feeling and negotiable request."
+        },
+        {
+          "zh": "補一個可求助的方向，不真的發送或調解同學爭執。",
+          "en": "Add a support route without sending messages or mediating real disputes."
+        }
+      ],
+      "home": {
+        "zh": "讀出虛構對話，看看哪裡仍有選擇、拒絕和請人協助的空間。",
+        "en": "Read the fictional conversation and identify room for choice, refusal and help."
+      }
+    }
+  ]
+}

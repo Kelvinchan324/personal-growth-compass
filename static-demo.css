@@ -1,0 +1,36 @@
+.public-demo-banner {
+  align-items: center;
+  background: #123f48;
+  color: #fff;
+  display: none;
+  font-size: .86rem;
+  gap: .75rem;
+  justify-content: center;
+  line-height: 1.4;
+  padding: .62rem 1rem;
+  position: relative;
+  text-align: center;
+  z-index: 50;
+}
+
+.static-demo .public-demo-banner { display: flex; }
+.public-demo-banner a,
+.public-demo-banner button {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,.65);
+  border-radius: 999px;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  padding: .28rem .7rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.public-demo-banner button:hover,
+.public-demo-banner a:hover { background: rgba(255,255,255,.12); }
+
+@media (max-width: 680px) {
+  .public-demo-banner { align-items: stretch; flex-direction: column; gap: .45rem; }
+  .public-demo-banner-actions { display: flex; gap: .45rem; justify-content: center; }
+}

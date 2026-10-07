@@ -1,0 +1,1006 @@
+{
+  "version": 1,
+  "activities": [
+    {
+      "id": "feelings",
+      "unit": 1,
+      "kind": "check",
+      "title": {
+        "zh": "我的情緒訊號",
+        "en": "My emotion signals"
+      },
+      "intro": {
+        "zh": "回想過去7天，留意你有多少機會辨認自己的感受。",
+        "en": "Think about the past seven days and how often you noticed your feelings."
+      },
+      "questions": [
+        {
+          "text": {
+            "zh": "我能用一個詞說出當時的感受。",
+            "en": "I could name what I was feeling."
+          }
+        },
+        {
+          "text": {
+            "zh": "我留意到心跳、肩膀或呼吸的變化。",
+            "en": "I noticed changes in my heartbeat, shoulders or breathing."
+          }
+        },
+        {
+          "text": {
+            "zh": "我能找出一件可能影響心情的事情。",
+            "en": "I could identify something that may have affected my mood."
+          }
+        },
+        {
+          "text": {
+            "zh": "我容許自己同時有多種感受。",
+            "en": "I allowed myself to have more than one feeling at a time."
+          }
+        }
+      ],
+      "action": {
+        "zh": "今天停一停，說出一個感受和一個身體訊號。",
+        "en": "Pause today and name one feeling and one body signal."
+      }
+    },
+    {
+      "id": "body",
+      "unit": 1,
+      "kind": "check",
+      "title": {
+        "zh": "身體電量補給站",
+        "en": "Body recharge check"
+      },
+      "intro": {
+        "zh": "回顧過去7天的休息、活動和基本需要。沒有體重或外貌評分。",
+        "en": "Reflect on rest, movement and basic needs over the past seven days. There are no weight or appearance ratings."
+      },
+      "questions": [
+        {
+          "text": {
+            "zh": "我醒來後覺得有足夠精神。",
+            "en": "I felt rested after waking up."
+          }
+        },
+        {
+          "text": {
+            "zh": "我有按自己的能力做一些舒服的身體活動。",
+            "en": "I moved my body in a way that was comfortable and accessible for me."
+          }
+        },
+        {
+          "text": {
+            "zh": "我留意到口渴、肚餓或需要休息的訊號。",
+            "en": "I noticed when I needed water, food or rest."
+          }
+        },
+        {
+          "text": {
+            "zh": "我在長時間坐着或使用螢幕後有休息。",
+            "en": "I took breaks after sitting or using a screen for a long time."
+          }
+        }
+      ],
+      "action": {
+        "zh": "選一項可做到的補給：喝水、伸展、休息，或與家人商量睡前習慣。",
+        "en": "Choose one manageable recharge: water, stretching, a break or discussing a bedtime routine with family."
+      }
+    },
+    {
+      "id": "stress",
+      "unit": 2,
+      "kind": "check",
+      "title": {
+        "zh": "壓力溫度計",
+        "en": "Stress check-in"
+      },
+      "intro": {
+        "zh": "回想過去7天。這是自編的學習反思，並非經驗證的壓力測驗，不會產生臨床分數。",
+        "en": "Think about the past seven days. This original learning reflection is not a validated stress test and does not produce a clinical score."
+      },
+      "questions": [
+        {
+          "text": {
+            "zh": "我覺得功課或其他要求多得難以應付。",
+            "en": "Schoolwork or other demands felt difficult to manage."
+          }
+        },
+        {
+          "text": {
+            "zh": "擔心的事情令我難以放鬆。",
+            "en": "Worries made it hard to relax."
+          }
+        },
+        {
+          "text": {
+            "zh": "因為緊張，我很難專心做眼前的事。",
+            "en": "Feeling tense made it hard to focus on what I was doing."
+          }
+        },
+        {
+          "text": {
+            "zh": "我需要更多休息或別人的支持。",
+            "en": "I felt I needed more rest or support from someone."
+          }
+        }
+      ],
+      "action": {
+        "zh": "把一件壓力來源拆成一小步；如果壓力持續或影響睡眠、上學或生活，找可信任的成人或專業人士傾談。",
+        "en": "Break one demand into a small step. If stress persists or affects sleep, school or daily life, talk with a trusted adult or a professional."
+      }
+    },
+    {
+      "id": "pause",
+      "unit": 2,
+      "kind": "scenario",
+      "title": {
+        "zh": "暫停與回應實驗室",
+        "en": "Pause-and-respond lab"
+      },
+      "intro": {
+        "zh": "閱讀校園情境，選擇你會嘗試的回應，再看看建議。",
+        "en": "Explore school situations, choose a response and consider the feedback."
+      },
+      "questions": [
+        {
+          "text": {
+            "zh": "明天要交兩份功課，你開始慌張。",
+            "en": "Two assignments are due tomorrow and you feel overwhelmed."
+          },
+          "options": [
+            {
+              "zh": "先選最小的一步，必要時向老師求助。",
+              "en": "Choose a small first step and ask a teacher for help if needed."
+            },
+            {
+              "zh": "不停責怪自己。",
+              "en": "Keep blaming myself."
+            },
+            {
+              "zh": "整晚不休息地趕工。",
+              "en": "Work all night without a break."
+            }
+          ],
+          "helpful": 0,
+          "explanation": {
+            "zh": "先整理優先次序和需要的支援，比責怪自己更有助行動。",
+            "en": "Prioritising and identifying support can make action more manageable."
+          }
+        },
+        {
+          "text": {
+            "zh": "你想在群組立即回覆一句很生氣的話。",
+            "en": "You want to send an angry group-chat reply immediately."
+          },
+          "options": [
+            {
+              "zh": "先發出去再說。",
+              "en": "Send it first."
+            },
+            {
+              "zh": "暫停、離開螢幕一下，再想怎樣表達。",
+              "en": "Pause, step away briefly and consider how to express it."
+            },
+            {
+              "zh": "把對方的私人訊息公開。",
+              "en": "Publish their private messages."
+            }
+          ],
+          "helpful": 1,
+          "explanation": {
+            "zh": "暫停可以給你選擇字句的空間，也保護彼此的私隱。",
+            "en": "Pausing gives you room to choose words and protect privacy."
+          }
+        },
+        {
+          "text": {
+            "zh": "呼吸練習令你感到不舒服。",
+            "en": "A breathing exercise feels uncomfortable."
+          },
+          "options": [
+            {
+              "zh": "一定要忍耐完成。",
+              "en": "Force myself to finish."
+            },
+            {
+              "zh": "停止練習，嘗試望向周圍或找人陪伴。",
+              "en": "Stop, notice my surroundings or ask someone to stay with me."
+            },
+            {
+              "zh": "認定自己做不到任何事。",
+              "en": "Decide I cannot do anything."
+            }
+          ],
+          "helpful": 1,
+          "explanation": {
+            "zh": "策略需要適合你；不舒服時可以停止並換方法。",
+            "en": "A strategy should suit you. You can stop and try something different."
+          }
+        }
+      ],
+      "action": {
+        "zh": "下次回應前，試一次「停一停—留意感受—選擇一句話」。",
+        "en": "Before your next response, try: pause, notice the feeling, choose one sentence."
+      }
+    },
+    {
+      "id": "preferences",
+      "unit": 3,
+      "kind": "preferences",
+      "title": {
+        "zh": "我的偏好探索（MBTI啟發）",
+        "en": "My preference explorer (MBTI-inspired)"
+      },
+      "intro": {
+        "zh": "原創、非官方的偏好活動。每對選擇同樣有價值，情境和年齡會影響偏好；結果不代表能力、精神健康或固定人格。",
+        "en": "An original, unofficial preference activity. Both sides have value, and preferences can vary with context and age. Results do not measure ability, mental health or a fixed personality."
+      },
+      "questions": [
+        {
+          "axis": 0,
+          "text": {
+            "zh": "忙了一天後，你較想怎樣充電？",
+            "en": "After a busy day, how do you prefer to recharge?"
+          },
+          "options": [
+            {
+              "zh": "與人一起活動",
+              "en": "Spend time with others"
+            },
+            {
+              "zh": "安靜獨處一下",
+              "en": "Have quiet time alone"
+            },
+            {
+              "zh": "視乎情況／兩者皆可",
+              "en": "Depends / either"
+            }
+          ]
+        },
+        {
+          "axis": 0,
+          "text": {
+            "zh": "思考一個新問題時，你通常較喜歡⋯",
+            "en": "When considering a new question, you usually prefer…"
+          },
+          "options": [
+            {
+              "zh": "邊談邊整理想法",
+              "en": "Talk it through"
+            },
+            {
+              "zh": "先自己想一想",
+              "en": "Think it through privately"
+            },
+            {
+              "zh": "視乎情況／兩者皆可",
+              "en": "Depends / either"
+            }
+          ]
+        },
+        {
+          "axis": 1,
+          "text": {
+            "zh": "學新技能時，你較想先看⋯",
+            "en": "When learning a skill, you prefer to begin with…"
+          },
+          "options": [
+            {
+              "zh": "具體示範和步驟",
+              "en": "Concrete examples and steps"
+            },
+            {
+              "zh": "整體概念和可能性",
+              "en": "The big picture and possibilities"
+            },
+            {
+              "zh": "視乎情況／兩者皆可",
+              "en": "Depends / either"
+            }
+          ]
+        },
+        {
+          "axis": 1,
+          "text": {
+            "zh": "安排活動時，你首先留意⋯",
+            "en": "When planning an activity, you first notice…"
+          },
+          "options": [
+            {
+              "zh": "現有資料和細節",
+              "en": "Available facts and details"
+            },
+            {
+              "zh": "新的點子和連結",
+              "en": "New ideas and connections"
+            },
+            {
+              "zh": "視乎情況／兩者皆可",
+              "en": "Depends / either"
+            }
+          ]
+        },
+        {
+          "axis": 2,
+          "text": {
+            "zh": "做小組決定時，你較先考慮⋯",
+            "en": "In a group decision, you tend to start with…"
+          },
+          "options": [
+            {
+              "zh": "一致的準則和理由",
+              "en": "Consistent criteria and reasons"
+            },
+            {
+              "zh": "大家重視甚麼和感受如何",
+              "en": "People's values and feelings"
+            },
+            {
+              "zh": "視乎情況／兩者皆可",
+              "en": "Depends / either"
+            }
+          ]
+        },
+        {
+          "axis": 2,
+          "text": {
+            "zh": "朋友問你對計劃的意見，你先想⋯",
+            "en": "When a friend asks about a plan, you first think…"
+          },
+          "options": [
+            {
+              "zh": "怎樣分析可行性",
+              "en": "How to analyse whether it works"
+            },
+            {
+              "zh": "怎樣理解對方的需要",
+              "en": "How to understand their needs"
+            },
+            {
+              "zh": "視乎情況／兩者皆可",
+              "en": "Depends / either"
+            }
+          ]
+        },
+        {
+          "axis": 3,
+          "text": {
+            "zh": "一個自由的下午，你較喜歡⋯",
+            "en": "With a free afternoon, you prefer…"
+          },
+          "options": [
+            {
+              "zh": "先有一個計劃",
+              "en": "Having a plan"
+            },
+            {
+              "zh": "保留即興的空間",
+              "en": "Keeping room for spontaneity"
+            },
+            {
+              "zh": "視乎情況／兩者皆可",
+              "en": "Depends / either"
+            }
+          ]
+        },
+        {
+          "axis": 3,
+          "text": {
+            "zh": "開始專題時，你較想⋯",
+            "en": "At the start of a project, you prefer…"
+          },
+          "options": [
+            {
+              "zh": "先定下步驟和時限",
+              "en": "Set steps and deadlines"
+            },
+            {
+              "zh": "先探索不同方向",
+              "en": "Explore different directions"
+            },
+            {
+              "zh": "視乎情況／兩者皆可",
+              "en": "Depends / either"
+            }
+          ]
+        }
+      ],
+      "action": {
+        "zh": "選一個情境，嘗試與平常不同的方法，再觀察是否有幫助。",
+        "en": "Try a less familiar approach in one situation and notice whether it helps."
+      }
+    },
+    {
+      "id": "strengths",
+      "unit": 3,
+      "kind": "check",
+      "title": {
+        "zh": "優勢行動尋寶",
+        "en": "Strengths in action"
+      },
+      "intro": {
+        "zh": "回想過去7天的具體行動，而不是把自己評成好或不好。",
+        "en": "Look at specific actions from the past seven days rather than rating yourself as good or bad."
+      },
+      "questions": [
+        {
+          "text": {
+            "zh": "我在不明白時願意提問。",
+            "en": "I asked questions when I did not understand."
+          }
+        },
+        {
+          "text": {
+            "zh": "我留意並欣賞別人的努力。",
+            "en": "I noticed and appreciated someone else's effort."
+          }
+        },
+        {
+          "text": {
+            "zh": "我願意嘗試一個新方法。",
+            "en": "I was willing to try a new approach."
+          }
+        },
+        {
+          "text": {
+            "zh": "我在需要幫忙時說出來。",
+            "en": "I spoke up when I needed help."
+          }
+        }
+      ],
+      "action": {
+        "zh": "記下一個最近的具體行動，以及它反映的優勢。",
+        "en": "Record one recent action and the strength it showed."
+      }
+    },
+    {
+      "id": "friendship",
+      "unit": 4,
+      "kind": "check",
+      "title": {
+        "zh": "我的連結與歸屬",
+        "en": "Connection and belonging"
+      },
+      "intro": {
+        "zh": "回顧過去7天。朋友的數目不代表關係的質素；你可以略過任何題目。",
+        "en": "Reflect on the past seven days. The number of friends does not define relationship quality. You may skip any question."
+      },
+      "questions": [
+        {
+          "text": {
+            "zh": "我有機會與讓我安心的人相處。",
+            "en": "I spent time with someone I felt comfortable around."
+          }
+        },
+        {
+          "text": {
+            "zh": "我說話時感到有人願意聆聽。",
+            "en": "I felt someone was willing to listen when I spoke."
+          }
+        },
+        {
+          "text": {
+            "zh": "我能表達自己不喜歡或不願意的事情。",
+            "en": "I could say when I disliked something or did not want to join in."
+          }
+        },
+        {
+          "text": {
+            "zh": "我知道可以向哪位可信任的成人求助。",
+            "en": "I knew a trusted adult I could turn to for help."
+          }
+        }
+      ],
+      "action": {
+        "zh": "想一位讓你安心的人，找一個舒服的方法聯絡；如果受到欺凌，向可信任的成人求助。",
+        "en": "Think of someone you feel comfortable with and a manageable way to connect. If you are being bullied, seek help from a trusted adult."
+      }
+    },
+    {
+      "id": "boundaries",
+      "unit": 4,
+      "kind": "scenario",
+      "title": {
+        "zh": "同理與界線選擇題",
+        "en": "Empathy and boundaries"
+      },
+      "intro": {
+        "zh": "閱讀校園情境，選擇你會嘗試的回應，再看看建議。",
+        "en": "Explore school situations, choose a response and consider the feedback."
+      },
+      "questions": [
+        {
+          "text": {
+            "zh": "朋友不想你分享他的照片。",
+            "en": "A friend does not want you to share their photo."
+          },
+          "options": [
+            {
+              "zh": "尊重他的選擇，不分享。",
+              "en": "Respect their choice and do not share."
+            },
+            {
+              "zh": "只分享給少數人。",
+              "en": "Share it with a few people."
+            },
+            {
+              "zh": "說他太敏感。",
+              "en": "Say they are too sensitive."
+            }
+          ],
+          "helpful": 0,
+          "explanation": {
+            "zh": "尊重別人的同意，是建立信任的一部分。",
+            "en": "Respecting consent is part of building trust."
+          }
+        },
+        {
+          "text": {
+            "zh": "同學說今天很難受，你可以⋯",
+            "en": "A classmate says today has been difficult. You could…"
+          },
+          "options": [
+            {
+              "zh": "立即說『不要想太多』。",
+              "en": "Immediately say 'Don't overthink it.'"
+            },
+            {
+              "zh": "問他想有人聽，還是一起想方法。",
+              "en": "Ask whether they want listening or help thinking of options."
+            },
+            {
+              "zh": "與他比較誰更慘。",
+              "en": "Compare whose day was worse."
+            }
+          ],
+          "helpful": 1,
+          "explanation": {
+            "zh": "先了解需要，讓對方有選擇。",
+            "en": "Understanding their needs first gives them a choice."
+          }
+        },
+        {
+          "text": {
+            "zh": "有人叫你保守一個涉及人身安全的秘密。",
+            "en": "Someone asks you to keep a secret involving someone's safety."
+          },
+          "options": [
+            {
+              "zh": "答應永遠不說。",
+              "en": "Promise never to tell."
+            },
+            {
+              "zh": "只在網上發文。",
+              "en": "Only post online."
+            },
+            {
+              "zh": "找可信任的成人協助。",
+              "en": "Ask a trusted adult for help."
+            }
+          ],
+          "helpful": 2,
+          "explanation": {
+            "zh": "安全需要成人支援；尋求協助不是背叛。",
+            "en": "Safety concerns need adult support. Seeking help is not a betrayal."
+          }
+        }
+      ],
+      "action": {
+        "zh": "練習一句界線表達：「我不太舒服，我想⋯」。",
+        "en": "Practise a boundary: 'I feel uncomfortable; I would like…'."
+      }
+    },
+    {
+      "id": "team",
+      "unit": 5,
+      "kind": "check",
+      "title": {
+        "zh": "我的合作習慣",
+        "en": "My teamwork habits"
+      },
+      "intro": {
+        "zh": "回想過去7天的小組、家庭或同儕活動。",
+        "en": "Think about group, family or peer activities over the past seven days."
+      },
+      "questions": [
+        {
+          "text": {
+            "zh": "我有問清楚大家的分工。",
+            "en": "I checked who was doing what."
+          }
+        },
+        {
+          "text": {
+            "zh": "我有給別人說話的空間。",
+            "en": "I gave others room to speak."
+          }
+        },
+        {
+          "text": {
+            "zh": "我遇到困難時及早通知隊友。",
+            "en": "I let teammates know early when I had difficulty."
+          }
+        },
+        {
+          "text": {
+            "zh": "我有聽取與我不同的意見。",
+            "en": "I listened to ideas different from my own."
+          }
+        }
+      ],
+      "action": {
+        "zh": "下次合作先約定一個小目標和每人的角色。",
+        "en": "Agree on one small shared goal and each person's role next time."
+      }
+    },
+    {
+      "id": "conflict",
+      "unit": 5,
+      "kind": "scenario",
+      "title": {
+        "zh": "衝突解難挑戰",
+        "en": "Conflict-solving challenge"
+      },
+      "intro": {
+        "zh": "閱讀校園情境，選擇你會嘗試的回應，再看看建議。",
+        "en": "Explore school situations, choose a response and consider the feedback."
+      },
+      "questions": [
+        {
+          "text": {
+            "zh": "兩個組員都想做簡報。",
+            "en": "Two group members both want to present."
+          },
+          "options": [
+            {
+              "zh": "讓最吵的人決定。",
+              "en": "Let the loudest person decide."
+            },
+            {
+              "zh": "問各人的原因，再商量分段或輪流。",
+              "en": "Ask about their reasons and discuss sharing or taking turns."
+            },
+            {
+              "zh": "取消整個工作。",
+              "en": "Cancel the task."
+            }
+          ],
+          "helpful": 1,
+          "explanation": {
+            "zh": "先了解需要，再找能兼顧各人的方案。",
+            "en": "Understand needs before looking for a workable shared option."
+          }
+        },
+        {
+          "text": {
+            "zh": "隊友沒有如期完成，你還不知道原因。",
+            "en": "A teammate missed a deadline and you do not know why."
+          },
+          "options": [
+            {
+              "zh": "私下問遇到甚麼困難，再調整計劃。",
+              "en": "Ask privately what happened and adjust the plan."
+            },
+            {
+              "zh": "在群組公開責罵。",
+              "en": "Scold them publicly in the group."
+            },
+            {
+              "zh": "替他做所有工作但不討論。",
+              "en": "Do everything for them without discussing it."
+            }
+          ],
+          "helpful": 0,
+          "explanation": {
+            "zh": "了解原因和重新分工，比猜測動機更有幫助。",
+            "en": "Understanding the problem and revising roles is more helpful than guessing motives."
+          }
+        },
+        {
+          "text": {
+            "zh": "你們試過溝通，但有人繼續威嚇你。",
+            "en": "You tried talking, but someone keeps threatening you."
+          },
+          "options": [
+            {
+              "zh": "一個人忍耐。",
+              "en": "Handle it alone."
+            },
+            {
+              "zh": "以威嚇回應。",
+              "en": "Threaten them back."
+            },
+            {
+              "zh": "離開不安全情況並向成人求助。",
+              "en": "Leave the unsafe situation and seek adult help."
+            }
+          ],
+          "helpful": 2,
+          "explanation": {
+            "zh": "威嚇並非單靠合作技巧就要自己解決的事。",
+            "en": "You do not have to solve threats alone through teamwork skills."
+          }
+        }
+      ],
+      "action": {
+        "zh": "面對分歧，先說共同目標，再提出一個可行選項。",
+        "en": "When views differ, name the shared goal and suggest one workable option."
+      }
+    },
+    {
+      "id": "goals",
+      "unit": 6,
+      "kind": "check",
+      "title": {
+        "zh": "小目標準備度",
+        "en": "Small-goal reflection"
+      },
+      "intro": {
+        "zh": "回顧過去7天如何安排目標與休息。",
+        "en": "Reflect on how you approached goals and rest over the past seven days."
+      },
+      "questions": [
+        {
+          "text": {
+            "zh": "我把一件大事拆成較小步驟。",
+            "en": "I broke a large task into smaller steps."
+          }
+        },
+        {
+          "text": {
+            "zh": "我的計劃有包括休息。",
+            "en": "My plan included rest."
+          }
+        },
+        {
+          "text": {
+            "zh": "我有按實際情況調整目標。",
+            "en": "I adjusted a goal to fit the situation."
+          }
+        },
+        {
+          "text": {
+            "zh": "我知道遇到困難時可以找誰幫忙。",
+            "en": "I knew who could help when I got stuck."
+          }
+        }
+      ],
+      "action": {
+        "zh": "定一個今天可試的小步驟，再定一個檢查進展的時間。",
+        "en": "Choose a small step to try today and a time to review how it went."
+      }
+    },
+    {
+      "id": "setbacks",
+      "unit": 6,
+      "kind": "scenario",
+      "title": {
+        "zh": "挫折後的下一步",
+        "en": "The next step after a setback"
+      },
+      "intro": {
+        "zh": "閱讀校園情境，選擇你會嘗試的回應，再看看建議。",
+        "en": "Explore school situations, choose a response and consider the feedback."
+      },
+      "questions": [
+        {
+          "text": {
+            "zh": "你溫習了，但測驗成績不如預期。",
+            "en": "You studied, but the test result was disappointing."
+          },
+          "options": [
+            {
+              "zh": "判定自己永遠學不會。",
+              "en": "Decide I can never learn it."
+            },
+            {
+              "zh": "檢視一類錯誤，向老師問下一步。",
+              "en": "Review one kind of mistake and ask a teacher about a next step."
+            },
+            {
+              "zh": "停止所有休息。",
+              "en": "Stop taking breaks."
+            }
+          ],
+          "helpful": 1,
+          "explanation": {
+            "zh": "一個結果不代表全部能力；具體回饋能幫助修訂方法。",
+            "en": "One result does not define all your abilities. Specific feedback can guide an adjustment."
+          }
+        },
+        {
+          "text": {
+            "zh": "你的計劃太多，沒有足夠時間休息。",
+            "en": "Your plan leaves too little time to rest."
+          },
+          "options": [
+            {
+              "zh": "縮小目標並保留休息。",
+              "en": "Reduce the goal and keep time to rest."
+            },
+            {
+              "zh": "認為休息是失敗。",
+              "en": "Treat rest as failure."
+            },
+            {
+              "zh": "每天再加工作。",
+              "en": "Add more work every day."
+            }
+          ],
+          "helpful": 0,
+          "explanation": {
+            "zh": "有彈性的目標和休息能讓計劃更可行。",
+            "en": "Flexible goals and rest make a plan more manageable."
+          }
+        },
+        {
+          "text": {
+            "zh": "嘗試幾次後仍感到困難。",
+            "en": "After several attempts, it still feels difficult."
+          },
+          "options": [
+            {
+              "zh": "隱藏困難。",
+              "en": "Hide the difficulty."
+            },
+            {
+              "zh": "一再重複完全相同的方法。",
+              "en": "Repeat exactly the same approach."
+            },
+            {
+              "zh": "找支援，或試另一條路。",
+              "en": "Seek support or try a different approach."
+            }
+          ],
+          "helpful": 2,
+          "explanation": {
+            "zh": "韌性可以包括求助、休息和改變方法。",
+            "en": "Resilience can include help, rest and a change of approach."
+          }
+        }
+      ],
+      "action": {
+        "zh": "把「我做不到」改寫成一個可問的問題，例如「我下一步需要甚麼支援？」",
+        "en": "Turn 'I cannot do it' into a question, such as 'What support do I need next?'"
+      }
+    },
+    {
+      "id": "balance",
+      "unit": 7,
+      "kind": "check",
+      "title": {
+        "zh": "生活平衡回顧",
+        "en": "Life balance review"
+      },
+      "intro": {
+        "zh": "看看過去7天的身體照顧、心情和社交空間。",
+        "en": "Look at physical care, emotional space and social connection over the past seven days."
+      },
+      "questions": [
+        {
+          "text": {
+            "zh": "我有為休息和睡前放鬆留時間。",
+            "en": "I made time for rest and winding down."
+          }
+        },
+        {
+          "text": {
+            "zh": "我有做自己喜歡的活動。",
+            "en": "I did something I enjoyed."
+          }
+        },
+        {
+          "text": {
+            "zh": "我有按需要安排獨處或與人相處。",
+            "en": "I made space for time alone or with others according to my needs."
+          }
+        },
+        {
+          "text": {
+            "zh": "我留意到需要支援時有採取一步行動。",
+            "en": "I took a step towards support when I noticed I needed it."
+          }
+        }
+      ],
+      "action": {
+        "zh": "選一項想保留的習慣，和一項想小小調整的習慣。",
+        "en": "Choose one habit to keep and one to adjust a little."
+      }
+    },
+    {
+      "id": "review",
+      "unit": 7,
+      "kind": "scenario",
+      "title": {
+        "zh": "我的成長工具箱",
+        "en": "My growth toolkit"
+      },
+      "intro": {
+        "zh": "閱讀校園情境，選擇你會嘗試的回應，再看看建議。",
+        "en": "Explore school situations, choose a response and consider the feedback."
+      },
+      "questions": [
+        {
+          "text": {
+            "zh": "以前有效的方法最近不太適合。",
+            "en": "A strategy that used to help no longer feels useful."
+          },
+          "options": [
+            {
+              "zh": "觀察原因，再調整或換方法。",
+              "en": "Notice why and adapt or try another strategy."
+            },
+            {
+              "zh": "責怪自己。",
+              "en": "Blame myself."
+            },
+            {
+              "zh": "認為所有方法都沒用。",
+              "en": "Decide all strategies are useless."
+            }
+          ],
+          "helpful": 0,
+          "explanation": {
+            "zh": "需要會改變，你的工具箱也可以更新。",
+            "en": "Needs change, and your toolkit can change too."
+          }
+        },
+        {
+          "text": {
+            "zh": "你漏做了一天的成長任務。",
+            "en": "You missed a day of growth activities."
+          },
+          "options": [
+            {
+              "zh": "整個計劃已經失敗。",
+              "en": "The whole plan has failed."
+            },
+            {
+              "zh": "在合適時間重新開始。",
+              "en": "Start again at a suitable time."
+            },
+            {
+              "zh": "用不休息來懲罰自己。",
+              "en": "Punish myself by skipping rest."
+            }
+          ],
+          "helpful": 1,
+          "explanation": {
+            "zh": "重新開始也是一種可練習的能力。",
+            "en": "Starting again is a skill you can practise."
+          }
+        },
+        {
+          "text": {
+            "zh": "回顧時，甚麼記錄最能幫你看見改變？",
+            "en": "Which record helps you notice change most clearly?"
+          },
+          "options": [
+            {
+              "zh": "與全班排名比較。",
+              "en": "Compare my class ranking."
+            },
+            {
+              "zh": "只看一個人格標籤。",
+              "en": "Look only at a personality label."
+            },
+            {
+              "zh": "記下一次具體行動和我學到甚麼。",
+              "en": "Record a specific action and what I learned."
+            }
+          ],
+          "helpful": 2,
+          "explanation": {
+            "zh": "具體行動能幫你找出哪些策略適合自己。",
+            "en": "Specific actions help you see which strategies suit you."
+          }
+        }
+      ],
+      "action": {
+        "zh": "完成一句：「下次遇到困難時，我會先嘗試⋯，需要時找⋯。」",
+        "en": "Complete: 'Next time I face a challenge, I will first try… and seek support from… if needed.'"
+      }
+    }
+  ]
+}

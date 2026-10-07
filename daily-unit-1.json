@@ -1,0 +1,5229 @@
+{
+  "unit": 1,
+  "lessons": [
+    {
+      "day": 1,
+      "unit": 1,
+      "title": {
+        "zh": "感受偵探：身體先說話",
+        "en": "Feeling detective: the body speaks first"
+      },
+      "story": {
+        "zh": "小朗在課堂回答錯了。幾位同學轉頭望他，他的臉發熱，手握緊了筆。小朗心想：「他們一定覺得我很笨。」午息時，同桌說剛才只是想聽清楚答案。原來，小朗看見的是同學轉頭；「他們取笑我」卻是自己的猜想。他可以感到尷尬，同時還未知道別人在想甚麼。",
+        "en": "Siu Long gives an incorrect answer in class. Several classmates turn towards him; his face feels hot and his grip tightens around his pen. “They must think I am stupid,” he thinks. At lunch, his neighbour says she was trying to hear the answer. What Siu Long saw was people turning. Their supposed judgement was his interpretation. His embarrassment is real, even though he does not yet know what others were thinking."
+      },
+      "concept": {
+        "zh": "身體訊號是線索，不是診斷。同一個心跳加速，可以伴隨緊張、興奮或其他感受。分開「我觀察到」「我猜想」「我感到」，能為自己留一點空間。",
+        "en": "Body signals are clues, not diagnoses. A fast heartbeat can accompany nervousness, excitement or other feelings. Separating what I observed, what I guessed and what I felt creates room for another explanation."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句是故事中可直接觀察的事情？",
+            "en": "Which statement describes something directly observed?"
+          },
+          "options": [
+            {
+              "zh": "同學轉頭望他",
+              "en": "Classmates turned towards him"
+            },
+            {
+              "zh": "所有人都覺得他很笨",
+              "en": "Everyone thought he was stupid"
+            },
+            {
+              "zh": "他永遠不應再回答",
+              "en": "He should never answer again"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "對，這是可描述的動作；動機仍未知道。",
+              "en": "Yes: this describes an action. Their motive remains unknown."
+            },
+            {
+              "zh": "這是猜想，不是已知事實。可以先向可信的人確認。",
+              "en": "That is an interpretation, not a known fact. A trusted person may help check it."
+            },
+            {
+              "zh": "這是對未來的結論，一次答錯未能證明它。",
+              "en": "That is a conclusion about the future; one mistake does not establish it."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "替偵探整理一個可用的觀察次序。",
+            "en": "Arrange one useful observation sequence."
+          },
+          "items": [
+            {
+              "zh": "注意臉熱或手緊等訊號",
+              "en": "Notice signals such as warm cheeks or tense hands"
+            },
+            {
+              "zh": "試找一兩個感受詞",
+              "en": "Try one or two feeling words"
+            },
+            {
+              "zh": "確認需要，選擇下一步",
+              "en": "Check what is needed and choose a next step"
+            }
+          ],
+          "explanation": {
+            "zh": "先觀察，再命名，最後選擇回應。這不是唯一順序，也不用強迫自己立刻找到答案。",
+            "en": "Observe, name, then choose a response. It is not the only possible order, and you do not need an immediate answer."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "今天我想先練習留意甚麼？",
+          "en": "What would I like to practise noticing first?"
+        },
+        "options": [
+          {
+            "zh": "身體給我的線索",
+            "en": "Clues from my body"
+          },
+          {
+            "zh": "我在心中補上的猜想",
+            "en": "Interpretations I add in my mind"
+          },
+          {
+            "zh": "同時出現的不同感受",
+            "en": "Different feelings appearing together"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選一個普通、舒服的時刻停十秒。",
+          "en": "Pause for ten seconds in an ordinary, comfortable moment."
+        },
+        {
+          "zh": "默默說：我注意到＿＿，可能感到＿＿。",
+          "en": "Silently say: I notice __; I might be feeling __."
+        },
+        {
+          "zh": "不想記錄也可以；只做一次觀察就足夠。",
+          "en": "Recording is optional; one observation is enough."
+        }
+      ],
+      "home": {
+        "zh": "有沒有一件事，你起初的猜想後來改變了？不用分享私人事件。",
+        "en": "Has an initial interpretation ever changed? You do not need to share a private incident."
+      }
+    },
+    {
+      "day": 2,
+      "unit": 1,
+      "title": {
+        "zh": "情緒調色盤：可以不只一種",
+        "en": "An emotional palette: more than one feeling"
+      },
+      "story": {
+        "zh": "晴晴獲選參加校際表演，很期待和朋友一起練習，卻擔心忘記動作。朋友說：「被選中應該開心，怎會害怕？」晴晴開始懷疑自己。糯米把黃色和藍色放在同一張畫紙：一幅畫可以有很多顏色，一件好事也可以帶來複雜感受。",
+        "en": "Ching is selected for an interschool performance. She looks forward to rehearsing with friends but worries about forgetting the moves. A friend says, “You should be happy, not scared.” Ching starts doubting herself. Mochi places yellow and blue on the same sheet: a picture can hold many colours, and a good event can bring mixed feelings."
+      },
+      "concept": {
+        "zh": "感受不是單選題。「我既期待，也擔心」比「我不應該害怕」更準確。接納一種感受，不代表一定跟着它行動。",
+        "en": "Feelings are not a single-choice test. “I am excited and worried” can be more accurate than “I should not feel scared.” Recognising a feeling does not mean having to act on it."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句最容得下晴晴的兩種感受？",
+            "en": "Which response makes room for both feelings?"
+          },
+          "options": [
+            {
+              "zh": "有得表演就不要再擔心",
+              "en": "You got a place, so stop worrying"
+            },
+            {
+              "zh": "你既期待又怕忘記，我們可以一起練習",
+              "en": "You are excited and afraid of forgetting; we can practise together"
+            },
+            {
+              "zh": "你害怕即是你不適合表演",
+              "en": "Being scared means performing is not for you"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "好意的鼓勵也可能令人覺得不能說真話。試先承認她的擔心。",
+              "en": "Well-meant encouragement can make honesty harder. Try acknowledging her worry first."
+            },
+            {
+              "zh": "這句既承認感受，也提出可選的支援，沒有替她下定論。",
+              "en": "This recognises her feelings and offers optional support without defining her."
+            },
+            {
+              "zh": "一刻的感受不能判定一個人的能力或適合甚麼。",
+              "en": "One moment of feeling cannot determine ability or suitability."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "幫晴晴準備一句更完整的自我描述。",
+            "en": "Build a fuller self-description for Ching."
+          },
+          "items": [
+            {
+              "zh": "說出事件：我獲選表演",
+              "en": "Name the event: I was selected to perform"
+            },
+            {
+              "zh": "容納感受：我期待，也有點怕",
+              "en": "Include the feelings: I am excited and a little afraid"
+            },
+            {
+              "zh": "提出需要：我想先熟習開場",
+              "en": "Identify a need: I want to rehearse the opening"
+            }
+          ],
+          "explanation": {
+            "zh": "事件、感受、需要，能把模糊的「很亂」變成可理解的線索，不必消除所有擔心才開始。",
+            "en": "Event, feelings and needs turn a vague “mess” into understandable clues. She need not remove every worry before beginning."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "哪一句今天較貼近我想學的事？",
+          "en": "Which idea would I like to explore today?"
+        },
+        "options": [
+          {
+            "zh": "我可以有混合感受",
+            "en": "I can have mixed feelings"
+          },
+          {
+            "zh": "我可以慢慢找更準確的詞",
+            "en": "I can take time to find more accurate words"
+          },
+          {
+            "zh": "我可以不急着改變感受",
+            "en": "I do not have to change a feeling immediately"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "想一件普通的近期事件，不用選最困難的。",
+          "en": "Choose an ordinary recent event, not your hardest experience."
+        },
+        {
+          "zh": "用「既＿＿，也＿＿」描述兩種可能感受。",
+          "en": "Use “both __ and __” for two possible feelings."
+        },
+        {
+          "zh": "選一個小需要，例如資訊、休息或陪伴。",
+          "en": "Identify one small need, such as information, rest or company."
+        }
+      ],
+      "home": {
+        "zh": "我們能否先聆聽兩種感受，而不立即說「不要想太多」？",
+        "en": "Could we listen to two feelings before saying “do not overthink”?"
+      }
+    },
+    {
+      "day": 3,
+      "unit": 1,
+      "title": {
+        "zh": "解開心中旁白",
+        "en": "Untangle your inner narrator"
+      },
+      "story": {
+        "zh": "小悠傳了訊息給朋友，過了半小時還未收到回覆。她心裏出現一句旁白：「一定是我很煩。」糯米把這句放進雲朵卡，再把「半小時未回覆」放進相機卡。朋友可能正在吃飯、手機沒電，也可能需要空間。小悠的失落值得被聽見，但猜想不需要立即變成結論。",
+        "en": "Yau messages a friend and receives no reply for half an hour. Her inner narrator says, “I must be annoying.” Mochi puts that sentence on a cloud card and “No reply for half an hour” on a camera card. The friend might be eating, have a flat battery or need space. Yau’s disappointment deserves attention, but an interpretation need not become a conclusion."
+      },
+      "concept": {
+        "zh": "把事件、解釋和感受分開，不是說感受不真實，而是避免把未確認的原因當成事實。可以保留「我還不知道」，再選擇是否需要確認。",
+        "en": "Separating an event, an explanation and a feeling does not make the feeling less real. It prevents an unverified cause being treated as fact. “I do not know yet” can remain an option while you decide whether to check."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句能同時承認感受和不確定性？",
+            "en": "Which statement recognises both feeling and uncertainty?"
+          },
+          "options": [
+            {
+              "zh": "我很失落，但還不知道朋友為何未回覆",
+              "en": "I feel disappointed, but do not yet know why my friend has not replied"
+            },
+            {
+              "zh": "他不回覆就證明我不值得被關心",
+              "en": "No reply proves I do not deserve care"
+            },
+            {
+              "zh": "我不能失落，因為可能只是手機沒電",
+              "en": "I must not feel disappointed because the phone might be flat"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "感受可以存在，原因仍可待確認。這為其他解釋留了空間。",
+              "en": "The feeling can exist while the cause remains uncertain. This leaves room for other explanations."
+            },
+            {
+              "zh": "一次回覆情況不能決定你的價值，也未能證明朋友的想法。",
+              "en": "One reply situation cannot determine your worth or establish your friend’s thoughts."
+            },
+            {
+              "zh": "知道另一個可能原因，不需要取消原本的感受。",
+              "en": "Considering another possible cause does not require cancelling the feeling."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把三句話放回合適的卡片。",
+            "en": "Match each sentence to its kind of card."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "半小時沒有收到回覆",
+                "en": "No reply for half an hour"
+              },
+              "right": {
+                "zh": "相機卡：可觀察的事件",
+                "en": "Camera card: observable event"
+              }
+            },
+            {
+              "left": {
+                "zh": "他一定覺得我很煩",
+                "en": "He must find me annoying"
+              },
+              "right": {
+                "zh": "雲朵卡：未確認的解釋",
+                "en": "Cloud card: unverified explanation"
+              }
+            },
+            {
+              "left": {
+                "zh": "我感到失落",
+                "en": "I feel disappointed"
+              },
+              "right": {
+                "zh": "心情卡：個人的感受",
+                "en": "Feeling card: personal feeling"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "相機卡記錄發生甚麼，雲朵卡是我們補上的意思，心情卡則描述內在感受。三者有關，但不是同一回事。",
+            "en": "The camera records what happened, the cloud represents meaning we added, and the feeling card describes an inner experience. They are related but different."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我希望下次留意哪一種旁白？",
+          "en": "Which kind of inner narration would I like to notice?"
+        },
+        "options": [
+          {
+            "zh": "把「可能」變成「一定」的時候",
+            "en": "When I turn “possibly” into “definitely”"
+          },
+          {
+            "zh": "用一件事否定整個自己的時候",
+            "en": "When I use one event to dismiss my whole self"
+          },
+          {
+            "zh": "忘記還有其他解釋的時候",
+            "en": "When I forget there may be other explanations"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用故事或一件普通小事練習，不用選最傷心的事。",
+          "en": "Use the story or an ordinary small event, not your most upsetting experience."
+        },
+        {
+          "zh": "分別說一句：發生了＿＿；我猜＿＿；我感到＿＿。",
+          "en": "Say separately: __ happened; I guessed __; I felt __."
+        },
+        {
+          "zh": "加上一句「我還不知道＿＿」，容許答案稍後才出現。",
+          "en": "Add “I do not yet know __,” allowing an answer to arrive later."
+        }
+      ],
+      "home": {
+        "zh": "我們可否各想一個不同解釋，而不否定對方的感受？",
+        "en": "Could we think of another explanation without dismissing each other’s feelings?"
+      }
+    },
+    {
+      "day": 4,
+      "unit": 1,
+      "title": {
+        "zh": "情緒放大鏡：找更貼近的詞",
+        "en": "The feeling magnifier: finding a closer word"
+      },
+      "story": {
+        "zh": "琪說今天「很差」。糯米沒有立即叫她開心一點，而是問：「是有點煩、很失望，還是擔心？」原來琪忘了帶練習簿，感到尷尬；小息又沒時間完成想看的漫畫，覺得可惜。找到較貼近的詞後，她發現兩件事需要不同回應：一件要處理，一件只想有人聽她說。",
+        "en": "Kei describes her day as “bad.” Rather than asking her to cheer up, Mochi offers words: annoyed, disappointed or worried? Kei forgot an exercise book and felt embarrassed; she also missed a chance to finish a comic during break and felt disappointed. More precise words help her notice different needs: one situation requires a practical response, while the other might simply need a listener."
+      },
+      "concept": {
+        "zh": "情緒詞可以像放大鏡，讓模糊感受變清楚。相近的詞不一定有固定強弱次序；你可以用最貼近自己意思的字，也可以說「還未找到合適的詞」。",
+        "en": "Feeling words can work like a magnifier. Similar words do not always have a fixed intensity order; choose words that fit your meaning, or say that you have not found one yet."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "琪說「很差」時，哪句邀請較能幫她探索？",
+            "en": "When Kei says “bad,” which invitation supports exploration?"
+          },
+          "options": [
+            {
+              "zh": "你不應該為這些小事有感受",
+              "en": "You should not feel anything about little things"
+            },
+            {
+              "zh": "如果願意，有沒有一個詞更接近剛才的感覺？",
+              "en": "If you want, is there a word closer to what that felt like?"
+            },
+            {
+              "zh": "你一定是嫉妒，讓我替你決定",
+              "en": "You are definitely jealous; let me decide"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "事件看來小，不代表感受不重要。先聆聽而不評大小。",
+              "en": "An event seeming small does not make its feeling unimportant. Listen without ranking it."
+            },
+            {
+              "zh": "這讓她保留選擇權，也容許暫時不知道。",
+              "en": "This leaves her in charge and allows uncertainty."
+            },
+            {
+              "zh": "別人可以提供詞語，但當事人才較了解自己的意思。",
+              "en": "Others can offer vocabulary, but the person is better placed to explain their meaning."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把說話配到它正在幫忙做的事。",
+            "en": "Match each sentence to the kind of help it offers."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "是尷尬、可惜，還是另一種感覺？",
+                "en": "Is it embarrassment, disappointment or something else?"
+              },
+              "right": {
+                "zh": "提供詞語選擇",
+                "en": "Offer possible words"
+              }
+            },
+            {
+              "left": {
+                "zh": "你想我聽，還是幫忙想辦法？",
+                "en": "Would listening or thinking of options help?"
+              },
+              "right": {
+                "zh": "確認需要的支持",
+                "en": "Check what support is wanted"
+              }
+            },
+            {
+              "left": {
+                "zh": "還未知道也可以，我們慢慢來",
+                "en": "It is okay not to know yet; take your time"
+              },
+              "right": {
+                "zh": "容許不確定",
+                "en": "Make room for uncertainty"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "探索可以慢慢來，沒有必須選中的情緒詞，也不用向人解釋所有私人事情。",
+            "en": "Exploration can be gradual. There is no compulsory word to select and no need to explain every private event."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "哪個用詞方法我想試？",
+          "en": "Which way of using words would I like to try?"
+        },
+        "options": [
+          {
+            "zh": "把「不好」分成較具體的感受",
+            "en": "Make “bad” more specific"
+          },
+          {
+            "zh": "同時保留兩個可能的詞",
+            "en": "Keep two possible words"
+          },
+          {
+            "zh": "先說「還不知道」",
+            "en": "Begin with “I do not know yet”"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選故事中的琪，或一個普通的生活片段。",
+          "en": "Use Kei’s story or an ordinary moment."
+        },
+        {
+          "zh": "列兩個可能的詞，看看有甚麼不同。",
+          "en": "Name two possible words and notice how they differ."
+        },
+        {
+          "zh": "不需要選出完美詞語；留下一個疑問也可以。",
+          "en": "No perfect word is required; leaving a question is fine."
+        }
+      ],
+      "home": {
+        "zh": "如果不用立即開心起來，你想別人如何聆聽？",
+        "en": "If you did not have to cheer up immediately, how would you like someone to listen?"
+      }
+    },
+    {
+      "day": 5,
+      "unit": 1,
+      "title": {
+        "zh": "感受背後，我在乎甚麼？",
+        "en": "What matters behind a feeling?"
+      },
+      "story": {
+        "zh": "俊的朋友改了週末見面安排，他很生氣，第一個念頭是要求朋友不能改時間。陽陽問：「你最在乎的是原定時間，還是能有一段一起相處的時間？」俊發現自己失望，是因為很期待這次見面。他仍希望朋友提早通知，但也開始想到其他方法：另約短聚、改期，或先安排自己的週末。",
+        "en": "Chun’s friend changes their weekend plan. Angry, Chun first wants to demand that the time stay unchanged. Sunny asks whether the original time matters most or whether Chun is looking forward to time together. Chun realises he had anticipated the meeting. He still wants earlier notice, but can consider other approaches: a shorter meeting, another date or making his own weekend plan."
+      },
+      "concept": {
+        "zh": "感受有時提示我們重視甚麼，但不會自動告訴我們唯一做法。需要陪伴，可以有不同安排；尊重自己的需要，也要尊重別人的選擇和限制。",
+        "en": "A feeling can offer clues about what matters, but does not dictate a single action. A wish for connection can have different arrangements. Respect your own needs alongside other people’s choices and constraints."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句把「需要」和「唯一方法」分得較清楚？",
+            "en": "Which statement separates a need from one particular method?"
+          },
+          "options": [
+            {
+              "zh": "只有照我的時間見面，才算朋友",
+              "en": "We are friends only if we meet at my chosen time"
+            },
+            {
+              "zh": "我期待一起相處，想看看有沒有另一個可行安排",
+              "en": "I was looking forward to time together; could we find another workable arrangement?"
+            },
+            {
+              "zh": "我不可以想見朋友，因為他有自己的事",
+              "en": "I must not want company because my friend has other things to do"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這把一個時間安排變成友誼的唯一證明，減少了商量空間。",
+              "en": "This makes one schedule the only proof of friendship and narrows room to negotiate."
+            },
+            {
+              "zh": "這說明在乎甚麼，又保留不同安排的可能。",
+              "en": "This explains what matters while leaving room for different arrangements."
+            },
+            {
+              "zh": "別人的限制不會令你的需要消失；兩者可以同時被尊重。",
+              "en": "Another person’s constraints do not erase your need; both can be respected."
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "朋友這週真的沒有空。俊可以怎樣照顧需要和界線？",
+            "en": "The friend genuinely has no time this week. How could Chun care for his need and respect boundaries?"
+          },
+          "options": [
+            {
+              "zh": "問是否願意另約一天，這週先做自己的安排",
+              "en": "Ask about another day and make his own plans this week"
+            },
+            {
+              "zh": "連續傳訊息，直到對方答應",
+              "en": "Message repeatedly until the friend agrees"
+            },
+            {
+              "zh": "否定所有朋友，以後都不相處",
+              "en": "Dismiss all friendships and never meet anyone again"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這容許失望存在，也不把所有陪伴需要放在一個人當下必須做到的事上。",
+              "en": "This allows disappointment without making one person responsible for meeting every need immediately."
+            },
+            {
+              "zh": "施壓可能令對方更難表達真實限制，也可能傷害關係。",
+              "en": "Pressure may make honest limits harder to express and strain the relationship."
+            },
+            {
+              "zh": "一次安排落空未能代表所有友誼；可以先處理這次的感受和選擇。",
+              "en": "One cancelled plan does not represent every friendship. Address this feeling and these choices first."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想多留意哪種需要？",
+          "en": "Which need would I like to notice more?"
+        },
+        "options": [
+          {
+            "zh": "相處和被聆聽",
+            "en": "Connection and being heard"
+          },
+          {
+            "zh": "清楚資訊和可預期的安排",
+            "en": "Clear information and predictable arrangements"
+          },
+          {
+            "zh": "有自己的選擇和空間",
+            "en": "Choice and personal space"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用故事人物練習：「我感到＿＿，因為我在乎＿＿」。",
+          "en": "Use the character to practise: “I feel __ because __ matters to me.”"
+        },
+        {
+          "zh": "為同一需要想兩個不同方法。",
+          "en": "Think of two different ways to respond to the same need."
+        },
+        {
+          "zh": "看看每個方法是否也尊重他人的界線。",
+          "en": "Check whether each approach respects other people’s boundaries."
+        }
+      ],
+      "home": {
+        "zh": "同一個需要，有沒有不只一種照顧方法？",
+        "en": "Could the same need be supported in more than one way?"
+      }
+    },
+    {
+      "day": 6,
+      "unit": 1,
+      "title": {
+        "zh": "笑容背後，先別猜",
+        "en": "A smile is not the whole story"
+      },
+      "story": {
+        "zh": "午膳時，嘉欣一邊笑一邊說：「今次演講真係好刺激。」阿朗以為她很享受，立刻提議她代表小組再講一次。嘉欣卻沉默了。糯米在故事旁舉起一張問號卡：笑容可能是開心，也可能是緊張、禮貌，或幾種感受一起出現。阿朗改問：「你想再講，還是想換人？不用解釋也可以。」嘉欣選擇讓另一位同學接力，自己幫忙翻頁。大家沒有替她下結論，仍然完成了合作。",
+        "en": "At lunch, Ka Yan laughs and says the presentation was intense. Long assumes she enjoyed it and immediately suggests that she present again for the group. She becomes quiet. Mochi holds up a question-mark card: a smile could show enjoyment, nervousness, politeness or several feelings together. Long tries a different question: “Would you like another turn, or shall someone else speak? You do not have to explain.” Ka Yan chooses to turn the slides while a classmate presents. The group keeps working without deciding what she must feel."
+      },
+      "concept": {
+        "zh": "表情和動作是線索，不是讀心工具。可以溫和詢問，但對方有權不說；沒有分享不代表不信任你。",
+        "en": "Expressions and actions are clues, not mind-reading tools. Ask gently and allow privacy; not sharing does not mean someone distrusts you."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "阿朗下一句怎樣說較能留出選擇？",
+            "en": "Which response leaves room for choice?"
+          },
+          "options": [
+            {
+              "zh": "你笑即係你鍾意，再講啦！",
+              "en": "You smiled, so you loved it. Go again!"
+            },
+            {
+              "zh": "你想再試、換角色，還是先休息？",
+              "en": "Another turn, a different role, or a break?"
+            },
+            {
+              "zh": "你不說就是不合作。",
+              "en": "Not explaining means you are uncooperative."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "同一表情可能有不同意思，這句把猜測當成答案。",
+              "en": "One expression can mean different things; this treats a guess as a fact."
+            },
+            {
+              "zh": "提供選項而不追問私人原因，讓她表達當下需要。",
+              "en": "Options let her express a present need without explaining private reasons."
+            },
+            {
+              "zh": "要求披露感受才准合作，會增加壓力。",
+              "en": "Making disclosure a condition of participation adds pressure."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把句子配到它真正提供的資訊。",
+            "en": "Match each sentence to the information it gives."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "她笑了一下",
+                "en": "She smiled"
+              },
+              "right": {
+                "zh": "可觀察的動作",
+                "en": "An observable action"
+              }
+            },
+            {
+              "left": {
+                "zh": "她一定很想再講",
+                "en": "She must want another turn"
+              },
+              "right": {
+                "zh": "仍未確認的推測",
+                "en": "An unconfirmed assumption"
+              }
+            },
+            {
+              "left": {
+                "zh": "她說想幫忙翻頁",
+                "en": "She said she wants to change slides"
+              },
+              "right": {
+                "zh": "她直接表達的選擇",
+                "en": "Her stated choice"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "先分清觀察、推測和對方親口表達的選擇，不需要替任何人貼情緒標籤。",
+            "en": "Separate observation, assumption and stated choice without assigning anyone an emotional label."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想練習哪種好奇心？",
+          "en": "Which kind of curiosity would I like to practise?"
+        },
+        "options": [
+          {
+            "zh": "少一點直接猜測",
+            "en": "Making fewer instant assumptions"
+          },
+          {
+            "zh": "多給幾個參與選擇",
+            "en": "Offering different ways to participate"
+          },
+          {
+            "zh": "接受對方暫時不說",
+            "en": "Accepting that someone may not share"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "在虛構故事中找一個動作，只描述看見甚麼。",
+          "en": "Choose one action in a fictional story and describe only what is visible."
+        },
+        {
+          "zh": "為它想兩個可能解釋，保留「可能」。",
+          "en": "Suggest two possible explanations, keeping the word “might”."
+        },
+        {
+          "zh": "寫一句有選擇、可不回答的問題；不用實際詢問任何人。",
+          "en": "Compose an optional, choice-based question; you need not ask anyone."
+        }
+      ],
+      "home": {
+        "zh": "如果不想說心情，仍可以怎樣表達想要的協助？",
+        "en": "How could someone request help without describing their feelings?"
+      }
+    },
+    {
+      "day": 7,
+      "unit": 1,
+      "title": {
+        "zh": "情緒偵探的第一本筆記",
+        "en": "The emotion detective’s first notebook"
+      },
+      "story": {
+        "zh": "陽陽收到一宗小任務：小晴沒有被選為海報設計員，卻成為資料整理員。她說「沒所謂」，放學後仍想著這件事。任務卡有三欄：已知事實、可能感受、可以詢問的資訊。小晴知道角色名單，卻不知道老師如何分配；她可能既失望又鬆一口氣，因為不用趕畫圖。她在筆記寫：「我在乎創作機會，下次可以問有沒有小部分讓我設計。」這不是找出唯一正確情緒，而是讓混在一起的線索有位置。",
+        "en": "Sunny receives a small detective mission. Ching was assigned to organise information rather than design the group poster. She says it is fine but keeps thinking about it after school. The mission card has three spaces: known facts, possible feelings and information to ask about. She knows the role list, but not how it was decided. She might feel disappointed and also relieved not to rush the drawing. Her notebook says: “Creative opportunities matter to me. Next time I could ask to design a small section.” The aim is to organise clues, not discover one correct emotion."
+      },
+      "concept": {
+        "zh": "回顧不是考你是否記得標準答案。把事實、感受、重視的需要分開，能讓下一步更清楚；也可以暫時不知道。",
+        "en": "Review is not a test of a standard answer. Separating facts, feelings and what matters can clarify a next step; uncertainty is allowed."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪個筆記最保留多種可能？",
+            "en": "Which note keeps different possibilities open?"
+          },
+          "options": [
+            {
+              "zh": "我失望，所以整個活動都沒有價值。",
+              "en": "I am disappointed, so the whole activity has no value."
+            },
+            {
+              "zh": "我既想畫畫，也慶幸少了趕工；我想了解分工。",
+              "en": "I wanted to draw and am relieved about less rushing; I want to understand the roles."
+            },
+            {
+              "zh": "我說沒事，就不應再有感覺。",
+              "en": "I said it was fine, so I should have no more feelings."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "失望值得被看見，但未能單憑它判定整個活動。",
+              "en": "Disappointment matters, but it does not determine the value of the whole activity."
+            },
+            {
+              "zh": "這同時容納混合感受、事實空白和下一步問題。",
+              "en": "This holds mixed feelings, missing information and a possible next question together."
+            },
+            {
+              "zh": "說過一句話不會令感受自動消失，也不需要責怪自己。",
+              "en": "A spoken sentence does not switch feelings off; self-blame is unnecessary."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "替偵探筆記排一個可用的整理次序。",
+            "en": "Arrange a useful notebook sequence."
+          },
+          "items": [
+            {
+              "zh": "寫下已知事實與未知資訊",
+              "en": "List known facts and missing information"
+            },
+            {
+              "zh": "試用感受詞和「我在乎……」",
+              "en": "Try feeling words and “I care about…”"
+            },
+            {
+              "zh": "選一個可行問題或先暫停",
+              "en": "Choose a workable question or pause"
+            }
+          ],
+          "explanation": {
+            "zh": "這是一個整理方法，不是必須遵守的情緒流程。感受太滿時可以先休息或找可信任的人。",
+            "en": "This is one organising method, not a compulsory emotional sequence. When feelings are too much, rest or seek someone trusted first."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "第一週哪種工具值得再試？",
+          "en": "Which first-week tool is worth trying again?"
+        },
+        "options": [
+          {
+            "zh": "分開事實與猜測",
+            "en": "Separating facts and guesses"
+          },
+          {
+            "zh": "容納兩種感受",
+            "en": "Allowing two feelings"
+          },
+          {
+            "zh": "留意我重視甚麼",
+            "en": "Noticing what matters to me"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選本週一個虛構人物，不必使用私人經歷。",
+          "en": "Choose a fictional character from this week, not necessarily a personal experience."
+        },
+        {
+          "zh": "用三欄整理一件小事；未知的地方寫問號。",
+          "en": "Organise one small event in three columns; mark unknowns with a question mark."
+        },
+        {
+          "zh": "選一個想重溫的課節，而不是評分自己進步多少。",
+          "en": "Choose a lesson to revisit instead of grading your emotional improvement."
+        }
+      ],
+      "home": {
+        "zh": "遇到不知道怎樣形容的感覺，可以容許自己慢慢找詞嗎？",
+        "en": "Could we allow time to find words for a feeling that is hard to describe?"
+      }
+    },
+    {
+      "day": 8,
+      "unit": 1,
+      "title": {
+        "zh": "明天的電影，還未上映",
+        "en": "Tomorrow’s film has not played yet"
+      },
+      "story": {
+        "zh": "明天要到新課室做匯報，思朗今晚在腦中看見自己忘詞、同學發笑的畫面。他越想越像真的發生了。糯米把畫面裝進一個寫著「預想片段」的相框，旁邊放另一張「已知事實」卡：匯報三分鐘，可以用提示卡，老師會在場。思朗仍然有點緊張，但能分清未發生的想像和可以準備的事。他決定先把開頭兩句寫好，也容許明天不完美。",
+        "en": "Tomorrow, Sze Long will present in a new classroom. Tonight he pictures himself forgetting words and classmates laughing. Repeating the scene makes it feel as though it has already happened. Mochi places it in a frame labelled “imagined scene” beside a facts card: the talk lasts three minutes, cue cards are allowed and the teacher will be there. Sze Long is still nervous, but can separate an imagined future from available preparation. He writes his opening two sentences and leaves room for tomorrow to be imperfect."
+      },
+      "concept": {
+        "zh": "預想可以提醒我們準備，但不是未來的證據。可以同時說「我有點擔心」和「這件事還未發生」。",
+        "en": "Anticipation can prompt preparation, but is not evidence of the future. “I feel worried” and “this has not happened yet” can both be true."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "思朗今晚可以怎樣使用這份擔心？",
+            "en": "How could Sze Long use this worry tonight?"
+          },
+          "options": [
+            {
+              "zh": "先查清提示卡規則，再準備開頭",
+              "en": "Check the cue-card rule and prepare the opening"
+            },
+            {
+              "zh": "和可信任的人說說，請他陪自己練一次",
+              "en": "Talk to someone trusted and ask for one practice"
+            },
+            {
+              "zh": "先休息，按已安排的時間明早重看重點",
+              "en": "Rest and revisit key points at the time already planned for morning"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "把可確認的資訊轉成準備，比不斷預演最壞畫面更具體。",
+              "en": "Verified information can become concrete preparation rather than another imagined worst scene."
+            },
+            {
+              "zh": "有人陪練可提供支援，但不需要對方保證一定完美。",
+              "en": "Supported practice may help without requiring a promise of perfection."
+            },
+            {
+              "zh": "休息也是可選安排；留下一個實際確認時間，避免臨時趕工。",
+              "en": "Rest can be a valid choice; keep a realistic check-in time to avoid a last-minute rush."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把三張卡放進合適的相框。",
+            "en": "Put the three cards in suitable frames."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "老師說可以用提示卡",
+                "en": "The teacher said cue cards are allowed"
+              },
+              "right": {
+                "zh": "已確認資訊",
+                "en": "Confirmed information"
+              }
+            },
+            {
+              "left": {
+                "zh": "大家一定會笑我",
+                "en": "Everyone will definitely laugh at me"
+              },
+              "right": {
+                "zh": "未發生的預想",
+                "en": "An imagined future"
+              }
+            },
+            {
+              "left": {
+                "zh": "我現在感到緊張",
+                "en": "I feel nervous now"
+              },
+              "right": {
+                "zh": "當下的感受",
+                "en": "A present feeling"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "感受是真實的經驗，但它描繪的未來不一定會發生。若擔心持續影響日常，可找可信任成人一起處理。",
+            "en": "The feeling is a real experience, but its picture of the future is not certain. Seek a trusted adult if worries keep affecting everyday life."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "面對未來的小事，我想多分清甚麼？",
+          "en": "What would I like to distinguish about a future event?"
+        },
+        "options": [
+          {
+            "zh": "知道的資訊",
+            "en": "What is known"
+          },
+          {
+            "zh": "還未發生的想像",
+            "en": "What is imagined"
+          },
+          {
+            "zh": "今天可準備的一步",
+            "en": "One preparation step today"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替故事人物寫一張事實卡和一張預想卡。",
+          "en": "Write a facts card and an imagined-scene card for the character."
+        },
+        {
+          "zh": "找出一項能確認的資訊，不用保證未來。",
+          "en": "Identify one detail that can be checked without guaranteeing the future."
+        },
+        {
+          "zh": "選準備、求助或休息其中一個小安排。",
+          "en": "Choose a small preparation, support or rest arrangement."
+        }
+      ],
+      "home": {
+        "zh": "有人擔心明天時，可以怎樣聆聽而不急著說「一定沒事」？",
+        "en": "How can we listen to worry about tomorrow without rushing to promise that everything will be fine?"
+      }
+    },
+    {
+      "day": 9,
+      "unit": 1,
+      "title": {
+        "zh": "替朋友開心，也有一點羨慕",
+        "en": "Happy for a friend, and a little envious"
+      },
+      "story": {
+        "zh": "佳穎的朋友入選校隊，她真心說了恭喜，回家後卻有一點失落。她以為好朋友不應該羨慕。糯米把兩張葉子放在同一枝上：一張寫替朋友開心，另一張寫自己也想有參與機會。佳穎沒有因此貶低朋友，也沒有要求自己立刻只剩開心。她想了解下次選拔和其他練習安排。這份感受可以提示她在乎甚麼，但不必決定她怎樣對待朋友。",
+        "en": "Ka Wing congratulates a friend who makes the school team and means it. Later she feels a little disappointed and thinks a good friend should never feel envy. Mochi puts two leaves on one branch: happiness for the friend and a wish for her own opportunity. Ka Wing neither puts the friend down nor demands that only happiness remain. She decides to learn about future trials and other practice opportunities. The feeling can reveal what matters without deciding how she treats her friend."
+      },
+      "concept": {
+        "zh": "對別人的喜悅和自己的失落可以同時存在。感受不等於行動；可以看見自己重視的機會，也尊重對方的成果。",
+        "en": "Joy for someone else can coexist with personal disappointment. A feeling is not an action; notice the opportunity you value while respecting their achievement."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "佳穎可以先怎樣照顧自己的需要？",
+            "en": "How could Ka Wing respond to her own need first?"
+          },
+          "options": [
+            {
+              "zh": "先留一點空間，再找合適時間問練習安排",
+              "en": "Take some space, then ask about practice arrangements"
+            },
+            {
+              "zh": "向可信任的人說明混合感受，不要求他批評朋友",
+              "en": "Share mixed feelings with someone trusted without asking them to criticise the friend"
+            },
+            {
+              "zh": "寫下自己想參與的部分，不急著比較輸贏",
+              "en": "Note the part she wants to join without rushing to compare winners and losers"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "空間和資訊可分開安排，不需要立即解決所有感受。",
+              "en": "Space and information can be arranged separately; every feeling need not be resolved immediately."
+            },
+            {
+              "zh": "支援可以幫助理解需要，不必靠貶低別人取得安慰。",
+              "en": "Support can clarify needs without putting someone else down for comfort."
+            },
+            {
+              "zh": "具體參與機會比籠統高低比較更容易探索。",
+              "en": "A concrete opportunity is easier to explore than a global comparison."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把線索分清楚。",
+            "en": "Separate the clues."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "朋友入選校隊",
+                "en": "The friend made the team"
+              },
+              "right": {
+                "zh": "發生的事情",
+                "en": "An event"
+              }
+            },
+            {
+              "left": {
+                "zh": "替他開心又有點失落",
+                "en": "Happy for them and a little disappointed"
+              },
+              "right": {
+                "zh": "可以並存的感受",
+                "en": "Feelings that can coexist"
+              }
+            },
+            {
+              "left": {
+                "zh": "詢問其他練習機會",
+                "en": "Ask about other practice opportunities"
+              },
+              "right": {
+                "zh": "可選擇的行動",
+                "en": "An action to choose"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "不需要因出現羨慕就替自己貼上壞朋友標籤；仍要為自己的行動負責。",
+            "en": "Feeling envy does not require a bad-friend label; people remain responsible for their actions."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "有混合感受時，我想記得甚麼？",
+          "en": "What would I like to remember about mixed feelings?"
+        },
+        "options": [
+          {
+            "zh": "不必只准一種感覺存在",
+            "en": "More than one feeling is allowed"
+          },
+          {
+            "zh": "找出自己重視的機會",
+            "en": "Notice an opportunity that matters"
+          },
+          {
+            "zh": "感受與行動可以分開",
+            "en": "Separate a feeling from an action"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替故事人物畫兩張葉子，放不同感受。",
+          "en": "Draw two leaves with different feelings for the character."
+        },
+        {
+          "zh": "在旁寫一個她在乎的參與機會。",
+          "en": "Add one opportunity she cares about."
+        },
+        {
+          "zh": "選一個尊重自己也尊重朋友的行動，不必使用私人比較。",
+          "en": "Choose an action respecting both people without using a personal comparison."
+        }
+      ],
+      "home": {
+        "zh": "當兩種感覺看似矛盾，我們可以怎樣先聆聽？",
+        "en": "How can we listen when two feelings seem contradictory?"
+      }
+    },
+    {
+      "day": 10,
+      "unit": 1,
+      "title": {
+        "zh": "期待改了，感受未必即刻跟上",
+        "en": "Plans change before feelings catch up"
+      },
+      "story": {
+        "zh": "班級原定到公園做觀察，因天氣改成室內活動。嘉文知道老師是為大家安全著想，卻仍然失望。他覺得接受安排就應該立刻開心。糯米在日曆旁畫兩條線：事情已經改了，感受可能需要一點時間。嘉文可以配合室內安排，也承認自己期待戶外觀察。他問能否用窗邊植物完成一個小觀察，保留原本最在乎的部分，而不要求整個計劃照舊。",
+        "en": "The class planned an observation visit to a park, but weather changes it to an indoor activity. Ka Man understands the safety reason and still feels disappointed. He assumes accepting the change means becoming happy immediately. Mochi draws two lines beside the calendar: the arrangement has changed, while feelings may take time. Ka Man can cooperate and acknowledge that he wanted outdoor observation. He asks whether a small observation of plants by the window could preserve part of what mattered without demanding the original plan."
+      },
+      "concept": {
+        "zh": "理解原因不會自動取消失望。可以接受必要安排，同時找出原本期待中仍能保留的一小部分。",
+        "en": "Understanding a reason does not automatically remove disappointment. Accept necessary arrangements while looking for a small part of the original hope that can remain."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "嘉文想保留觀察自然的機會，可以怎樣提議？",
+            "en": "How could Ka Man suggest keeping a chance to observe nature?"
+          },
+          "options": [
+            {
+              "zh": "詢問能否觀察窗邊植物",
+              "en": "Ask whether the class could observe plants by the window"
+            },
+            {
+              "zh": "把戶外想看見的東西寫成下次問題",
+              "en": "Turn outdoor interests into questions for a later visit"
+            },
+            {
+              "zh": "先參與室內活動，之後再說自己仍然失望",
+              "en": "Join the indoor activity and discuss the disappointment later"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "把原本目的縮成安全可行的版本，仍需老師確認安排。",
+              "en": "This makes a smaller safe version of the purpose, subject to the teacher’s arrangements."
+            },
+            {
+              "zh": "保留問題不等於保證下次一定成行，但期待有地方安放。",
+              "en": "Keeping questions does not guarantee another trip, but gives the interest somewhere to go."
+            },
+            {
+              "zh": "參與和失望可以並存，不必強迫自己先變開心。",
+              "en": "Participation and disappointment can coexist; happiness is not a prerequisite."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把三條線索配到不同位置。",
+            "en": "Match the clues to different parts of the situation."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "因天氣改室內活動",
+                "en": "Weather changed the activity indoors"
+              },
+              "right": {
+                "zh": "已改變的安排",
+                "en": "A changed arrangement"
+              }
+            },
+            {
+              "left": {
+                "zh": "仍然有點失望",
+                "en": "Still a little disappointed"
+              },
+              "right": {
+                "zh": "當下感受",
+                "en": "A present feeling"
+              }
+            },
+            {
+              "left": {
+                "zh": "想保留自然觀察",
+                "en": "Wanting to keep nature observation"
+              },
+              "right": {
+                "zh": "原本重視的部分",
+                "en": "A valued part of the original plan"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "分開這三部分，有助找下一步，不需要否定感受或忽略安全安排。",
+            "en": "Separating these parts supports a next step without dismissing feelings or safety arrangements."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "安排改變時，我想多記得甚麼？",
+          "en": "What would I like to remember when plans change?"
+        },
+        "options": [
+          {
+            "zh": "理解與失望可並存",
+            "en": "Understanding and disappointment can coexist"
+          },
+          {
+            "zh": "找出仍在乎的部分",
+            "en": "Find the part that still matters"
+          },
+          {
+            "zh": "感受需要時間",
+            "en": "Feelings may need time"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用故事列出原安排與新安排。",
+          "en": "List the original and new arrangements in the story."
+        },
+        {
+          "zh": "圈出人物真正期待的一件事。",
+          "en": "Circle one thing the character looked forward to."
+        },
+        {
+          "zh": "提一個安全可行的縮小版本，也可以暫時沒有答案。",
+          "en": "Suggest a safe smaller version, or leave the question open."
+        }
+      ],
+      "home": {
+        "zh": "改變計劃時，可以怎樣先承認失望，再討論替代安排？",
+        "en": "How can we acknowledge disappointment before discussing an alternative plan?"
+      }
+    },
+    {
+      "day": 11,
+      "unit": 1,
+      "title": {
+        "zh": "多一條線索，感受可以改變",
+        "en": "A new clue can change a feeling"
+      },
+      "story": {
+        "zh": "樂軒找不到借給同學的書，心想對方一定不愛惜，越想越生氣。後來同學說已把書交到圖書館老師手上，因為怕放在空課室會遺失。樂軒仍覺得沒有先告知很不方便，但最初的猜想不再完全適用。陽陽幫他改寫句子：「原來你想保管好它；下次可以告訴我放在哪裡嗎？」他不需要假裝從未生氣，也可以根據新資訊改變看法。",
+        "en": "Lok Hin cannot find the book he lent a classmate. He assumes it was treated carelessly and grows angry. The classmate later explains that it was left with the library teacher rather than in an empty classroom. Lok Hin still finds the missing message inconvenient, but his first explanation no longer fully fits. Sunny helps him rephrase: “You were trying to keep it safe; could you tell me where it is next time?” He need not pretend he was never angry to update his view."
+      },
+      "concept": {
+        "zh": "新資訊可能改變我們對事件的解釋和感受。修訂想法不是前後不一，而是容許證據加入；原本需要仍可清楚表達。",
+        "en": "New information may change an explanation and feeling. Updating a view allows evidence in; it does not stop you expressing an original need."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "知道書在老師那裡後，樂軒可以怎樣回應？",
+            "en": "After learning where the book is, how could Lok Hin respond?"
+          },
+          "options": [
+            {
+              "zh": "承認知道了新資訊，再說明希望收到通知",
+              "en": "Acknowledge the new information and ask for a message next time"
+            },
+            {
+              "zh": "先確認取回方式，再找時間談借還安排",
+              "en": "Confirm how to collect it, then discuss borrowing arrangements"
+            },
+            {
+              "zh": "說自己原本猜錯了一部分，但仍需要清楚交代",
+              "en": "Say part of the first guess was wrong while still requesting clarity"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "理解對方用意和表達需要可以一起做。",
+              "en": "Understanding the intention and expressing a need can happen together."
+            },
+            {
+              "zh": "先處理物品去向，再商量規則，是一種可行次序。",
+              "en": "Dealing with the book first and arrangements later is a workable sequence."
+            },
+            {
+              "zh": "修訂一部分不代表所有感受或需要都要撤回。",
+              "en": "Updating part of a view does not erase every feeling or need."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "替新線索加入筆記。",
+            "en": "Add a new clue to the notebook."
+          },
+          "items": [
+            {
+              "zh": "記下新確認的資訊",
+              "en": "Note the newly confirmed information"
+            },
+            {
+              "zh": "看看哪部分猜想需要修改",
+              "en": "Identify which assumption needs revision"
+            },
+            {
+              "zh": "說清仍然需要的安排",
+              "en": "State the arrangement still needed"
+            }
+          ],
+          "explanation": {
+            "zh": "資訊不足時也可以保留問號，不必立即相信所有說法；可向合適的人核實。",
+            "en": "Keep a question mark when information is incomplete; claims can be checked with an appropriate person."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "新資訊出現時，我想練習甚麼？",
+          "en": "What would I practise when new information appears?"
+        },
+        "options": [
+          {
+            "zh": "願意修訂部分想法",
+            "en": "Revising part of a view"
+          },
+          {
+            "zh": "分清需要與猜測",
+            "en": "Separating needs from guesses"
+          },
+          {
+            "zh": "保留待確認的問題",
+            "en": "Keeping questions open"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫出故事中原本的猜想。",
+          "en": "Write the original assumption in the story."
+        },
+        {
+          "zh": "加入一項新資訊，指出甚麼需要改。",
+          "en": "Add a new fact and identify what changes."
+        },
+        {
+          "zh": "寫一句仍可清楚表達的需要。",
+          "en": "Write one need that can still be expressed clearly."
+        }
+      ],
+      "home": {
+        "zh": "我們可以怎樣讓「我現在知道多一點」成為自然的說法？",
+        "en": "How can “I know a little more now” become an ordinary thing to say?"
+      }
+    },
+    {
+      "day": 12,
+      "unit": 1,
+      "title": {
+        "zh": "同一句話，今天聽起來不同",
+        "en": "The same words land differently today"
+      },
+      "story": {
+        "zh": "午息時，同學說：「你今日好靜。」昨天聽到這句話，芷晴可能只會點頭；今天早上她趕車，又一直想着尚未完成的報告，聽到後卻有點煩躁。她起初想：「我是否太敏感？」Mochi把兩張日程卡放在一起：說話相同，之前發生的事卻不同。芷晴不需要證明自己反應合理才能休息，也不必立即猜同學有惡意。她可以先說「我今日有點忙，遲些再談」，再看看安靜片刻後想怎樣回應。若不舒服一直影響生活，也可以找可信任的大人商量。",
+        "en": "At lunch, a classmate says, “You are quiet today.” Yesterday, Tsz Ching might simply have nodded. Today she has rushed for the bus and kept thinking about an unfinished report, so the words feel irritating. She wonders whether she is being too sensitive. Mochi lays two timetable cards side by side: the sentence is the same, but the events before it are different. Tsz Ching need not prove that her reaction is justified before taking a break, or assume the classmate intended harm. She can ask to talk later, notice what she needs and seek a trusted adult if discomfort keeps affecting daily life."
+      },
+      "concept": {
+        "zh": "感受會受當時的情境影響。留意之前發生甚麼，是理解自己，不是為自己或別人貼上「太敏感」的標籤。",
+        "en": "Feelings are influenced by context. Noticing what came before helps understanding without labelling anyone as too sensitive."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "芷晴可以先做哪一個小步驟？",
+            "en": "Which small step could Tsz Ching take first?"
+          },
+          "options": [
+            {
+              "zh": "說明想遲一點再談",
+              "en": "Ask to talk a little later"
+            },
+            {
+              "zh": "先整理今天已發生的事",
+              "en": "Review what has happened today"
+            },
+            {
+              "zh": "問同學想表達甚麼",
+              "en": "Ask what the classmate meant"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這是交代暫時需要，不必公開所有原因。",
+              "en": "This communicates a temporary need without disclosing every reason."
+            },
+            {
+              "zh": "情境可能提供線索，但不是證明任何人有錯。",
+              "en": "Context can offer clues without proving someone is at fault."
+            },
+            {
+              "zh": "若現在適合談，澄清能減少猜測；也可以稍後才問。",
+              "en": "Clarifying can reduce guesses if talking feels manageable; it can also wait."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把觀察放回合適的欄位。",
+            "en": "Place each observation in its useful category."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "今天趕車，報告未完成",
+                "en": "Rushed for the bus; report unfinished"
+              },
+              "right": {
+                "zh": "事情背景",
+                "en": "Context"
+              }
+            },
+            {
+              "left": {
+                "zh": "聽到話後覺得煩躁",
+                "en": "Felt irritated after the comment"
+              },
+              "right": {
+                "zh": "當下感受",
+                "en": "Present feeling"
+              }
+            },
+            {
+              "left": {
+                "zh": "想先安靜片刻",
+                "en": "Would like a quiet moment"
+              },
+              "right": {
+                "zh": "現在需要",
+                "en": "Current need"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "背景、感受和需要可以有關連，但不必找出單一原因，也不用評分誰的反應比較正常。",
+            "en": "Context, feelings and needs may connect without a single cause or a ranking of whose reaction is more normal."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "理解一個反應時，我想先留意甚麼？",
+          "en": "What would I notice first when understanding a reaction?"
+        },
+        "options": [
+          {
+            "zh": "之前的情境",
+            "en": "What happened beforehand"
+          },
+          {
+            "zh": "當下需要",
+            "en": "The current need"
+          },
+          {
+            "zh": "仍未確認的意思",
+            "en": "Meaning that is still unclear"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替故事畫三格：之前、現在、下一步。",
+          "en": "Draw three story boxes: before, now and next."
+        },
+        {
+          "zh": "每格放一項已知線索；不清楚可留問號。",
+          "en": "Put one known clue in each; leave a question mark for uncertainty."
+        },
+        {
+          "zh": "替芷晴寫一句不需公開私事的回應。",
+          "en": "Write a reply that does not require sharing private details."
+        }
+      ],
+      "home": {
+        "zh": "我們可以怎樣問候別人，同時讓對方選擇現在不談？",
+        "en": "How could we check in while leaving someone free not to talk now?"
+      }
+    },
+    {
+      "day": 13,
+      "unit": 1,
+      "title": {
+        "zh": "開心，也可以不想被拍",
+        "en": "Happy without wanting a photograph"
+      },
+      "story": {
+        "zh": "學校小型展覽完成了，雅琳為小組作品感到高興。有人提議拍合照放上班級平台，她卻退後一步。朋友問：「你不是開心嗎？」雅琳發現兩件事被混在一起：喜歡這次合作，不等於願意留下或分享自己的相片。她可以說「我很開心，但這次不入鏡」，也可提議只拍作品並先確認沒有其他人的資料。Mochi在照片旁畫了一個小門：感受可以表達，界線也可以保留。不想被拍不需編出理由；每個人可以用自己的方式紀念參與，之前答應過也可以提出新意願。",
+        "en": "The school mini-exhibition is finished and Nga Lam feels pleased with her team’s work. Someone suggests a group photograph for the class platform, but she steps back. A friend asks whether she is happy. Nga Lam notices two different things have been mixed together: enjoying the collaboration does not mean wanting her image recorded or shared. She can say she is happy but will stay out of this photograph, or suggest photographing only the work after checking for others’ information. Mochi draws a little door beside the picture: feelings can be expressed while boundaries remain. No invented excuse is needed to decline."
+      },
+      "concept": {
+        "zh": "感受與同意是兩個問題。開心、友善或曾經答應，不代表現在一定願意被拍攝或分享。",
+        "en": "Feelings and consent are separate. Happiness, friendliness or earlier agreement does not automatically mean agreeing to a photograph or sharing now."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "朋友可以怎樣回應雅琳？",
+            "en": "How could a friend respond to Nga Lam?"
+          },
+          "options": [
+            {
+              "zh": "接受她不入鏡，繼續一起欣賞作品",
+              "en": "Accept her choice and enjoy the work together"
+            },
+            {
+              "zh": "先問大家想怎樣紀念，不要求統一方法",
+              "en": "Ask how people want to remember it without one compulsory format"
+            },
+            {
+              "zh": "提議只拍作品，先確認沒有私人資料",
+              "en": "Suggest a work-only picture after checking for private information"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "尊重界線不需要追問或把她排除在慶祝之外。",
+              "en": "Respect needs neither interrogation nor exclusion from celebration."
+            },
+            {
+              "zh": "口頭欣賞、畫圖或不留下紀錄都可以是選擇。",
+              "en": "Spoken appreciation, drawing or no record can all be options."
+            },
+            {
+              "zh": "作品也可能有姓名或別人的內容，仍須確認分享權限。",
+              "en": "Work may contain names or others’ contributions, so sharing permission still matters."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "分清三種不同訊息。",
+            "en": "Distinguish three different messages."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "我很喜歡這次合作",
+                "en": "I enjoyed this collaboration"
+              },
+              "right": {
+                "zh": "表達感受",
+                "en": "Expressing a feeling"
+              }
+            },
+            {
+              "left": {
+                "zh": "這次不想入鏡",
+                "en": "I do not want to be in this photograph"
+              },
+              "right": {
+                "zh": "表達界線",
+                "en": "Expressing a boundary"
+              }
+            },
+            {
+              "left": {
+                "zh": "我們可以口頭互相欣賞",
+                "en": "We could appreciate one another aloud"
+              },
+              "right": {
+                "zh": "提出另一方式",
+                "en": "Offering another approach"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "本活動不會拍照、上載或索取相機權限。若照片已被不當分享，可找老師或可信任的大人協助處理。",
+            "en": "This activity takes no photos, uploads nothing and requests no camera access. Ask a teacher or trusted adult for help with inappropriate sharing."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想記住哪一個分別？",
+          "en": "Which distinction would I like to remember?"
+        },
+        "options": [
+          {
+            "zh": "喜歡活動不等於同意拍攝",
+            "en": "Enjoying an activity is not consent to photography"
+          },
+          {
+            "zh": "拒絕不等於不友善",
+            "en": "Declining is not unfriendliness"
+          },
+          {
+            "zh": "紀念可以有不同方法",
+            "en": "Remembering can take different forms"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替雅琳寫一句感受加界線的說法。",
+          "en": "Write a feeling-plus-boundary sentence for Nga Lam."
+        },
+        {
+          "zh": "畫一個不用照片的紀念方式。",
+          "en": "Sketch a way to remember without a photo."
+        },
+        {
+          "zh": "只使用虛構作品，不需展示自己的相片。",
+          "en": "Use fictional work; no personal photograph is needed."
+        }
+      ],
+      "home": {
+        "zh": "我們怎樣在拍攝前真正讓每個人有說不的空間？",
+        "en": "How can we make declining a real option before taking a photograph?"
+      }
+    },
+    {
+      "day": 14,
+      "unit": 1,
+      "title": {
+        "zh": "未知道名字的感覺",
+        "en": "A feeling without a name yet"
+      },
+      "story": {
+        "zh": "圖書館收到一個沒有標題的故事盒，裡面只有一張空椅子的圖和一句「明天有人回來」。凱晴覺得心裡有點緊，又想翻下一頁。她說不清是期待、擔心，還是兩者都有。Sunny沒有催她選唯一的情緒詞，而是問她留意到哪些線索：她在猜那個人是誰，也不知道回來會發生甚麼。她可以暫時用「有點複雜」或「還未知道」來描述。情緒詞是幫助表達的工具，不是每次都要答對的謎底；即使沒有合適名稱，也可以選擇先讀一頁或休息。",
+        "en": "The library receives a story box with no title, just a picture of an empty chair and the line “Someone returns tomorrow.” Hoi Ching feels a little tense and wants to turn the page. She cannot tell whether it is anticipation, worry or both. Sunny does not rush her to choose one correct emotion word, but asks which clues she notices: she is guessing who will return and what might happen. She may use “mixed” or “not sure yet” for now. Emotion words support expression rather than provide a compulsory puzzle answer; she can read one page or take a break without a precise label."
+      },
+      "concept": {
+        "zh": "未能命名也是一個可以接受的起點。先留意線索，再慢慢找詞；不用根據一個反應判斷自己是某類人。",
+        "en": "Not being able to name a feeling is an acceptable starting point. Notice clues and explore words without classifying yourself from one response."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪一句最能保留凱晴尚未確定的部分？",
+            "en": "Which sentence leaves room for Hoi Ching’s uncertainty?"
+          },
+          "options": [
+            {
+              "zh": "我有點期待，也可能有點緊張",
+              "en": "I may feel both interested and nervous"
+            },
+            {
+              "zh": "我暫時找不到貼切的詞",
+              "en": "I cannot find a fitting word yet"
+            },
+            {
+              "zh": "我想先看多一點線索再說",
+              "en": "I would like more clues before describing it"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "混合的描述比勉強只選一個詞更貼近她。",
+              "en": "A mixed description may fit better than forcing one word."
+            },
+            {
+              "zh": "不知道不是答錯，也不需要編造一個答案。",
+              "en": "Not knowing is not a wrong answer and needs no invented response."
+            },
+            {
+              "zh": "更多資訊可能有幫助，但也可以選擇現在不繼續。",
+              "en": "More information may help, but she may choose not to continue now."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "幫Sunny整理故事盒的三張卡。",
+            "en": "Help Sunny sort the story box’s three cards."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "圖中有一張空椅子",
+                "en": "The picture contains an empty chair"
+              },
+              "right": {
+                "zh": "看得見的線索",
+                "en": "Visible clue"
+              }
+            },
+            {
+              "left": {
+                "zh": "回來的人可能是朋友",
+                "en": "The returning person might be a friend"
+              },
+              "right": {
+                "zh": "尚待確認的猜想",
+                "en": "Unconfirmed guess"
+              }
+            },
+            {
+              "left": {
+                "zh": "我還未找到情緒詞",
+                "en": "I have not found an emotion word"
+              },
+              "right": {
+                "zh": "可接受的不確定",
+                "en": "Acceptable uncertainty"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "相同圖片可以喚起不同感受。沒有根據圖片測出人格或心理狀態。",
+            "en": "The same picture can evoke different feelings. It does not reveal personality or mental health."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "找不到情緒詞時，我想給自己哪種空間？",
+          "en": "What room would I give myself when words are hard to find?"
+        },
+        "options": [
+          {
+            "zh": "先說不確定",
+            "en": "Say I am unsure"
+          },
+          {
+            "zh": "容許混合感受",
+            "en": "Allow mixed feelings"
+          },
+          {
+            "zh": "先用圖或情境描述",
+            "en": "Describe an image or situation first"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一個虛構故事盒，放入兩項已知線索。",
+          "en": "Draw a fictional story box with two known clues."
+        },
+        {
+          "zh": "留一格寫「未知道」，不用填滿。",
+          "en": "Leave a space marked “unknown”; it need not be filled."
+        },
+        {
+          "zh": "替人物寫一句暫時的描述，可以稍後修訂。",
+          "en": "Write a provisional description for the character that may change."
+        }
+      ],
+      "home": {
+        "zh": "我們能否接受「我還未知道怎樣說」，而不急着替對方下定義？",
+        "en": "Can we accept “I do not know how to say it yet” without defining the person for them?"
+      }
+    },
+    {
+      "day": 15,
+      "unit": 1,
+      "title": {
+        "zh": "鬆一口氣，不等於不在乎",
+        "en": "Relief does not mean not caring"
+      },
+      "story": {
+        "zh": "朗讀練習因老師臨時開會而改期，梓朗立即鬆了一口氣。他其實一直想把故事讀好，卻因為感到輕鬆而責怪自己「根本不認真」。Mochi把兩張卡並排：重視表現，和需要更多準備時間，可以同時存在。梓朗可以承認暫時少了壓力，也保留原本的學習目標。他不需要用整個午息加倍練習來證明在乎，只需先確認新安排，再選一小段想練的內容或休息。改期帶來的感受不是品格測驗；想參與與想喘息並不矛盾。",
+        "en": "A reading rehearsal is postponed because the teacher has a meeting. Tsz Long immediately feels relieved, then criticises himself for not being serious, even though he wants to read the story well. Mochi places two cards side by side: caring about the task and needing more preparation time can coexist. Tsz Long can acknowledge reduced pressure while keeping his learning aim. He need not spend the entire break practising to prove he cares; he can confirm the new arrangement and choose a short passage or rest. Relief after a postponement is not a character test, and wanting to participate can coexist with wanting breathing space."
+      },
+      "concept": {
+        "zh": "感受不一定等同價值或意圖。可以對壓力減少感到輕鬆，同時仍然重視原本的事情。",
+        "en": "A feeling is not automatically a value or intention. Relief at reduced pressure can coexist with caring about the original task."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句旁白較公平地描述梓朗？",
+            "en": "Which inner narration describes Tsz Long more fairly?"
+          },
+          "options": [
+            {
+              "zh": "我重視朗讀，也需要準備空間",
+              "en": "I care about reading and need preparation room"
+            },
+            {
+              "zh": "鬆一口氣只是這一刻的感受",
+              "en": "Relief describes this moment"
+            },
+            {
+              "zh": "我可以先確認改期，再決定下一步",
+              "en": "I can check the new date before choosing a next step"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "兩件事可以同時成立，不必互相否定。",
+              "en": "Both can be true without cancelling one another."
+            },
+            {
+              "zh": "一刻的感受不足以證明是否認真。",
+              "en": "A momentary feeling cannot establish seriousness."
+            },
+            {
+              "zh": "用資訊安排下一步，不用以自責來維持投入。",
+              "en": "Use information to plan rather than self-blame to stay involved."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "替改期後的梓朗安排一個小回應。",
+            "en": "Plan a small response to the postponement."
+          },
+          "items": [
+            {
+              "zh": "承認感受，不急着評價自己",
+              "en": "Acknowledge the feeling without a quick self-verdict"
+            },
+            {
+              "zh": "確認真正改變了甚麼安排",
+              "en": "Confirm which arrangements actually changed"
+            },
+            {
+              "zh": "選擇可行準備或休息",
+              "en": "Choose feasible preparation or rest"
+            }
+          ],
+          "explanation": {
+            "zh": "這是一種思考次序，不需等到感受改變才可以行動，也不必把休息變成獎賞。",
+            "en": "This is a thinking sequence; action need not wait for feelings to change, and rest need not be a reward."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "遇到似乎矛盾的感受，我想記得甚麼？",
+          "en": "What would I remember about apparently conflicting feelings?"
+        },
+        "options": [
+          {
+            "zh": "感受可以共存",
+            "en": "Feelings can coexist"
+          },
+          {
+            "zh": "不用用自責證明在乎",
+            "en": "Caring needs no self-blame"
+          },
+          {
+            "zh": "下一步仍可自己選",
+            "en": "A next step can still be chosen"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構人物寫兩句可同時成立的話。",
+          "en": "Write two statements that can both be true for the character."
+        },
+        {
+          "zh": "把一個自責標籤改成當下描述。",
+          "en": "Replace a self-critical label with a description of the moment."
+        },
+        {
+          "zh": "列一個小準備和一個休息選項，不必兩者都做。",
+          "en": "List a small preparation option and a rest option; both need not be done."
+        }
+      ],
+      "home": {
+        "zh": "當事情取消令人輕鬆，我們能否先理解感受，而不推論對方不在乎？",
+        "en": "When cancellation brings relief, can we understand the feeling before assuming a lack of care?"
+      }
+    },
+    {
+      "day": 16,
+      "unit": 1,
+      "title": {
+        "zh": "身體訊號，是線索不是判決",
+        "en": "Body signals are clues, not verdicts"
+      },
+      "story": {
+        "zh": "午息後走回課室，柏言留意到心跳較快。他剛爬完樓梯，又想着稍後的小組分享，不知道究竟是運動、期待還是緊張。Sunny沒有替他選一個確定原因，而是把「留意到的事」和「可能解釋」分開。柏言可以用舒服的姿勢停一會，看看目前需要，或向老師表示想稍後才開始分享。他不必量度身體或證明自己真的緊張才可以求助。若有疼痛、明顯不適或持續影響生活，應告知可信任的大人並尋求合適協助，不把故事中的猜想當作健康判斷。",
+        "en": "Walking back to class after lunch, Pak Yin notices a faster heartbeat. He has just climbed stairs and is thinking about a group presentation, so he is unsure whether movement, anticipation or nerves are involved. Sunny separates what was noticed from possible explanations instead of choosing a definite cause. Pak Yin can pause in a comfortable position, consider what he needs or ask the teacher to begin later. He need not measure his body or prove nervousness before asking for help. Pain, significant discomfort or ongoing effects on daily life should be shared with a trusted adult for appropriate support rather than interpreted through this story."
+      },
+      "concept": {
+        "zh": "身體變化可能有不同原因。觀察有助了解當下需要，但不能靠一次訊號診斷情緒或健康。",
+        "en": "Body changes can have different causes. Observation can inform present needs, but one signal cannot diagnose emotions or health."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪一句較清楚分開觀察與猜想？",
+            "en": "Which sentence separates observation from a guess?"
+          },
+          "options": [
+            {
+              "zh": "我留意到心跳快了，原因還未確定",
+              "en": "I notice a faster heartbeat; the cause is uncertain"
+            },
+            {
+              "zh": "剛爬樓梯和想到分享，都可能有關",
+              "en": "The stairs and thoughts about sharing might both matter"
+            },
+            {
+              "zh": "我可以先說需要停一會，不必先找出原因",
+              "en": "I can ask for a pause without first finding the cause"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "先說已知部分，避免把感覺當成診斷。",
+              "en": "State what is known without turning a sensation into a diagnosis."
+            },
+            {
+              "zh": "可能有多項解釋，不能憑故事排除其他原因。",
+              "en": "Several explanations may exist; the story cannot rule others out."
+            },
+            {
+              "zh": "表達需要不要求先完成一個自我分析。",
+              "en": "Expressing a need does not require completing a self-analysis."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把Sunny的三張卡分類。",
+            "en": "Sort Sunny’s three cards."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "剛走完樓梯",
+                "en": "Just climbed the stairs"
+              },
+              "right": {
+                "zh": "已知情境",
+                "en": "Known context"
+              }
+            },
+            {
+              "left": {
+                "zh": "也許有點期待分享",
+                "en": "Might be anticipating the presentation"
+              },
+              "right": {
+                "zh": "可能解釋",
+                "en": "Possible explanation"
+              }
+            },
+            {
+              "left": {
+                "zh": "想先停一會並告知老師",
+                "en": "Wants a pause and to tell the teacher"
+              },
+              "right": {
+                "zh": "可選下一步",
+                "en": "Optional next step"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "不需要在身上找症狀、量度心跳或上載健康資料。若不舒服，尋求現實中的合適協助。",
+            "en": "No symptom search, heartbeat measurement or health-data upload is needed. Seek appropriate real-world help if unwell."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "留意身體線索時，我想保留哪個提醒？",
+          "en": "Which reminder would I keep when noticing body signals?"
+        },
+        "options": [
+          {
+            "zh": "觀察不等於診斷",
+            "en": "Observation is not diagnosis"
+          },
+          {
+            "zh": "可以保留不確定",
+            "en": "Uncertainty can remain"
+          },
+          {
+            "zh": "需要協助可以說出來",
+            "en": "A need for help can be expressed"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "只用故事，寫一項觀察和一項可能解釋。",
+          "en": "Using only the story, write one observation and one possible explanation."
+        },
+        {
+          "zh": "在未確定原因旁畫問號。",
+          "en": "Place a question mark beside an uncertain cause."
+        },
+        {
+          "zh": "替柏言寫一句可向老師表達需要的話。",
+          "en": "Write a sentence Pak Yin could use to tell the teacher a need."
+        }
+      ],
+      "home": {
+        "zh": "我們能怎樣聽身體不舒服的描述，而不急着說只是想太多？",
+        "en": "How can we hear descriptions of discomfort without immediately dismissing them as overthinking?"
+      }
+    },
+    {
+      "day": 17,
+      "unit": 1,
+      "title": {
+        "zh": "同一場雨，不同的心情",
+        "en": "One rainy day, different feelings"
+      },
+      "story": {
+        "zh": "放學時下雨，嘉敏很失望，因為不能到球場；家朗卻鬆了一口氣，因為原本的戶外表演改到室內。他們差點爭論誰的反應比較合理。Mochi把雨畫在中間，再在兩旁畫各自原本的期待。雨是共同事件，但每個人遇到的改變不同。嘉敏可以聽明家朗為何輕鬆，不必因此立刻開心；家朗也可理解她失望，不需要收起自己的感受。兩人先確認學校和返家的安排，再各自選擇下一步，而不用把心情變成投票比賽。",
+        "en": "It rains after school. Ka Man feels disappointed because she cannot use the court, while Ka Long feels relieved that an outdoor performance moves inside. They nearly argue about whose reaction makes more sense. Mochi draws the rain in the centre and each person’s earlier expectations on either side. The event is shared, but the change in each person’s plans differs. Ka Man can understand his relief without becoming happy herself; Ka Long can understand her disappointment without hiding his own feeling. They check school and return-home arrangements before choosing next steps, without turning emotions into a vote."
+      },
+      "concept": {
+        "zh": "不同感受未必互相否定，可能反映不同期待和情境。理解不要求兩個人最後有一樣心情。",
+        "en": "Different feelings need not invalidate each other; they may reflect different expectations and circumstances. Understanding does not require matching moods."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "嘉敏可以怎樣回應家朗，而不否定自己？",
+            "en": "How could Ka Man respond without dismissing her own feeling?"
+          },
+          "options": [
+            {
+              "zh": "我明白室內對你較方便，我仍有點失望",
+              "en": "I see why indoors helps you; I am still disappointed"
+            },
+            {
+              "zh": "原來你擔心戶外表演，我本來期待打球",
+              "en": "You were concerned about performing outside; I hoped to play"
+            },
+            {
+              "zh": "我們感受不同，可以先看看各自下一步",
+              "en": "We feel differently and can check our next steps"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "承認對方的情境，不需要交換掉自己的感受。",
+              "en": "Acknowledging another context need not replace your feeling."
+            },
+            {
+              "zh": "說明各自期待，能看見差異來自哪裡。",
+              "en": "Naming expectations helps explain the difference."
+            },
+            {
+              "zh": "合作處理安排不需要先取得情緒一致。",
+              "en": "Practical cooperation does not require emotional agreement first."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "替Mochi配好雨天故事卡。",
+            "en": "Match Mochi’s rainy-day story cards."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "嘉敏原本期待去球場",
+                "en": "Ka Man expected to use the court"
+              },
+              "right": {
+                "zh": "失望可能與計劃取消有關",
+                "en": "Disappointment may relate to a cancelled plan"
+              }
+            },
+            {
+              "left": {
+                "zh": "家朗擔心戶外表演",
+                "en": "Ka Long was concerned about performing outdoors"
+              },
+              "right": {
+                "zh": "輕鬆可能與場地改變有關",
+                "en": "Relief may relate to the venue change"
+              }
+            },
+            {
+              "left": {
+                "zh": "兩人的安排都受下雨影響",
+                "en": "Both arrangements were affected by rain"
+              },
+              "right": {
+                "zh": "共同事件不保證相同感受",
+                "en": "A shared event does not guarantee shared feelings"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "這是根據故事說明的可能連結，不是替真實同學猜心情。實際情況可以詢問，也接受對方不想說。",
+            "en": "These links use the story, not guesses about real classmates. Ask if appropriate and accept a wish not to explain."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "別人反應和我不同時，我想先留意甚麼？",
+          "en": "What would I notice first when someone reacts differently?"
+        },
+        "options": [
+          {
+            "zh": "不同的期待",
+            "en": "Different expectations"
+          },
+          {
+            "zh": "不同的當下條件",
+            "en": "Different present conditions"
+          },
+          {
+            "zh": "不用比誰更合理",
+            "en": "No ranking of whose feeling is more valid"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一個虛構共同事件和兩種不同期待。",
+          "en": "Draw one fictional shared event and two expectations."
+        },
+        {
+          "zh": "為兩個人物各寫一句可能的感受，不作評分。",
+          "en": "Write a possible feeling for each character without scores."
+        },
+        {
+          "zh": "加一句理解對方但保留自己感受的話。",
+          "en": "Add a sentence that understands the other while retaining one’s own feeling."
+        }
+      ],
+      "home": {
+        "zh": "一家人面對同一安排時，我們怎樣讓不同心情都有位置？",
+        "en": "How can different feelings have room when a family shares one arrangement?"
+      }
+    },
+    {
+      "day": 18,
+      "unit": 1,
+      "title": {
+        "zh": "一點失落，也值得有位置",
+        "en": "A small disappointment can have room"
+      },
+      "story": {
+        "zh": "午餐時，悅彤期待的最後一份粟米湯已售完。她知道這不是大事，卻仍然有點失落；旁邊同學說「只是湯而已」，她便不好意思承認。Mochi把一個小碗畫在紙上：感受不必夠嚴重才可以被留意，也不代表要別人立即改變安排。悅彤可以說「我本來很期待」，再看看其他餐點，或者下次再試。她不需要把小失落升級成災難，也不用因為別人遇到更大的困難就取消自己的感受。故事只用虛構餐點，沒有要求購買或分享飲食資料。",
+        "en": "At lunch, the last bowl of corn soup Yuet Tung wanted has sold out. She knows it is a small matter but feels disappointed. A classmate says it is only soup, making her reluctant to admit it. Mochi draws a small bowl: a feeling need not be severe to be noticed, and noticing it does not require others to change the arrangements. Yuet Tung can acknowledge that she was looking forward to it, consider another option or try another day. She need not turn it into a disaster or cancel her feeling because others face larger difficulties. No food purchase or personal diet information is required."
+      },
+      "concept": {
+        "zh": "感受不需要參加嚴重程度比賽。可以承認小失落，同時選擇合比例、不傷害自己或別人的回應。",
+        "en": "Feelings need not compete in a seriousness contest. A small disappointment can be acknowledged alongside a proportionate, non-harmful response."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句旁白能同時容納感受和下一步？",
+            "en": "Which narration makes room for a feeling and a next step?"
+          },
+          "options": [
+            {
+              "zh": "我有點失望，現在看看其他選擇",
+              "en": "I am a little disappointed and can look at other options"
+            },
+            {
+              "zh": "原來我很期待這件小事",
+              "en": "I was really looking forward to this small thing"
+            },
+            {
+              "zh": "可以先承認失落，不必立刻變開心",
+              "en": "I can acknowledge disappointment without becoming happy immediately"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "回應可行事情，不代表必須先沒有失望。",
+              "en": "Responding to practical options does not require disappointment to vanish first."
+            },
+            {
+              "zh": "注意期待能幫助理解自己，而不是責怪自己太在意。",
+              "en": "Noticing anticipation supports understanding rather than self-blame for caring."
+            },
+            {
+              "zh": "感受可以留一會，不需表演已經沒事。",
+              "en": "The feeling may remain for a while without performing that everything is fine."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "幫Mochi分開午餐故事的三層。",
+            "en": "Separate three layers of Mochi’s lunch story."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "想要的湯售完",
+                "en": "The wanted soup has sold out"
+              },
+              "right": {
+                "zh": "發生的事情",
+                "en": "What happened"
+              }
+            },
+            {
+              "left": {
+                "zh": "有點失落",
+                "en": "A little disappointment"
+              },
+              "right": {
+                "zh": "可承認的感受",
+                "en": "A feeling to acknowledge"
+              }
+            },
+            {
+              "left": {
+                "zh": "看看其他可行餐點",
+                "en": "Consider other available meals"
+              },
+              "right": {
+                "zh": "可選的實際回應",
+                "en": "An optional practical response"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "理解感受不等於要求店員改規則或搶走別人的食物。只用紙上情境即可。",
+            "en": "Understanding a feeling does not mean demanding changed rules or taking someone’s food. Use the paper scenario only."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "遇到小失落時，我想給自己甚麼提醒？",
+          "en": "What reminder would I give myself about small disappointments?"
+        },
+        "options": [
+          {
+            "zh": "可以留意而不放大",
+            "en": "Notice without exaggerating"
+          },
+          {
+            "zh": "不用和別人比嚴重",
+            "en": "Do not compare seriousness"
+          },
+          {
+            "zh": "有感受也能選下一步",
+            "en": "Feelings and next steps can coexist"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一件虛構的小期待和它改變的情況。",
+          "en": "Draw a small fictional expectation and a change to it."
+        },
+        {
+          "zh": "替人物寫一句承認感受的話。",
+          "en": "Write a sentence acknowledging the character’s feeling."
+        },
+        {
+          "zh": "加兩個合比例的可選回應，不需真的購物。",
+          "en": "Add two proportionate responses without buying anything."
+        }
+      ],
+      "home": {
+        "zh": "我們可以怎樣回應小失望，而不急着說「這有甚麼好難過」？",
+        "en": "How can we respond to small disappointment without immediately asking why it matters?"
+      }
+    },
+    {
+      "day": 19,
+      "unit": 1,
+      "title": {
+        "zh": "別人的情緒詞，我可以再確認",
+        "en": "I can check another person’s emotion words"
+      },
+      "story": {
+        "zh": "活動後，家朗說自己「很激動」。嘉敏以為他生氣，便開始道歉；家朗其實是因為作品終於完成而興奮。Mochi發現同一個詞在不同人和情境中可能有不同意思。嘉敏可以問「你說激動，是很興奮，還是有不舒服的部分？」也要容許家朗說兩種都有、用另一個詞，或暫時不解釋。情緒詞卡是對話的起點，不是替別人作判斷的字典。她可以表達關心，不需要靠語氣、表情或一個詞就完全讀懂對方。",
+        "en": "After an activity, Ka Long describes himself as “worked up.” Ka Man assumes he is angry and begins apologising, but he means he is excited that the work is finally finished. Mochi notices that the same expression can mean different things across people and situations. Ka Man can ask whether he means excitement or whether something feels uncomfortable, while allowing both, another word or no explanation yet. Emotion cards begin conversations rather than act as a dictionary for judging others. Caring does not require perfectly reading someone from a tone, expression or single word."
+      },
+      "concept": {
+        "zh": "同一情緒詞未必對所有人有相同意思。可以用開放而不逼答的方式確認，並接受修正。",
+        "en": "An emotion word may not mean the same thing to everyone. Check without pressure and accept correction."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "嘉敏可以怎樣確認而不限制家朗的答案？",
+            "en": "How could Ka Man check without restricting Ka Long’s answer?"
+          },
+          "options": [
+            {
+              "zh": "你說激動，對你來說是怎樣的感覺？",
+              "en": "What does worked up feel like for you here?"
+            },
+            {
+              "zh": "我可能理解錯了，你想補充嗎？",
+              "en": "I may have misunderstood; would you like to add anything?"
+            },
+            {
+              "zh": "如果現在不想解釋也可以",
+              "en": "It is okay if you do not want to explain now"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "請對方描述，比直接替他決定情緒更準確。",
+              "en": "An invitation to describe is more careful than deciding the emotion for him."
+            },
+            {
+              "zh": "承認可能誤解，能讓修正不變成爭論。",
+              "en": "Admitting possible misunderstanding makes correction easier."
+            },
+            {
+              "zh": "確認不是審問；關心可以與不逼答並存。",
+              "en": "Checking is not interrogation; care can coexist with no pressure to answer."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "整理Mochi的對話工具卡。",
+            "en": "Sort Mochi’s conversation-tool cards."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "我以為你生氣了",
+                "en": "I thought you were angry"
+              },
+              "right": {
+                "zh": "自己的理解，未必正確",
+                "en": "My interpretation, possibly mistaken"
+              }
+            },
+            {
+              "left": {
+                "zh": "我是作品完成後很興奮",
+                "en": "I am excited that the work is finished"
+              },
+              "right": {
+                "zh": "對方補充的描述",
+                "en": "The person’s added description"
+              }
+            },
+            {
+              "left": {
+                "zh": "謝謝你說明，我現在明白多一點",
+                "en": "Thanks for explaining; I understand a little more"
+              },
+              "right": {
+                "zh": "接受修正的回應",
+                "en": "A response accepting correction"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "不要用本課推斷真實同學隱藏的心情；可以問，也要接受不知道。",
+            "en": "Do not use the lesson to infer hidden feelings in real classmates; ask when appropriate and accept not knowing."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "聽到情緒詞時，我想多練習甚麼？",
+          "en": "What would I practise when hearing an emotion word?"
+        },
+        "options": [
+          {
+            "zh": "少一點自動猜測",
+            "en": "Make fewer automatic guesses"
+          },
+          {
+            "zh": "讓對方補充意思",
+            "en": "Let the person add meaning"
+          },
+          {
+            "zh": "接受不知道或被修正",
+            "en": "Accept uncertainty or correction"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選一個虛構詞語，寫兩種可能的情境。",
+          "en": "Choose an expression and write two fictional contexts."
+        },
+        {
+          "zh": "寫一句不逼答的確認問題。",
+          "en": "Write a check-in question without pressure."
+        },
+        {
+          "zh": "加入對方可以說「不是這個意思」的回應空間。",
+          "en": "Leave room for the other person to say that is not what they meant."
+        }
+      ],
+      "home": {
+        "zh": "當我們理解錯別人的感受時，怎樣讓修正成為自然對話？",
+        "en": "How can correcting a misunderstanding about feelings become ordinary conversation?"
+      }
+    },
+    {
+      "day": 20,
+      "unit": 1,
+      "title": {
+        "zh": "情緒偵探站：找線索，留問號",
+        "en": "Feeling detective station: clues and question marks"
+      },
+      "story": {
+        "zh": "Mochi收到三張失去次序的故事卡：一張寫着「準備了很久的遊戲改期」，一張寫着「終於不用今天示範，鬆了一口氣」，另一張寫着「又有點失望，原本想給朋友看看」。Sunny以為後兩張不可能屬於同一個人，嘉敏卻記得不同感受可以同時出現。她把事情、感受和未知分開，再問人物現在想要甚麼：核實新日期、先收好作品，還是安靜一會？這個偵探站不要求猜中別人的內心。第二十天只是一次整理練習，不代表已學完四十天，也不要求先完成前面課節才能參與。",
+        "en": "Mochi receives three shuffled story cards: a game prepared for a long time is postponed; someone feels relieved not to demonstrate today; the same person is disappointed because they wanted to show friends. Sunny assumes the last two cards cannot belong to one person, but Ka Man remembers that feelings can coexist. She separates events, feelings and unknowns, then asks what the character wants now: a confirmed new date, time to put the work away or a quiet moment. This detective station does not require reading minds. Day twenty is a review, not completion of forty days, and earlier lessons are not prerequisites."
+      },
+      "concept": {
+        "zh": "回顧時可把事件、感受、猜想和需要分開。答案可以有問號，也可以容納不只一種感受。",
+        "en": "A review can separate events, feelings, guesses and needs. It may contain question marks and more than one feeling."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "替偵探站放好三張卡。",
+            "en": "Place three cards at the detective station."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "遊戲改期",
+                "en": "The game is postponed"
+              },
+              "right": {
+                "zh": "已知事件",
+                "en": "Known event"
+              }
+            },
+            {
+              "left": {
+                "zh": "輕鬆又失望",
+                "en": "Relieved and disappointed"
+              },
+              "right": {
+                "zh": "可共存的感受",
+                "en": "Feelings that can coexist"
+              }
+            },
+            {
+              "left": {
+                "zh": "新日期是否已確定？",
+                "en": "Is the new date confirmed?"
+              },
+              "right": {
+                "zh": "仍需核實的問題",
+                "en": "A question to verify"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "人物已說出的感受是故事資訊；沒有說出的部分不要自行補成事實。",
+            "en": "Stated feelings are information in the story; unstated parts should not be invented as facts."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "Sunny想幫忙，哪一句能給人物選擇？",
+            "en": "Which offer from Sunny leaves the character a choice?"
+          },
+          "options": [
+            {
+              "zh": "你想先問新日期，還是先休息？",
+              "en": "Would you rather ask about the new date or rest first?"
+            },
+            {
+              "zh": "兩種感受都可以，你想說多一點嗎？",
+              "en": "Both feelings can be here; would you like to say more?"
+            },
+            {
+              "zh": "現在不想解釋也沒關係",
+              "en": "You need not explain right now"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "提供可行選項，不要求情緒先變好。",
+              "en": "Offer feasible options without requiring a better mood first."
+            },
+            {
+              "zh": "邀請而非逼答；不用判斷哪個感受才是真的。",
+              "en": "Invite rather than demand; neither feeling must be declared the real one."
+            },
+            {
+              "zh": "尊重暫時不談，仍可以保持關心。",
+              "en": "Respecting silence can coexist with care."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "整理情緒線索時，我最想帶走哪個習慣？",
+          "en": "Which habit would I carry from sorting feeling clues?"
+        },
+        "options": [
+          {
+            "zh": "分清已知與猜想",
+            "en": "Separate knowns and guesses"
+          },
+          {
+            "zh": "容許感受共存",
+            "en": "Allow coexisting feelings"
+          },
+          {
+            "zh": "先問需要並接受不答",
+            "en": "Ask about needs and accept no answer"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用三張紙卡寫一個虛構事件、兩種感受和一個問題。",
+          "en": "Make cards for a fictional event, two feelings and one question."
+        },
+        {
+          "zh": "檢查有沒有把猜想當成已知。",
+          "en": "Check whether any guess was treated as known."
+        },
+        {
+          "zh": "替人物寫一個可選小回應，不評分心情。",
+          "en": "Write an optional small response without scoring mood."
+        }
+      ],
+      "home": {
+        "zh": "我們可以怎樣一起整理故事線索，而不替對方宣布真正的感受？",
+        "en": "How can we sort story clues together without declaring someone’s true feelings for them?"
+      }
+    },
+    {
+      "day": 21,
+      "unit": 1,
+      "title": {
+        "zh": "一個人坐着，可能有不同需要",
+        "en": "Sitting alone can mean different needs"
+      },
+      "story": {
+        "zh": "圖書館午息時，家朗看見雅琳一個人坐着，便想拉她加入遊戲。他以為一個人一定很孤單，但雅琳其實想安靜看完一頁書；另一旁的文軒則想加入，只是不知道怎樣開口。Mochi把「看得見的位置」和「內心需要」分開：單靠坐在哪裡，不能知道誰想獨處或想有人陪。家朗可以用低壓力的邀請，讓對方接受、拒絕或稍後再來。他不用把每個人拉進同一活動才算友善，也不應因為一次拒絕便永遠不再邀請。",
+        "en": "At library lunch break, Ka Long sees Nga Lam sitting alone and wants to pull her into a game. He assumes being alone means loneliness, but she wants to finish a page quietly. Nearby, Man Hin would like company but is unsure how to ask. Mochi separates visible seating from inner needs: location alone cannot reveal whether someone wants solitude or company. Ka Long can make a low-pressure invitation with room to accept, decline or join later. Kindness need not bring everyone into the same activity, and one refusal need not end all future invitations."
+      },
+      "concept": {
+        "zh": "獨處與孤單不是同一件事；需要也會改變。可以詢問和邀請，不從外觀替人下結論。",
+        "en": "Being alone and feeling lonely are not identical, and needs can change. Ask or invite rather than decide from appearances."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "家朗可以怎樣邀請而不施壓？",
+            "en": "How could Ka Long invite without pressure?"
+          },
+          "options": [
+            {
+              "zh": "我們在玩紙卡，你想加入或稍後再來都可以",
+              "en": "We are playing cards; you can join now or later if you wish"
+            },
+            {
+              "zh": "你想安靜看書，還是想有人陪？不想答也可以",
+              "en": "Would you like quiet reading or company? No need to answer"
+            },
+            {
+              "zh": "這次不想玩也沒關係，下次可以再問",
+              "en": "It is fine not to play this time; I can ask another time"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "說清活動和選擇，讓對方有可行入口。",
+              "en": "Name the activity and choices to offer a workable opening."
+            },
+            {
+              "zh": "詢問不等於要求交代感受，也可以只提供選項。",
+              "en": "Asking need not demand an emotional explanation."
+            },
+            {
+              "zh": "拒絕某次活動不是拒絕整段友誼。",
+              "en": "Declining an activity is not rejecting an entire friendship."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "替圖書館故事分清線索。",
+            "en": "Sort the library story clues."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "一個人坐在書桌",
+                "en": "Sitting at a desk alone"
+              },
+              "right": {
+                "zh": "看得見的情況",
+                "en": "Visible situation"
+              }
+            },
+            {
+              "left": {
+                "zh": "想安靜讀完一頁",
+                "en": "Wants to finish a page quietly"
+              },
+              "right": {
+                "zh": "人物已說明的需要",
+                "en": "A stated need"
+              }
+            },
+            {
+              "left": {
+                "zh": "他一定不喜歡我們",
+                "en": "They must dislike us"
+              },
+              "right": {
+                "zh": "沒有足夠資訊的猜想",
+                "en": "A guess without enough information"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "不要用本課替同學判斷社交能力。若孤單感持續困擾自己，可以找可信任的人談談。",
+            "en": "Do not use this lesson to rate social ability. If loneliness keeps troubling you, consider talking to someone you trust."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "看見別人獨處時，我想記住甚麼？",
+          "en": "What would I remember when seeing someone alone?"
+        },
+        "options": [
+          {
+            "zh": "先問而不是猜",
+            "en": "Ask rather than guess"
+          },
+          {
+            "zh": "邀請可以被拒絕",
+            "en": "Invitations may be declined"
+          },
+          {
+            "zh": "需要可以改變",
+            "en": "Needs can change"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫兩個獨處但需要不同的虛構人物。",
+          "en": "Draw two fictional people alone with different needs."
+        },
+        {
+          "zh": "替每人寫一句有選擇的邀請。",
+          "en": "Write an invitation with choice for each."
+        },
+        {
+          "zh": "不記錄或拍攝真實同學的獨處情況。",
+          "en": "Do not record or photograph real classmates alone."
+        }
+      ],
+      "home": {
+        "zh": "家人需要安靜時，我們怎樣保留關心，同時不把獨處當成拒絕？",
+        "en": "How can we care while allowing quiet time without treating it as rejection?"
+      }
+    },
+    {
+      "day": 22,
+      "unit": 1,
+      "title": {
+        "zh": "笑聲傳來，先別急着替自己定罪",
+        "en": "Hearing laughter is not proof of judgement"
+      },
+      "story": {
+        "zh": "朗讀時，家朗把一個字讀錯，後排剛好有人笑。他臉熱起來，立即認定全班都覺得他很差。Sunny請他先保留幾個未知：誰在笑、為甚麼笑，以及其他同學是否有相同想法，都未必清楚。家朗可以先看回下一句，或請老師稍停協助。他不需要假裝不尷尬，也不必自己調查每個人的心思。如果有人明確持續嘲笑，則要當作需要支援的行為問題，而不是叫他想開一點；一次不確定的聲音與反覆欺凌應分開看待。",
+        "en": "Ka Long misreads a word, and someone at the back happens to laugh. His face feels warm and he concludes the whole class thinks he is bad. Sunny leaves several unknowns open: who laughed, why, and what others thought are not all clear. Ka Long may return to the next sentence or ask the teacher for a pause. He need not pretend embarrassment is absent or investigate everyone’s thoughts. Clear, repeated ridicule is a behaviour requiring support rather than something to dismiss as overthinking; an uncertain sound and repeated bullying should be distinguished."
+      },
+      "concept": {
+        "zh": "尷尬可以被承認，猜測也可以先留問號。不要把未知變成全班的判決，也不要淡化真正反覆的不尊重。",
+        "en": "Embarrassment can be acknowledged while guesses remain uncertain. Avoid turning an unknown into everyone’s verdict or minimising repeated disrespect."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把朗讀情境的三張卡分開。",
+            "en": "Separate three reading-situation cards."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "讀錯一個字並聽到笑聲",
+                "en": "Misread a word and heard laughter"
+              },
+              "right": {
+                "zh": "故事中已知的事情",
+                "en": "Known events in the story"
+              }
+            },
+            {
+              "left": {
+                "zh": "全班都覺得我很差",
+                "en": "Everyone thinks I am bad"
+              },
+              "right": {
+                "zh": "超出線索的結論",
+                "en": "A conclusion beyond the clues"
+              }
+            },
+            {
+              "left": {
+                "zh": "請老師協助繼續或處理嘲笑",
+                "en": "Ask the teacher to help continue or address ridicule"
+              },
+              "right": {
+                "zh": "可選支持",
+                "en": "Optional support"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "不用要求學生忍受嘲笑來證明韌性；也不要索取真人名字或錄音。",
+            "en": "Students need not endure ridicule to prove resilience, and no real names or recordings are needed."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "家朗可以先選哪一個小回應？",
+            "en": "Which small response could Ka Long choose first?"
+          },
+          "options": [
+            {
+              "zh": "指出自己想停一下，再由下一句繼續",
+              "en": "Ask for a pause, then continue from the next sentence"
+            },
+            {
+              "zh": "請老師幫忙讀一次不確定的字",
+              "en": "Ask the teacher to model the uncertain word"
+            },
+            {
+              "zh": "若明確被反覆嘲笑，請老師處理",
+              "en": "If ridicule is clear and repeated, ask the teacher to address it"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "繼續不要求尷尬完全消失，也可選擇稍後再讀。",
+              "en": "Continuing does not require embarrassment to disappear, and reading later remains possible."
+            },
+            {
+              "zh": "求助是學習方法，不是證明能力差。",
+              "en": "Asking for help is a learning method, not proof of poor ability."
+            },
+            {
+              "zh": "不尊重的行為需要支持和處理，不只是改變自己的想法。",
+              "en": "Disrespect needs support and action, not only a change in one’s thoughts."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "尷尬時，我想記得哪個分別？",
+          "en": "Which distinction would I remember when embarrassed?"
+        },
+        "options": [
+          {
+            "zh": "感受與全體判決不同",
+            "en": "A feeling is not everyone’s verdict"
+          },
+          {
+            "zh": "未知與已知不同",
+            "en": "Unknowns differ from knowns"
+          },
+          {
+            "zh": "求助與失敗不同",
+            "en": "Help-seeking differs from failure"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構朗讀故事列一項已知和兩個未知。",
+          "en": "List one known and two unknowns in the fictional story."
+        },
+        {
+          "zh": "寫一句可以請老師協助的話。",
+          "en": "Write a sentence asking for teacher support."
+        },
+        {
+          "zh": "不重演真實尷尬事件，也不測試誰會嘲笑。",
+          "en": "Do not reenact real embarrassment or test who might ridicule someone."
+        }
+      ],
+      "home": {
+        "zh": "孩子說被笑時，我們怎樣認真聽線索和感受，而不立刻說一定是想多了？",
+        "en": "When a child reports laughter, how can we hear clues and feelings without immediate dismissal?"
+      }
+    },
+    {
+      "day": 23,
+      "unit": 1,
+      "title": {
+        "zh": "期待新角色，也可以捨不得舊位置",
+        "en": "A new role can bring excitement and a goodbye"
+      },
+      "story": {
+        "zh": "思晴獲邀加入校刊插畫組，午飯時間要離開一直一起摺紙的朋友。她一邊畫新角色，一邊把舊紙鶴放回筆袋，說自己不知道應不應該開心。糯米以為只要是好消息就只能高興，陽陽卻發現，思晴期待畫畫，也珍惜原來的相處。她不需要選出唯一真實的感受。她可以先問清楚新組的安排，再和朋友商量另一個自願相聚的時間；朋友也可以有不同需要。新機會不必變成對舊朋友的否定，而想念也不表示她選錯了。",
+        "en": "Sze Ching is invited to illustrate the school magazine. Its lunchtime meeting replaces the origami break she used to share with a friend. She sketches a new character, then puts an old paper crane back in her pencil case. Mochi assumes good news must feel entirely happy. Sunny notices two things that matter: drawing and familiar company. Sze Ching need not choose one feeling as the only true one. She can check the new timetable and invite her friend to another mutually suitable break. The friend may have different needs too. Missing an old routine does not prove that accepting a new opportunity was wrong."
+      },
+      "concept": {
+        "zh": "轉變會帶來得到和失去；兩種感受可以同時提供線索，不需互相取消。",
+        "en": "A transition can involve both gains and losses; feelings can offer different clues without cancelling one another."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "替思晴的線索找合適位置。",
+            "en": "Connect each clue in Sze Ching’s transition."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "想畫校刊角色",
+                "en": "Wants to draw magazine characters"
+              },
+              "right": {
+                "zh": "期待的部分",
+                "en": "Something to look forward to"
+              }
+            },
+            {
+              "left": {
+                "zh": "想念摺紙午飯",
+                "en": "Misses origami lunches"
+              },
+              "right": {
+                "zh": "珍惜的舊連結",
+                "en": "A valued earlier connection"
+              }
+            },
+            {
+              "left": {
+                "zh": "未知道每星期開會幾次",
+                "en": "Does not know the weekly meeting frequency"
+              },
+              "right": {
+                "zh": "需要查問的安排",
+                "en": "An arrangement to clarify"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "這不是測試哪種感受較正確；未知安排可以查問，珍惜的事可以承認。",
+            "en": "This is not a test of which feeling is correct. Arrangements can be checked and valued things acknowledged."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "朋友說新時間未必方便，思晴可以怎樣回應？",
+            "en": "The proposed new time may not suit the friend. What could Sze Ching say?"
+          },
+          "options": [
+            {
+              "zh": "問有沒有別的方便時間，也接受暫時沒有",
+              "en": "Ask about another time and accept that none may work yet"
+            },
+            {
+              "zh": "先保留紙鶴作回憶，不要求朋友保證不變",
+              "en": "Keep the crane as a memory without demanding that nothing change"
+            },
+            {
+              "zh": "說明自己期待新組，也會想念一起摺紙",
+              "en": "Explain both the excitement and the missing"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "邀請留有拒絕空間，不把配合當友情考試。",
+              "en": "An invitation leaves room for no; availability is not a friendship test."
+            },
+            {
+              "zh": "珍惜回憶不需要控制另一人的日程。",
+              "en": "Valuing a memory does not require controlling another person’s schedule."
+            },
+            {
+              "zh": "分享並存感受比要求對方解決全部感受更清楚。",
+              "en": "Naming mixed feelings is clearer than asking the friend to solve all of them."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "面對轉變，我想留意哪個角度？",
+          "en": "Which part of a transition would I notice?"
+        },
+        "options": [
+          {
+            "zh": "我期待甚麼",
+            "en": "What I look forward to"
+          },
+          {
+            "zh": "我珍惜甚麼",
+            "en": "What I value already"
+          },
+          {
+            "zh": "還有甚麼未查清",
+            "en": "What still needs checking"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "為虛構新角色畫一個得到和一個改變。",
+          "en": "Draw one gain and one change for a fictional new role."
+        },
+        {
+          "zh": "寫一句包含「也」的雙感受句子。",
+          "en": "Write a two-feeling sentence using “also”."
+        },
+        {
+          "zh": "想一個不要求別人承諾的告別或延續方法。",
+          "en": "Think of a goodbye or continuation that does not demand another person’s promise."
+        }
+      ],
+      "home": {
+        "zh": "有好消息時，我們可否也聽聽孩子捨不得的部分？",
+        "en": "When there is good news, can we also listen to what the child may miss?"
+      }
+    },
+    {
+      "day": 24,
+      "unit": 1,
+      "title": {
+        "zh": "生氣在提醒甚麼，不替行動下命令",
+        "en": "Anger can signal a concern without choosing the action"
+      },
+      "story": {
+        "zh": "分組遊戲時，佩怡發現輪到自己前，規則突然改了。她握緊記分卡，很想把卡撕掉。陽陽沒有叫她立即開心起來，而是陪她把事情分成三格：剛才規則改變、自己覺得不公平、現在可以怎樣處理。佩怡可請老師說清楚規則何時開始，也可先把卡放下，請同伴陪她等一等。若真的有人刻意針對她，需要老師處理，不是只叫她控制情緒。生氣可以提醒她重視公平，卻不要求她傷害物件或別人來證明這份重視。",
+        "en": "During a group game, the rules change just before Pui Yi’s turn. She grips the scorecard and wants to tear it. Sunny does not tell her to become cheerful immediately. Instead they separate three things: the rule changed, it feels unfair, and a next action is still available. Pui Yi can ask the teacher when the new rule takes effect, or put the card down and wait with a companion. If someone is deliberately targeting her, the teacher needs to address the behaviour rather than only asking her to manage emotions. Anger may reveal that fairness matters without requiring damage or harm to prove it."
+      },
+      "concept": {
+        "zh": "感受、關注和行動可以分開；承認生氣不等於批准傷害，也不等於忽略不公平。",
+        "en": "Separate the feeling, concern and action. Acknowledging anger neither approves harm nor dismisses unfairness."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把三種內容分清楚。",
+            "en": "Separate three kinds of statement."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "我現在很生氣",
+                "en": "I feel angry now"
+              },
+              "right": {
+                "zh": "感受",
+                "en": "Feeling"
+              }
+            },
+            {
+              "left": {
+                "zh": "我希望規則一致",
+                "en": "I want consistent rules"
+              },
+              "right": {
+                "zh": "重視的事情",
+                "en": "Something that matters"
+              }
+            },
+            {
+              "left": {
+                "zh": "請老師解釋何時採用新規則",
+                "en": "Ask when the revised rule applies"
+              },
+              "right": {
+                "zh": "可選行動",
+                "en": "Possible action"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "同一感受可能連到不同關注；先查問，不替別人猜定原因。",
+            "en": "The same feeling may relate to different concerns. Ask rather than decide someone else’s reason."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "佩怡想提出公平問題，可以怎樣開始？",
+            "en": "How could Pui Yi raise the fairness concern?"
+          },
+          "options": [
+            {
+              "zh": "說出規則改了哪一點，再問適用時間",
+              "en": "Name the rule change and ask when it applies"
+            },
+            {
+              "zh": "先放下卡，請可信任成人協助表達",
+              "en": "Put down the card and ask a trusted adult to help explain"
+            },
+            {
+              "zh": "把別人的卡搶走才算表達生氣",
+              "en": "Take someone else’s card to prove the anger"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "具體問題較容易讓老師查清安排。",
+              "en": "A specific question helps the teacher check the arrangement."
+            },
+            {
+              "zh": "可以先減少衝動行動的機會，問題仍值得處理。",
+              "en": "Reducing the chance of an impulsive action does not make the issue unimportant."
+            },
+            {
+              "zh": "生氣是真的，搶東西仍會傷害別人；可以另選不傷害的表達。",
+              "en": "The feeling is real, but taking belongings can still harm others; choose another way to express it."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "生氣時，我想試着分開哪兩件事？",
+          "en": "Which distinction would I practise when angry?"
+        },
+        "options": [
+          {
+            "zh": "感受和行動",
+            "en": "Feeling and action"
+          },
+          {
+            "zh": "規則和猜測的動機",
+            "en": "The rule and a guessed motive"
+          },
+          {
+            "zh": "冷靜一下和放棄問題",
+            "en": "Pausing and abandoning the concern"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構遊戲寫一句規則改動。",
+          "en": "Write one fictional game-rule change."
+        },
+        {
+          "zh": "畫三格：感受、關注、可選行動。",
+          "en": "Draw three boxes: feeling, concern and possible action."
+        },
+        {
+          "zh": "加一句請老師查清而非指責同學的問題。",
+          "en": "Add a question asking a teacher to clarify without accusing a classmate."
+        }
+      ],
+      "home": {
+        "zh": "孩子生氣時，我們如何既守住不傷害的界線，也聽見公平問題？",
+        "en": "How can we uphold a no-harm boundary while listening to a child’s fairness concern?"
+      }
+    },
+    {
+      "day": 25,
+      "unit": 1,
+      "title": {
+        "zh": "驚喜與不安可以在同一扇門前",
+        "en": "Surprise and unease can share a doorway"
+      },
+      "story": {
+        "zh": "班主任臨時宣布有插畫家到班分享，凱澄一直喜歡畫畫，卻在聽到要即場提問時縮起肩膀。他以為喜歡這活動就不應該緊張。糯米替故事畫兩扇窗：一扇看見期待的新知，一扇看見還不知道的安排。凱澄發現自己不是不喜歡插畫，而是不清楚每個人是否必須發言。他問老師後知道，可以把問題寫在紙上，也可先聽。他的感受未必立即消失，但選擇變清楚了。喜歡一件事，不等於它的每一個形式都適合自己。",
+        "en": "The teacher announces a surprise visit from an illustrator. Hoi Ching loves drawing, but his shoulders tense when he hears about questions from the class. He assumes he should not feel nervous about an activity he likes. Mochi draws two windows: one looks towards interesting new ideas, the other towards arrangements that are still unknown. Hoi Ching realises the problem is not illustration itself; he does not know whether everyone must speak. After asking, he learns that written questions and listening are possible. His feelings may not vanish immediately, but his options become clearer. Liking a subject does not mean every participation format suits him."
+      },
+      "concept": {
+        "zh": "喜歡主題與擔心參與方式可以並存；先找出未知的安排，不急着替自己貼標籤。",
+        "en": "Interest in a topic can coexist with concern about its format. Clarify unknown arrangements rather than label yourself."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把故事中的訊息分開。",
+            "en": "Separate the messages in the story."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "很想看插畫家示範",
+                "en": "Wants to see the illustrator demonstrate"
+              },
+              "right": {
+                "zh": "對主題的期待",
+                "en": "Interest in the topic"
+              }
+            },
+            {
+              "left": {
+                "zh": "不知道是否人人要發言",
+                "en": "Does not know whether everyone must speak"
+              },
+              "right": {
+                "zh": "安排上的未知",
+                "en": "Uncertainty about the format"
+              }
+            },
+            {
+              "left": {
+                "zh": "問是否可寫問題",
+                "en": "Asks about written questions"
+              },
+              "right": {
+                "zh": "查清可用選擇",
+                "en": "Clarifying available options"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "緊張不證明不喜歡，也不證明必須退出；查清後仍可選合適方式。",
+            "en": "Nerves prove neither dislike nor a need to leave. After clarifying, choose a workable format."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "凱澄可以怎樣向老師查問？",
+            "en": "What could Hoi Ching ask the teacher?"
+          },
+          "options": [
+            {
+              "zh": "可否先寫問題，或先聽其他人的提問？",
+              "en": "Could I write a question or listen to others first?"
+            },
+            {
+              "zh": "我喜歡畫畫但未知道發言安排，可以說明嗎？",
+              "en": "I like drawing but do not know the speaking arrangement; could you explain?"
+            },
+            {
+              "zh": "有緊張就代表我不適合畫畫嗎？",
+              "en": "Does nervousness mean I am unsuitable for drawing?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "具體提出方式，不需要公開私人原因。",
+              "en": "Ask about a concrete format without disclosing private reasons."
+            },
+            {
+              "zh": "把主題興趣和安排問題分開，老師較容易回應。",
+              "en": "Separating topic interest from arrangements makes the question easier to answer."
+            },
+            {
+              "zh": "一刻感受不能決定能力或方向；可改問活動有哪些參與方法。",
+              "en": "One feeling cannot decide ability or direction; ask instead about participation options."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "遇到驚喜安排，我想先了解甚麼？",
+          "en": "What would I clarify in a surprise activity?"
+        },
+        "options": [
+          {
+            "zh": "我期待哪個部分",
+            "en": "Which part I anticipate"
+          },
+          {
+            "zh": "有甚麼參與方式",
+            "en": "Which formats are available"
+          },
+          {
+            "zh": "哪些未知可以查問",
+            "en": "Which unknowns I can ask about"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫兩扇窗，寫虛構人物的期待和未知。",
+          "en": "Draw two windows for a fictional character’s interest and uncertainty."
+        },
+        {
+          "zh": "替其中一個未知寫具體查問。",
+          "en": "Write a concrete question about one unknown."
+        },
+        {
+          "zh": "設計兩種不必公開私人感受的參與方式。",
+          "en": "Design two participation formats that need no private disclosure."
+        }
+      ],
+      "home": {
+        "zh": "孩子喜歡活動卻緊張時，我們可否先問哪個安排未清楚？",
+        "en": "When a child likes an activity but feels nervous, could we first ask what arrangement is unclear?"
+      }
+    },
+    {
+      "day": 26,
+      "unit": 1,
+      "title": {
+        "zh": "做錯一件事，不等於整個人都很差",
+        "en": "One wrong action is not the whole person"
+      },
+      "story": {
+        "zh": "展板製作時，梓謙忘記把借來的筆蓋好，筆乾了。他說「我真是個很差的人」，不敢告訴組員。糯米把這句話拆開：有一件具體事情發生，可能影響別人，也有可以負責的下一步。梓謙可說明忘了蓋筆，向物主道歉，和老師商量合適補救，而不是自行答應買昂貴物品。他仍可能難過，但不用靠責罵整個自己才算有誠意。物主也不必立即說沒關係。承認行動、聽見影響和參與修補，比把自己判定永遠不好更能幫上忙。",
+        "en": "While making a display, Tsz Him leaves the cap off a borrowed pen and it dries out. He says, “I am a terrible person,” and avoids telling the group. Mochi separates the statement: a specific action happened, someone may be affected, and a responsible next step is possible. Tsz Him can explain, apologise to the owner and discuss a suitable repair with the teacher rather than promise an expensive replacement himself. He may still feel upset, but attacking his whole identity does not prove sincerity. The owner need not immediately say everything is fine. Acknowledging the action, hearing its impact and taking part in repair is more useful than a permanent self-verdict."
+      },
+      "concept": {
+        "zh": "責任聚焦具體行動和修補，不是把整個人定罪；自我尊重與承認影響可以並存。",
+        "en": "Responsibility focuses on an action and repair, not condemning the whole person. Self-respect can coexist with acknowledging impact."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "分清行動、標籤和修補。",
+            "en": "Separate action, label and repair."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "我忘記蓋筆",
+                "en": "I forgot the pen cap"
+              },
+              "right": {
+                "zh": "可說明的行動",
+                "en": "An action that can be described"
+              }
+            },
+            {
+              "left": {
+                "zh": "我永遠都是很差的人",
+                "en": "I am always a terrible person"
+              },
+              "right": {
+                "zh": "過度延伸的自我標籤",
+                "en": "An overextended personal label"
+              }
+            },
+            {
+              "left": {
+                "zh": "向物主說明並商量補救",
+                "en": "Explain to the owner and discuss repair"
+              },
+              "right": {
+                "zh": "負責任的下一步",
+                "en": "A responsible next step"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "不必淡化影響，也不把錯誤擴展成對一生的評價。",
+            "en": "Do not minimise the impact or expand a mistake into a judgement about a lifetime."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "怎樣表達責任而不逼對方安慰自己？",
+            "en": "How can Tsz Him take responsibility without demanding reassurance?"
+          },
+          "options": [
+            {
+              "zh": "我忘了蓋筆，可能影響你使用；我們可商量怎樣補救嗎？",
+              "en": "I forgot the cap and affected its use; can we discuss a suitable repair?"
+            },
+            {
+              "zh": "我很差，你要立即說我不是",
+              "en": "I am terrible; you must tell me I am not"
+            },
+            {
+              "zh": "先請老師協助了解物主需要及合適處理",
+              "en": "Ask the teacher to help understand the owner’s needs and an appropriate response"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "說明行動和影響，把空間留給對方回應。",
+              "en": "Name the action and impact while leaving room for a response."
+            },
+            {
+              "zh": "這把安慰責任推給受影響的人；可另找可信任成人支持自己的感受。",
+              "en": "This places reassurance on the affected person; seek separate trusted-adult support for feelings."
+            },
+            {
+              "zh": "求助可避免匆忙作不合適承諾，不代表逃避責任。",
+              "en": "Support can prevent unsuitable promises without avoiding responsibility."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "犯錯後，我想練習哪個區分？",
+          "en": "Which distinction would I practise after a mistake?"
+        },
+        "options": [
+          {
+            "zh": "行動和整個人的價值",
+            "en": "An action and a person’s worth"
+          },
+          {
+            "zh": "道歉和要求被安慰",
+            "en": "Apologising and demanding reassurance"
+          },
+          {
+            "zh": "負責和作過大承諾",
+            "en": "Responsibility and excessive promises"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫一個虛構小錯誤，不使用真實私事。",
+          "en": "Write a fictional small mistake, not a private incident."
+        },
+        {
+          "zh": "把「我是……的人」改成「我做了……」。",
+          "en": "Change “I am this kind of person” into “I did this”."
+        },
+        {
+          "zh": "加一個尊重對方和可求助的修補步驟。",
+          "en": "Add a repair step that respects the other person and allows support."
+        }
+      ],
+      "home": {
+        "zh": "孩子犯錯時，我們可否指明行動和補救，而不用「你成日都係咁」來定義他？",
+        "en": "When a child makes a mistake, could we name the action and repair rather than define them by “you always do this”?"
+      }
+    },
+    {
+      "day": 27,
+      "unit": 1,
+      "title": {
+        "zh": "完成之後，感受未必像想像中熱鬧",
+        "en": "Finishing may feel quieter than expected"
+      },
+      "story": {
+        "zh": "合唱演出結束，大家都說應該很興奮，思彤卻只想安靜喝水。她排練了很久，擔心沒有大笑就代表自己不珍惜成果。陽陽陪她回看今天：早上趕着集合、台上很專注、之後突然安靜下來。她可以同時有滿足、疲累，或暫時還說不清的感受，不必演出另一場開心給人看。糯米提議留一個小記號記住演出，再選稍後分享或先休息。如果不舒服持續或令生活困難，可向可信任成人求助；單一次安靜反應不能用來判斷健康或投入程度。",
+        "en": "After the choir performance, everyone says they must be excited, but Sze Tung wants to drink water quietly. She rehearsed for weeks and worries that not laughing means she does not value the achievement. Sunny reviews the day: a rushed assembly, intense attention on stage and a sudden quiet afterwards. Satisfaction, tiredness or feelings not yet named may coexist. She need not perform happiness for others. Mochi suggests keeping a small reminder of the event, then choosing rest or later sharing. Persistent discomfort or difficulty in everyday life deserves trusted-adult support; one quiet response cannot determine health or how much the event mattered."
+      },
+      "concept": {
+        "zh": "成果不規定應有哪種感受；可承認當下狀態，不用用表情證明珍惜。",
+        "en": "An achievement does not prescribe a feeling. Acknowledge the present state without using expressions to prove appreciation."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "同學問為何不興奮，思彤可以怎樣說？",
+            "en": "A classmate asks why she is not excited. What could Sze Tung say?"
+          },
+          "options": [
+            {
+              "zh": "我很珍惜這次演出，也想先安靜一下",
+              "en": "I value the performance and want some quiet first"
+            },
+            {
+              "zh": "我還未想好怎樣形容，稍後再說",
+              "en": "I have not found the words yet; perhaps later"
+            },
+            {
+              "zh": "如果不大笑，就一定是不開心",
+              "en": "If I am not laughing, I must be unhappy"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "珍惜和安靜不矛盾，也不用交代私人細節。",
+              "en": "Appreciation and quiet are compatible; private details are unnecessary."
+            },
+            {
+              "zh": "不知道也是目前線索，不需要立即找標準答案。",
+              "en": "Not knowing is a current clue; an immediate standard answer is not required."
+            },
+            {
+              "zh": "表情不是完整證據，不能由它推斷唯一感受。",
+              "en": "An expression is incomplete evidence and cannot establish one feeling."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把演出後的線索分類。",
+            "en": "Classify the after-performance clues."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "想安靜喝水",
+                "en": "Wants to drink water quietly"
+              },
+              "right": {
+                "zh": "當下可表達的需要",
+                "en": "A present need that can be expressed"
+              }
+            },
+            {
+              "left": {
+                "zh": "沒有大笑就是不珍惜",
+                "en": "No laughter means no appreciation"
+              },
+              "right": {
+                "zh": "不必要的感受規則",
+                "en": "An unnecessary rule about feelings"
+              }
+            },
+            {
+              "left": {
+                "zh": "稍後再分享一個片段",
+                "en": "Share a moment later"
+              },
+              "right": {
+                "zh": "可選的參與方式",
+                "en": "An optional way to participate"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "這不是健康篩查；長期困擾可求助，沒有單一表情測試。",
+            "en": "This is not health screening; ongoing difficulty deserves support, not a single-expression test."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "完成大事後，我想給自己甚麼空間？",
+          "en": "What space would I allow after a big event?"
+        },
+        "options": [
+          {
+            "zh": "不用立即形容",
+            "en": "No need to name everything immediately"
+          },
+          {
+            "zh": "可以先休息",
+            "en": "Rest can come first"
+          },
+          {
+            "zh": "用自己的方式紀念",
+            "en": "Remember it in my own way"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構演出畫一個安靜的結尾。",
+          "en": "Draw a quiet ending to a fictional performance."
+        },
+        {
+          "zh": "寫兩種可並存的感受或需要。",
+          "en": "Write two feelings or needs that could coexist."
+        },
+        {
+          "zh": "設計一句不要求開心表情的祝賀。",
+          "en": "Design congratulations that do not demand a happy expression."
+        }
+      ],
+      "home": {
+        "zh": "孩子完成重要事情後，我們可否先問想休息還是分享，而不是要求立即興奮？",
+        "en": "After an important event, could we ask whether the child wants rest or sharing rather than immediate excitement?"
+      }
+    },
+    {
+      "day": 28,
+      "unit": 1,
+      "title": {
+        "zh": "找不到重要物件，先分清擔心和線索",
+        "en": "When something important is missing, separate worry from clues"
+      },
+      "story": {
+        "zh": "小息後，雅晴找不到朋友送的小書籤。她想到可能永遠失去了，心裏又急又難過。糯米沒有保證一定找得回，只問最後確定看見它在哪裏。雅晴記得放在閱讀桌上，後來有把書收入袋。她可先在自己的書本和獲准地方找，再請老師協助查看失物安排，不翻別人的書包或指責同學。即使書籤只是紙，對她仍可能很重要。有人陪她整理線索，不等於要立刻消除難過；結果未知時，感受也可以被認真聽見。",
+        "en": "After break, Nga Ching cannot find a bookmark her friend gave her. She imagines losing it forever and feels both rushed and sad. Mochi does not promise it will be found. He asks where she last definitely saw it. She remembers the reading table and later packing her book. She can check her own book and permitted places, then ask the teacher about lost-property arrangements, without searching classmates’ bags or accusing anyone. A paper object can still matter greatly to her. Company in organising clues does not require sadness to disappear immediately; feelings can be taken seriously while the outcome remains unknown."
+      },
+      "concept": {
+        "zh": "物件的意義由人經歷而來；承認擔心，同時只按已有線索和許可尋找。",
+        "en": "An object’s meaning comes from experience. Acknowledge worry while searching only from available clues and with permission."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把雅晴的想法放到合適位置。",
+            "en": "Place Nga Ching’s thoughts in suitable categories."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "最後在閱讀桌看過",
+                "en": "Last saw it at the reading table"
+              },
+              "right": {
+                "zh": "記得的線索",
+                "en": "A remembered clue"
+              }
+            },
+            {
+              "left": {
+                "zh": "一定有人故意拿走",
+                "en": "Someone definitely took it deliberately"
+              },
+              "right": {
+                "zh": "未有證據的推斷",
+                "en": "An inference without evidence"
+              }
+            },
+            {
+              "left": {
+                "zh": "這是朋友送的，我很珍惜",
+                "en": "It was a friend’s gift and matters to me"
+              },
+              "right": {
+                "zh": "物件的個人意義",
+                "en": "The object’s personal meaning"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "不以價錢判斷感受，也不把擔心當成指控別人的證據。",
+            "en": "Price does not determine feelings, and worry is not evidence for accusing someone."
+          }
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "安排一條尊重界線的尋找路線。",
+            "en": "Arrange a search that respects boundaries."
+          },
+          "items": [
+            {
+              "zh": "回想最後確定的位置和自己的移動",
+              "en": "Recall the last known location and one’s own movements"
+            },
+            {
+              "zh": "只查自己的物品和獲准位置",
+              "en": "Check only one’s belongings and permitted places"
+            },
+            {
+              "zh": "仍未找到時請老師協助失物程序",
+              "en": "Ask the teacher about lost-property procedures if still missing"
+            }
+          ],
+          "explanation": {
+            "zh": "找到與否都不能保證；不用翻找他人物品，也不用獨自離開校園。",
+            "en": "Finding it is not guaranteed. Do not search others’ belongings or leave school alone."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "東西不見時，我想記得哪件事？",
+          "en": "What would I remember when something is missing?"
+        },
+        "options": [
+          {
+            "zh": "先找已知線索",
+            "en": "Start with known clues"
+          },
+          {
+            "zh": "不把焦急變成指控",
+            "en": "Do not turn urgency into accusation"
+          },
+          {
+            "zh": "可以表達物件很重要",
+            "en": "I can say why the object matters"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一張虛構書籤和最後看見的位置。",
+          "en": "Draw a fictional bookmark and its last known location."
+        },
+        {
+          "zh": "寫一條線索和一個未知。",
+          "en": "Write a clue and an unknown."
+        },
+        {
+          "zh": "設計一句陪伴話，不保證一定找回。",
+          "en": "Design a supportive sentence without promising it will be found."
+        }
+      ],
+      "home": {
+        "zh": "孩子不見小物件時，我們能否先聽它的意義，而不是只說不值錢？",
+        "en": "When a child loses a small object, could we hear its meaning rather than only say it is inexpensive?"
+      }
+    },
+    {
+      "day": 29,
+      "unit": 1,
+      "title": {
+        "zh": "同一件事，感受可以隨時間改變",
+        "en": "Feelings about one event can change over time"
+      },
+      "story": {
+        "zh": "早上知道未能入選朗讀隊時，柏琳很失望。午飯和朋友談了一會，她仍在意結果，但開始好奇下次可以怎樣準備。放學看見選拔海報，她又有點難過，以為之前的好轉全是假。陽陽畫一條有轉彎的小路，說前後感受不同不代表哪次不真實。新的提醒、陪伴和時間都可能影響當下。柏琳可承認再次失望，也保留中午想過的問題，不必強迫線條一直向上。這是理解故事的時間線，不要求記錄真實心情或用曲線判斷健康。",
+        "en": "In the morning, Pak Lam feels disappointed about not joining the reading team. After talking with a friend at lunch, the result still matters, but she wonders how to prepare next time. Seeing the selection poster after school brings sadness again, and she assumes the lunchtime change was false. Sunny draws a winding path: different feelings at different times need not make either experience untrue. Reminders, company and time can affect the moment. Pak Lam can acknowledge renewed disappointment while keeping the question she formed earlier. The line need not always rise. This fictional timeline does not require personal mood tracking or use a curve to judge health."
+      },
+      "concept": {
+        "zh": "感受可以反覆而仍真實；看時間和新線索，不把再次難過當作所有學習歸零。",
+        "en": "Feelings can return and still be real. Notice timing and new clues without treating renewed sadness as erased learning."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "按故事時間排列，不按哪種感受較好排列。",
+            "en": "Arrange by story time, not by which feeling is better."
+          },
+          "items": [
+            {
+              "zh": "早上知道選拔結果，感到失望",
+              "en": "Morning: hears the result and feels disappointed"
+            },
+            {
+              "zh": "午飯談過後，也想到下次的問題",
+              "en": "Lunch: after talking, considers a question for next time"
+            },
+            {
+              "zh": "放學看見海報，再次有點難過",
+              "en": "After school: sees the poster and feels sad again"
+            }
+          ],
+          "explanation": {
+            "zh": "次序只是故事時間，不是每個人的標準情緒路線。",
+            "en": "This sequence is story time, not a standard emotional pathway for everyone."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "柏琳再次難過，可以怎樣理解？",
+            "en": "How could Pak Lam understand sadness returning?"
+          },
+          "options": [
+            {
+              "zh": "海報又提醒我在意的事，中午的想法仍可保留",
+              "en": "The poster reminded me of something important; the lunchtime idea can remain"
+            },
+            {
+              "zh": "感受沒一直改善，就代表完全沒進步",
+              "en": "Unless feelings improve continuously, no learning happened"
+            },
+            {
+              "zh": "我可以找人陪一下，不用重新證明自己沒事",
+              "en": "I can seek company without proving I am fine again"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "新的觸發和舊的學習可以同時存在。",
+              "en": "A new reminder can coexist with earlier learning."
+            },
+            {
+              "zh": "成長不是單向情緒曲線，也不能由一天判定。",
+              "en": "Growth is not a one-way emotion curve or a verdict from one day."
+            },
+            {
+              "zh": "支持可再次提出，不因之前談過就用完。",
+              "en": "Support can be requested again; an earlier conversation does not exhaust it."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "感受又回來時，我想記得甚麼？",
+          "en": "What would I remember when a feeling returns?"
+        },
+        "options": [
+          {
+            "zh": "留意新的提醒",
+            "en": "Notice a new reminder"
+          },
+          {
+            "zh": "以前的學習沒有消失",
+            "en": "Earlier learning remains"
+          },
+          {
+            "zh": "可以再次找支持",
+            "en": "Support can be sought again"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫三格虛構時間線，不寫真人心情。",
+          "en": "Draw a three-panel fictional timeline without real mood entries."
+        },
+        {
+          "zh": "每格加一項事情和一個可能感受。",
+          "en": "Add an event and possible feeling to each panel."
+        },
+        {
+          "zh": "寫一句容許轉彎而不評分的陪伴話。",
+          "en": "Write a supportive sentence allowing turns without a score."
+        }
+      ],
+      "home": {
+        "zh": "孩子再提同一件失望時，我們可否繼續聽，而不是說不是已經談完了嗎？",
+        "en": "When a child revisits a disappointment, could we listen rather than say it has already been discussed?"
+      }
+    },
+    {
+      "day": 30,
+      "unit": 1,
+      "title": {
+        "zh": "表情漫畫缺一格，先留下問號",
+        "en": "When a comic lacks a panel, leave a question mark"
+      },
+      "story": {
+        "zh": "情緒漫畫站有三張圖：阿澄望着一張紙、低下頭、然後把紙放進袋。小組很快說他考試不合格，卻沒看見紙上內容。糯米把第四格留白，讓大家畫不同可能：可能是活動改期，也可能是在想怎樣回覆邀請，還可能只是找地方放紙。陽陽問，有甚麼是看見的，有甚麼是自己補上的？學生可以提出多個解釋，再選一句不預設答案的查問。漫畫不需要最後揭曉唯一感受；看不清時保留問號，是尊重別人內在經驗的一部分。",
+        "en": "At an emotion-comic station, three panels show Ching looking at a sheet, lowering his head and putting it in a bag. The group quickly says he failed a test, though the page is unreadable. Mochi leaves a fourth panel blank for alternatives: an event might have moved, Ching might be considering an invitation, or he may simply need somewhere to put the paper. Sunny asks what was seen and what was added by imagination. Learners can generate possibilities and choose a question that does not presume the answer. The comic need not reveal one final feeling; leaving uncertainty respects someone else’s inner experience."
+      },
+      "concept": {
+        "zh": "外在行動不等於完整內心；把觀察、可能解釋和查問分開。",
+        "en": "An outward action is not the whole inner experience. Separate observation, possible interpretation and a checking question."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把漫畫句子分到三類。",
+            "en": "Sort the comic statements into three kinds."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "他把紙放進袋",
+                "en": "He puts the paper in a bag"
+              },
+              "right": {
+                "zh": "畫面可見的觀察",
+                "en": "An observation visible in the panel"
+              }
+            },
+            {
+              "left": {
+                "zh": "也許他在想怎樣回覆",
+                "en": "Perhaps he is considering a reply"
+              },
+              "right": {
+                "zh": "標明不確定的解釋",
+                "en": "An explicitly uncertain interpretation"
+              }
+            },
+            {
+              "left": {
+                "zh": "你想說說這張紙的事，還是先不用？",
+                "en": "Would you like to talk about the paper, or not now?"
+              },
+              "right": {
+                "zh": "留有選擇的查問",
+                "en": "A question that leaves choice"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "不以外表猜診斷，也不要求真實同學解釋自己的表情。",
+            "en": "Do not infer a diagnosis from appearance or require real classmates to explain their expressions."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句話最保留阿澄的選擇？",
+            "en": "Which sentence best preserves Ching’s choice?"
+          },
+          "options": [
+            {
+              "zh": "如果你想說，我可以聽；現在不說也可以",
+              "en": "If you want to talk, I can listen; not now is fine"
+            },
+            {
+              "zh": "你一定很傷心，不要再否認",
+              "en": "You must be sad; stop denying it"
+            },
+            {
+              "zh": "我只看到你收起紙，還不知道發生甚麼",
+              "en": "I only saw you put away the paper; I do not know what happened"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "邀請不是逼問，對方不需用私人資料交換關心。",
+              "en": "An invitation is not interrogation; care does not require private disclosure."
+            },
+            {
+              "zh": "替別人定義感受可能令他更難表達。",
+              "en": "Defining someone else’s feeling can make expression harder."
+            },
+            {
+              "zh": "說清觀察界線，避免把猜測當事實。",
+              "en": "Name the observation’s limits rather than treating a guess as fact."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "看別人的反應時，我想練習甚麼？",
+          "en": "What would I practise when noticing another person’s response?"
+        },
+        "options": [
+          {
+            "zh": "先說看見的事",
+            "en": "Name what is visible first"
+          },
+          {
+            "zh": "多想一個可能",
+            "en": "Consider another possibility"
+          },
+          {
+            "zh": "允許對方不回答",
+            "en": "Allow the person not to answer"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫三格無字虛構漫畫，不畫真人。",
+          "en": "Draw three wordless fictional panels, not a real person."
+        },
+        {
+          "zh": "在第四格列兩個可能，不選唯一答案。",
+          "en": "List two possibilities in a fourth panel without a single answer."
+        },
+        {
+          "zh": "寫一句可拒絕的關心邀請。",
+          "en": "Write a care invitation that can be declined."
+        }
+      ],
+      "home": {
+        "zh": "我們能否把「你一定是……」換成容許不同答案的查問？",
+        "en": "Could we replace “you must be feeling…” with a question allowing different answers?"
+      }
+    },
+    {
+      "day": 31,
+      "unit": 1,
+      "title": {
+        "zh": "想分享開心，也給別人回應的空間",
+        "en": "Share joy while leaving room for another response"
+      },
+      "story": {
+        "zh": "樂晴的畫被選作班刊封面，她很想立即告訴好友。好友剛完成一份困難功課，只回了一句「哦，幾好」。樂晴覺得自己的開心像被潑冷水，想問對方是不是妒忌。糯米提醒她，短回應可以有很多原因，不能直接證明別人不支持。她可以說自己很想分享，問現在是否方便看一眼；也可先找另一位願意聽的人或自己留下小記號。她的喜悅值得存在，朋友也不需要表演同一種興奮。分享不必變成誰夠不夠好朋友的測試。",
+        "en": "Lok Ching’s drawing is chosen for the class-magazine cover, and she wants to tell her friend immediately. The friend has just finished difficult homework and replies briefly. Lok Ching feels deflated and wonders whether the friend is jealous. Mochi notes that a short response has several possible explanations and does not prove a lack of support. She can say she would like to share and ask whether now is convenient, or find another willing listener or keep a small personal reminder. Her joy deserves room, while the friend need not perform identical excitement. Sharing does not need to become a test of friendship."
+      },
+      "concept": {
+        "zh": "自己的喜悅和別人的當下狀態可同時被尊重；先查是否方便，不用回應強度判定友情。",
+        "en": "Respect both one’s joy and another person’s current circumstances. Check availability rather than judge friendship by response intensity."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句邀請較保留雙方空間？",
+            "en": "Which invitation leaves room for both people?"
+          },
+          "options": [
+            {
+              "zh": "我很想分享封面，現在方便看一下嗎？",
+              "en": "I would love to share the cover; is now a good time?"
+            },
+            {
+              "zh": "你不夠興奮，一定是妒忌我",
+              "en": "You are not excited enough, so you must be jealous"
+            },
+            {
+              "zh": "你先休息，我稍後再問；我也可先記下開心的部分",
+              "en": "Rest first and I can ask later; I can also note what I enjoyed"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "說明自己的願望，也容許現在不方便。",
+              "en": "Name the wish while allowing an inconvenient moment."
+            },
+            {
+              "zh": "從短回應猜動機可能造成不必要指控。",
+              "en": "Inferring motive from a brief response can create an unwarranted accusation."
+            },
+            {
+              "zh": "延後分享不取消喜悅，也不要求朋友立即配合。",
+              "en": "Later sharing does not erase joy or require immediate compliance."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把分享中的三件事分開。",
+            "en": "Separate three parts of sharing."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "我很開心，想有人聽",
+                "en": "I am happy and want someone to listen"
+              },
+              "right": {
+                "zh": "可表達的需要",
+                "en": "A need that can be expressed"
+              }
+            },
+            {
+              "left": {
+                "zh": "朋友只說了短句",
+                "en": "The friend gave a short reply"
+              },
+              "right": {
+                "zh": "已知的回應",
+                "en": "A known response"
+              }
+            },
+            {
+              "left": {
+                "zh": "他一定不支持我",
+                "en": "The friend definitely does not support me"
+              },
+              "right": {
+                "zh": "還未確認的推斷",
+                "en": "An unconfirmed inference"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "可以為短回應感到失望，同時保留其他解釋。",
+            "en": "Disappointment about a short reply can coexist with other possible explanations."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "分享好消息時，我想留意甚麼？",
+          "en": "What would I notice when sharing good news?"
+        },
+        "options": [
+          {
+            "zh": "清楚表達想分享",
+            "en": "Express that I want to share"
+          },
+          {
+            "zh": "先問是否方便",
+            "en": "Ask whether the time works"
+          },
+          {
+            "zh": "不替別人猜定動機",
+            "en": "Avoid deciding another person’s motive"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構封面畫一個慶祝小記號。",
+          "en": "Draw a celebration mark for a fictional cover."
+        },
+        {
+          "zh": "寫一句可以回答「稍後」的分享邀請。",
+          "en": "Write an invitation that allows “later”."
+        },
+        {
+          "zh": "列兩個短回應的可能原因，不點名真人。",
+          "en": "List two possible reasons for a brief response without naming real people."
+        }
+      ],
+      "home": {
+        "zh": "孩子分享開心時，家人如何清楚表示願意聽，若現在不便也給出誠實回應？",
+        "en": "When a child shares joy, how can family show willingness to listen and respond honestly if now is inconvenient?"
+      }
+    },
+    {
+      "day": 32,
+      "unit": 1,
+      "title": {
+        "zh": "別人的情緒很大，我也可以先找自己的感受",
+        "en": "When another person’s emotion is loud, notice my own feeling too"
+      },
+      "story": {
+        "zh": "小組收到活動改期消息，一位同學很生氣，說大家都應該一起投訴。美琪原本有點失望，也有些鬆一口氣，因為多了準備時間。她怕說出不同感受會被當作不支持朋友。糯米提醒她，理解同學失望，不需要把自己的感受改成一樣。她可以說「我明白你很在意，我也失望，但對多一點時間有另一種感覺」。小組仍可查清改期原因和可行安排，不用先決定哪個人反應才正確。感受可以不同，尊重和共同查問仍可繼續。",
+        "en": "An activity is postponed, and one group member is angry and says everyone should complain together. Mei Kei feels disappointed but also relieved to have more preparation time. She fears that a different response would seem disloyal. Mochi explains that understanding someone’s disappointment does not require an identical feeling. Mei Kei can acknowledge what matters to her classmate while naming her own mixed response. The group can still check the reason for postponement and available arrangements without first deciding whose reaction is correct. Feelings may differ while respect and shared questions continue. No one needs to disclose more than they want in order to belong."
+      },
+      "concept": {
+        "zh": "同理不是複製別人的情緒；可以承認對方感受，同時保留自己的不同線索。",
+        "en": "Empathy does not require copying another person’s emotion. Acknowledge theirs while keeping room for one’s own clues."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "美琪可以怎樣表達不同而不否定同學？",
+            "en": "How could Mei Kei express a difference without dismissing the classmate?"
+          },
+          "options": [
+            {
+              "zh": "我知道你期待今天；我也失望，另外有點鬆一口氣",
+              "en": "I know you looked forward to today; I am disappointed and also a little relieved"
+            },
+            {
+              "zh": "你生氣很無聊，只有我才合理",
+              "en": "Your anger is silly; only my response is reasonable"
+            },
+            {
+              "zh": "我們感受不同，也可以一起查清新安排",
+              "en": "Our feelings differ, and we can still check the new arrangements together"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "承認兩邊，不把感受變成競賽。",
+              "en": "Acknowledge both sides without making feelings compete."
+            },
+            {
+              "zh": "自己的感受合理，不代表要貶低另一人。",
+              "en": "A valid personal feeling does not require belittling another person."
+            },
+            {
+              "zh": "共同辦事不需要每個人的情緒完全相同。",
+              "en": "Working together does not require identical emotions."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把三種回應分清。",
+            "en": "Distinguish three responses."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "聽見對方很在意原定活動",
+                "en": "Hear that the original activity mattered"
+              },
+              "right": {
+                "zh": "理解對方",
+                "en": "Understanding the other person"
+              }
+            },
+            {
+              "left": {
+                "zh": "承認自己有鬆一口氣",
+                "en": "Acknowledge personal relief"
+              },
+              "right": {
+                "zh": "覺察自己",
+                "en": "Noticing oneself"
+              }
+            },
+            {
+              "left": {
+                "zh": "要求全組都必須生氣",
+                "en": "Require the whole group to be angry"
+              },
+              "right": {
+                "zh": "把情緒變成壓力",
+                "en": "Turning emotion into pressure"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "不必爭論誰的感受正常；如果有辱罵或威嚇，應找老師支持。",
+            "en": "There is no need to debate whose feeling is normal; insults or threats call for teacher support."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "別人反應強烈時，我想保留甚麼？",
+          "en": "What would I preserve when someone reacts strongly?"
+        },
+        "options": [
+          {
+            "zh": "理解而不模仿",
+            "en": "Understanding without copying"
+          },
+          {
+            "zh": "自己的感受空間",
+            "en": "Space for my own feeling"
+          },
+          {
+            "zh": "一起查問的可能",
+            "en": "The possibility of checking together"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫兩個虛構角色對同一改期消息的反應。",
+          "en": "Draw two fictional reactions to one postponement."
+        },
+        {
+          "zh": "各寫一個在意的事情，不評高低。",
+          "en": "Name what matters to each without ranking."
+        },
+        {
+          "zh": "寫一句承認不同又可合作的話。",
+          "en": "Write a sentence allowing difference and cooperation."
+        }
+      ],
+      "home": {
+        "zh": "一家人對同一消息反應不同時，可否不要求孩子跟成人有相同感受？",
+        "en": "When family reacts differently to news, could we avoid requiring a child to feel what adults feel?"
+      }
+    },
+    {
+      "day": 33,
+      "unit": 1,
+      "title": {
+        "zh": "心情也需要準確的字幕",
+        "en": "Giving feelings accurate captions"
+      },
+      "story": {
+        "zh": "欣怡為班級表演準備了很久，最後卻只說「今日好差」。糯米請她替三格漫畫加字幕：早上忘記台詞時，她是慌張；同伴陪她再練一次時，她有一點安心；演出後發現自己漏了一句，她既失望，也慶幸自己沒有放棄。欣怡發現，一個「差」字把整天的不同經驗擠在一起。她不必把字幕全部改成正面，也不需要告訴全班。她可以選一格，以「發生了甚麼、我可能感到甚麼」來描述，或只替虛構人物寫字幕。較準確的詞語，是理解經驗的工具，不是情緒考試的標準答案。",
+        "en": "Yan prepared for a class performance but described the whole day as bad. Mochi invited her to caption three comic panels. Forgetting a line during rehearsal felt alarming. Practising again with a teammate brought some relief. After the performance, noticing a missed sentence brought disappointment alongside relief that she had continued. One broad word had hidden several different experiences. Yan did not need to make every caption positive or share it with the class. She could describe one event and a possible feeling, or write about a fictional character instead. More precise language offers clues about experience; it is not a test with one correct emotional answer."
+      },
+      "concept": {
+        "zh": "先描述事件，再試用情緒詞；同一刻可以有多種感受，詞語也可以修改。",
+        "en": "Describe the event, then try a feeling word. Several feelings can coexist, and labels can be revised."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把描述配到它提供的線索。",
+            "en": "Match each description to its kind of clue."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "我漏了一句台詞。",
+                "en": "I missed a line."
+              },
+              "right": {
+                "zh": "可觀察的事件",
+                "en": "Observable event"
+              }
+            },
+            {
+              "left": {
+                "zh": "我可能有點失望。",
+                "en": "I might feel disappointed."
+              },
+              "right": {
+                "zh": "暫時的感受描述",
+                "en": "Tentative feeling description"
+              }
+            },
+            {
+              "left": {
+                "zh": "我想找人陪我再練。",
+                "en": "I want someone to rehearse with me."
+              },
+              "right": {
+                "zh": "可能需要的支持",
+                "en": "Possible support needed"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "事件、感受和支持可以分開寫；不需要由一個事件猜出別人的全部感受。",
+            "en": "Event, feeling and support can be written separately. One event cannot reveal everything another person feels."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "欣怡不知道應該選哪個情緒詞，可以怎樣做？",
+            "en": "What can Yan do if no feeling word seems exact?"
+          },
+          "options": [
+            {
+              "zh": "選最正面的詞才算完成。",
+              "en": "Choose the most positive word to finish."
+            },
+            {
+              "zh": "用「可能」或兩個詞，也可以暫時不選。",
+              "en": "Use maybe or two words, or leave it open."
+            },
+            {
+              "zh": "讓同伴替她決定唯一答案。",
+              "en": "Let a peer decide the only answer."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "活動不是正面情緒比賽，不需要改寫真實或虛構的經驗。",
+              "en": "This is not a positivity contest; experiences need not be rewritten."
+            },
+            {
+              "zh": "保留不確定，往往比勉強貼上標籤更準確。",
+              "en": "Keeping uncertainty can be more accurate than forcing a label."
+            },
+            {
+              "zh": "同伴可以提供詞語，但感受不由別人裁定。",
+              "en": "Peers may suggest words, but they cannot decide another person's feelings."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "哪種描述方式較方便你練習？",
+          "en": "Which description format would you like to practise?"
+        },
+        "options": [
+          {
+            "zh": "漫畫字幕",
+            "en": "Comic captions"
+          },
+          {
+            "zh": "事件與感受分兩行",
+            "en": "Separate event and feeling lines"
+          },
+          {
+            "zh": "先用可能，不急著定義",
+            "en": "Start with maybe"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫三個空格，使用虛構的一天。",
+          "en": "Draw three boxes for a fictional day."
+        },
+        {
+          "zh": "為其中一格寫事件和一至兩個可能的感受。",
+          "en": "Caption one event and one or two possible feelings."
+        },
+        {
+          "zh": "看看字幕是否留有不同解釋；不必分享私人經驗。",
+          "en": "Check that other interpretations remain possible; no private sharing is required."
+        }
+      ],
+      "home": {
+        "zh": "一起替虛構漫畫寫兩種不同但合理的情緒字幕。",
+        "en": "Create two different plausible emotional captions for a fictional comic."
+      }
+    },
+    {
+      "day": 34,
+      "unit": 1,
+      "title": {
+        "zh": "道歉之後，感受未必立即改變",
+        "en": "An apology does not reset feelings"
+      },
+      "story": {
+        "zh": "俊朗不小心弄皺了朋友的畫，立即道歉，也提出幫忙重新整理。朋友說「我知道你不是故意」，但仍然很安靜。俊朗以為道歉沒有用，想一直問對方是否已經不生氣。糯米提醒他，承認歉意和心情恢復，不一定同時發生。朋友可以接受解釋，仍然對作品受損感到失望。俊朗可以完成商量好的修補，給對方空間，而不要求一個笑容作為原諒的證明。這個故事也不需要猜出朋友心裡唯一的答案。學習辨認感受，包括容許事情處理了，感受還需要一些時間，或暫時不想談。",
+        "en": "Chun accidentally creased a friend's drawing. He apologised and offered to help repair it. The friend said they understood it was accidental but stayed quiet. Chun worried that the apology had not worked and wanted to keep asking whether the friend was no longer upset. Mochi explained that acknowledging an apology and feeling better need not happen together. The friend could accept the explanation while remaining disappointed about the drawing. Chun could carry out the agreed repair and allow space without demanding a smile as proof of forgiveness. The story did not require guessing one hidden feeling. Resolving an event does not automatically reset an emotional response."
+      },
+      "concept": {
+        "zh": "處理事件與感受變化可以有不同步伐；道歉不是要求對方立刻開心的交換。",
+        "en": "Repairing an event and changing feelings can move at different speeds. An apology is not a trade for immediate happiness."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "朋友仍然安靜，哪個解釋最保留空間？",
+            "en": "The friend remains quiet. Which explanation leaves room?"
+          },
+          "options": [
+            {
+              "zh": "他一定在報復。",
+              "en": "They must be taking revenge."
+            },
+            {
+              "zh": "他可能仍有感受，也可能不想現在談。",
+              "en": "They may still have feelings or not want to talk now."
+            },
+            {
+              "zh": "他說理解，所以不應該再失望。",
+              "en": "They understood, so they should not feel disappointed."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "安靜不能證明動機，先不要把猜測當事實。",
+              "en": "Quietness does not prove a motive; do not turn a guess into a fact."
+            },
+            {
+              "zh": "容許未知道的部分，也尊重對方的步伐。",
+              "en": "This allows uncertainty and respects the friend's pace."
+            },
+            {
+              "zh": "理解原因不會自動消除失望，兩者可以同時存在。",
+              "en": "Understanding the cause does not automatically remove disappointment."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "配對兩件不同的事。",
+            "en": "Distinguish what each statement describes."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "我會照商量好的方法整理畫紙。",
+                "en": "I will repair the paper as agreed."
+              },
+              "right": {
+                "zh": "可實行的修補",
+                "en": "Practical repair"
+              }
+            },
+            {
+              "left": {
+                "zh": "你現在不想談也可以。",
+                "en": "It is okay not to talk now."
+              },
+              "right": {
+                "zh": "尊重感受步伐",
+                "en": "Respect for emotional pace"
+              }
+            },
+            {
+              "left": {
+                "zh": "他沒有笑，所以一定討厭我。",
+                "en": "They did not smile, so they must hate me."
+              },
+              "right": {
+                "zh": "未確認的推測",
+                "en": "Unconfirmed inference"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "負責任的行動可以繼續，無需迫使對方提供正面的情緒回應。",
+            "en": "Responsible action can continue without requiring a positive emotional response."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "這個故事中，你想先記住哪個提醒？",
+          "en": "Which reminder would you keep from this story?"
+        },
+        "options": [
+          {
+            "zh": "修補和心情是兩件事",
+            "en": "Repair and feelings are different"
+          },
+          {
+            "zh": "安靜不等於一個固定答案",
+            "en": "Quietness has no fixed meaning"
+          },
+          {
+            "zh": "給對方選擇談話時機",
+            "en": "Let the other person choose when to talk"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫出虛構故事的事件和感受兩條線。",
+          "en": "Draw separate event and feeling lines for the fictional story."
+        },
+        {
+          "zh": "標出修補完成的位置，但不替感受設定期限。",
+          "en": "Mark where repair finishes without setting a deadline for feelings."
+        },
+        {
+          "zh": "寫一句不催促原諒的關心說話。",
+          "en": "Write a caring sentence that does not rush forgiveness."
+        }
+      ],
+      "home": {
+        "zh": "用故事人物討論：如何負責任地修補，又不要求對方立即變得開心？",
+        "en": "Using the characters, discuss responsible repair without demanding immediate happiness."
+      }
+    },
+    {
+      "day": 35,
+      "unit": 1,
+      "title": {
+        "zh": "角色的表情，不一定是我的感受",
+        "en": "A character’s expression is not my feeling"
+      },
+      "story": {
+        "zh": "戲劇課中，凱琳演一個生氣的角色，大聲讀出台詞。表演後，同伴問她是不是對大家不滿。凱琳其實覺得好玩，也有點緊張，因為第一次在全班面前表演。糯米拿出兩張卡：「故事角色」和「演出的人」。角色的表情是表演的一部分，演出者的感受則需要由本人選擇是否說明。同伴可以問她想不想談表演經驗，不必根據音量替她下結論。日常生活也可能只有部分線索；表情可以提醒我們關心，但不保證我們猜對。這次練習可以只用虛構角色，不需要表演真實的生氣或公開自己的心情。",
+        "en": "In drama class, Hoi read an angry character's lines loudly. Afterwards, a classmate asked whether she was upset with everyone. Hoi had actually enjoyed the scene and felt a little nervous about performing for the first time. Mochi brought two cards: the story character and the performer. The character's expression belonged to the performance, while the performer could choose whether to explain her own feelings. A classmate could ask about the experience without deciding from volume alone. Everyday expressions also offer only partial clues. They can invite care without guaranteeing a correct guess. This practice can use fictional characters without acting out real anger or sharing personal feelings."
+      },
+      "concept": {
+        "zh": "表達、角色與個人感受不一定相同；看見線索後，仍要保留不知道的空間。",
+        "en": "Expression, role and personal feeling need not match. Observing a clue still leaves room for not knowing."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把描述放到合適的位置。",
+            "en": "Place each description in the appropriate category."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "台詞寫著「我很憤怒」。",
+                "en": "The script says I am furious."
+              },
+              "right": {
+                "zh": "故事角色的內容",
+                "en": "Story character's content"
+              }
+            },
+            {
+              "left": {
+                "zh": "凱琳說她覺得表演很好玩。",
+                "en": "Hoi says she enjoyed performing."
+              },
+              "right": {
+                "zh": "本人願意分享的感受",
+                "en": "A feeling the person chose to share"
+              }
+            },
+            {
+              "left": {
+                "zh": "她聲音大，所以一定討厭大家。",
+                "en": "Her voice was loud, so she must dislike everyone."
+              },
+              "right": {
+                "zh": "沒有足夠線索的推論",
+                "en": "An inference without enough evidence"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "不要把角色、表演方法和本人感受混在一起。",
+            "en": "Do not merge character, performance technique and personal feeling."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "同伴怎樣問，較不會先下結論？",
+            "en": "How could a classmate ask without assuming?"
+          },
+          "options": [
+            {
+              "zh": "你剛才一定很生氣，承認吧。",
+              "en": "You were definitely angry; admit it."
+            },
+            {
+              "zh": "你演得很大聲，所以你就是容易生氣的人。",
+              "en": "You performed loudly, so you are an angry person."
+            },
+            {
+              "zh": "剛才演出感覺怎樣？不想說也可以。",
+              "en": "How was performing for you? It is okay not to say."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這句先替對方決定答案，沒有留下選擇。",
+              "en": "This decides the answer for the person instead of allowing choice."
+            },
+            {
+              "zh": "一次表演不能變成固定人格標籤。",
+              "en": "One performance cannot become a fixed personality label."
+            },
+            {
+              "zh": "開放問題讓本人選擇分享，也可以選擇不回答。",
+              "en": "An open question lets the person share or decline."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你想保留哪個觀察提醒？",
+          "en": "Which observation reminder would you keep?"
+        },
+        "options": [
+          {
+            "zh": "分開角色與本人",
+            "en": "Separate character and person"
+          },
+          {
+            "zh": "線索不是結論",
+            "en": "A clue is not a conclusion"
+          },
+          {
+            "zh": "問之前不替人決定答案",
+            "en": "Do not decide the answer before asking"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一個虛構角色和一位演出者。",
+          "en": "Draw a fictional character and a performer."
+        },
+        {
+          "zh": "分別寫角色台詞和演出者可能的感受，標示為可能。",
+          "en": "Write the character's line and possible performer feelings, marked possible."
+        },
+        {
+          "zh": "設計一句可拒絕回答的關心問題。",
+          "en": "Create a caring question the person may decline."
+        }
+      ],
+      "home": {
+        "zh": "討論看電影或表演時，角色感受與演員當時的感受為何不一定相同。",
+        "en": "Discuss why a fictional character's feelings and a performer's feelings need not be identical."
+      }
+    },
+    {
+      "day": 36,
+      "unit": 1,
+      "title": {
+        "zh": "同樣說悶，可能需要不同東西",
+        "en": "The same word can point to different needs"
+      },
+      "story": {
+        "zh": "小組等候活動開始時，嘉敏和子樂都說「好悶」。嘉敏看完了桌上的資料，想有一個新問題；子樂則被幾段同時出現的對話弄得難以投入，想找一個較少干擾的位置。陽陽原本打算拿出更多遊戲，聽清楚後才發現，同一個情緒詞不一定指向同一種需要。嘉敏可以選一張紙上謎題，子樂可以在老師容許的範圍內換位置，兩人也可以選擇繼續等候。這不是為他們分類成固定性格，而是在這個情境中了解可行的選擇。說出「悶」只是第一個線索，不是別人必須立刻解決的命令。",
+        "en": "While waiting for an activity, Ka and Lok both said they were bored. Ka had finished the information on the table and wanted a new question. Lok found several overlapping conversations hard to follow and wanted fewer distractions. Sunny had planned to offer more games, but listening revealed that the same feeling word did not imply the same need. Ka could choose a paper puzzle, while Lok could ask about moving within the teacher-approved area; either could simply wait. These options did not assign fixed personalities. They responded to this situation. Saying bored was a first clue, not an order requiring someone else to fix everything."
+      },
+      "concept": {
+        "zh": "先問這個詞在當下代表甚麼，再商量選擇；相同詞語不等於相同需要。",
+        "en": "Ask what a word means in this moment, then discuss options. The same word does not guarantee the same need."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "按故事線索配對，不替人物貼標籤。",
+            "en": "Match the story clues without labelling the characters."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "嘉敏已看完資料，想有新問題。",
+                "en": "Ka finished the information and wants another question."
+              },
+              "right": {
+                "zh": "可以問是否想試紙上謎題",
+                "en": "Ask whether she wants a paper puzzle"
+              }
+            },
+            {
+              "left": {
+                "zh": "子樂難以跟上多段對話。",
+                "en": "Lok finds overlapping conversations hard to follow."
+              },
+              "right": {
+                "zh": "可以問是否需要較少干擾的位置",
+                "en": "Ask whether a less distracting spot would help"
+              }
+            },
+            {
+              "left": {
+                "zh": "只聽到一句「好悶」。",
+                "en": "Only the word bored is heard."
+              },
+              "right": {
+                "zh": "仍需要更多情境線索",
+                "en": "More context is still needed"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "配對是故事中的可能選擇，真實的人仍可以說不或提出其他需要。",
+            "en": "These are possible story options; real people can decline or name other needs."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "陽陽先問哪句最有幫助？",
+            "en": "Which question should Sunny ask first?"
+          },
+          "options": [
+            {
+              "zh": "你悶，所以一定需要更多遊戲。",
+              "en": "You are bored, so you definitely need more games."
+            },
+            {
+              "zh": "現在是哪一部分讓你覺得悶？想談或不談都可以。",
+              "en": "Which part feels boring now? It is okay to talk or not."
+            },
+            {
+              "zh": "別人都開心，你不應該悶。",
+              "en": "Everyone else is happy, so you should not be bored."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這把一個詞直接變成同一方案，可能錯過需要。",
+              "en": "This jumps from one word to one solution and may miss the need."
+            },
+            {
+              "zh": "開放問題讓情境更清楚，也保留不回答的空間。",
+              "en": "An open question clarifies context while allowing no answer."
+            },
+            {
+              "zh": "別人的感受不能取消一個人當下的經驗。",
+              "en": "Other people's feelings do not cancel someone's current experience."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "聽到相同情緒詞時，你想先留意甚麼？",
+          "en": "When the same feeling word appears, what would you notice first?"
+        },
+        "options": [
+          {
+            "zh": "剛才發生的事情",
+            "en": "What just happened"
+          },
+          {
+            "zh": "人物自己說的需要",
+            "en": "The need the person describes"
+          },
+          {
+            "zh": "還不知道的部分",
+            "en": "What remains unknown"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫兩個都說「悶」的虛構人物。",
+          "en": "Write two fictional characters who both say bored."
+        },
+        {
+          "zh": "為他們設計不同情境，不推論固定性格。",
+          "en": "Give them different situations without fixed personality claims."
+        },
+        {
+          "zh": "各寫一句可選擇回答的澄清問題。",
+          "en": "Write a clarification question each may choose to answer."
+        }
+      ],
+      "home": {
+        "zh": "一起替同一個情緒詞想兩個不同情境，看看所需支持是否相同。",
+        "en": "Imagine two contexts for one feeling word and consider whether the support needed is identical."
+      }
+    },
+    {
+      "day": 37,
+      "unit": 1,
+      "title": {
+        "zh": "感受不是誰比較有資格",
+        "en": "Feelings do not compete for permission"
+      },
+      "story": {
+        "zh": "小息時，詠詩因為錯過一次班級展示而失望。她聽到同伴說自己遇到更大的困難，就把原本想說的話收回，覺得自己的事不值得在意。糯米把兩張虛構故事卡放在桌上，沒有把它們排成誰較慘的名次。不同事情可以同時需要關心；承認自己的失望，也不會搶走對他人的尊重。詠詩可以選擇不分享，但不必用比較來否定感受。需要哪種支持，仍要按具體情況決定；有安全或迫切需要時，應找可信成人協助，而不是等所有人的問題都解決了才開口。這裡不要求學生描述自己的困難。",
+        "en": "Wing felt disappointed about missing a class presentation. Hearing that a peer had a bigger difficulty, she withdrew what she had planned to say and decided her concern did not deserve attention. Mochi placed two fictional story cards on the table without ranking which was worse. Different situations could both deserve care; acknowledging disappointment did not take respect away from someone else. Wing could choose not to share without dismissing her feeling through comparison. Support still depended on the situation. Safety or urgent concerns called for trusted adult help rather than waiting until everyone else's problems were solved. No student had to disclose personal difficulties."
+      },
+      "concept": {
+        "zh": "感受不需要在比較中勝出才可以被承認；支持方法要按情境，而不是按誰較值得。",
+        "en": "A feeling need not win a comparison to be acknowledged. Support depends on context, not who is more deserving."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句說話容許兩個故事都被聽見？",
+            "en": "Which statement allows both stories to be heard?"
+          },
+          "options": [
+            {
+              "zh": "別人更難，你不能失望。",
+              "en": "Others have it harder, so you cannot feel disappointed."
+            },
+            {
+              "zh": "兩件事都可以被關心，再看各自需要甚麼支持。",
+              "en": "Both can receive care; then consider the support each needs."
+            },
+            {
+              "zh": "一定要選出誰的感受更真。",
+              "en": "We must decide whose feelings are more real."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "比較不會自動取消原來的感受。",
+              "en": "Comparison does not automatically cancel the original feeling."
+            },
+            {
+              "zh": "承認並不代表兩件事完全一樣，也不取消不同的支援需要。",
+              "en": "Acknowledgement does not make situations identical or erase different support needs."
+            },
+            {
+              "zh": "感受不是比賽，不需要用勝負決定是否真實。",
+              "en": "Feelings are not a competition whose winner becomes real."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把句子配到它保留的空間。",
+            "en": "Match each sentence to the space it allows."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "我可以承認自己有點失望。",
+                "en": "I can acknowledge some disappointment."
+              },
+              "right": {
+                "zh": "承認感受",
+                "en": "Acknowledge feeling"
+              }
+            },
+            {
+              "left": {
+                "zh": "我可以只討論虛構人物。",
+                "en": "I can discuss only a fictional character."
+              },
+              "right": {
+                "zh": "保留私人界線",
+                "en": "Keep privacy"
+              }
+            },
+            {
+              "left": {
+                "zh": "這件事涉及安全，我想找可信成人。",
+                "en": "This involves safety; I want a trusted adult's help."
+              },
+              "right": {
+                "zh": "按需要尋求支持",
+                "en": "Seek support according to need"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "三種做法可以並存，不需要先披露私事才可得到課程中的學習機會。",
+            "en": "These options can coexist; private disclosure is not required for learning opportunities."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "哪個提醒對虛構人物較有幫助？",
+          "en": "Which reminder would help a fictional character?"
+        },
+        "options": [
+          {
+            "zh": "不用比較才准有感受",
+            "en": "No comparison is needed to permit a feeling"
+          },
+          {
+            "zh": "可以選擇分享多少",
+            "en": "Choose how much to share"
+          },
+          {
+            "zh": "按需要找合適支持",
+            "en": "Seek suitable support for the need"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫兩個不同的虛構小挫折，不評哪個人更值得關心。",
+          "en": "Write two fictional setbacks without ranking whose care matters more."
+        },
+        {
+          "zh": "各寫一句承認感受的說話。",
+          "en": "Write an acknowledging sentence for each."
+        },
+        {
+          "zh": "為每個故事留一個可選支持，不要求真實自我披露。",
+          "en": "Leave an optional support route for each without real self-disclosure."
+        }
+      ],
+      "home": {
+        "zh": "討論「我關心你，也能承認自己的感受」如何同時成立，只用故事例子。",
+        "en": "Use story examples to discuss how caring for another person and acknowledging one's own feelings can coexist."
+      }
+    },
+    {
+      "day": 38,
+      "unit": 1,
+      "title": {
+        "zh": "一個表情符號，裝不下全部心情",
+        "en": "One emoji cannot hold a whole feeling"
+      },
+      "story": {
+        "zh": "班級活動的虛構回饋卡只有三個表情符號：開心、普通、不開心。穎欣覺得活動很好玩，但分享環節有點緊張，不知道該選哪個才準確。糯米告訴她，簡單選項是工具的限制，不是她的感受有問題。她可以選最接近的一個、補上自願的簡短說明，或不回答私人感受。如果活動沒有補充欄，也不代表她必須把整段經驗壓成一個固定答案。看見別人的符號時，同樣不能推論對方一整天的心情或心理健康。今天只設計虛構紙卡，不提交真實問卷，也不收集同學的答案。",
+        "en": "A fictional class feedback card offered only three emoji: happy, neutral and unhappy. Yan enjoyed the activity but felt nervous during the sharing section, so none seemed fully accurate. Mochi explained that simple options reflected the tool's limits, not a problem with her feelings. She could choose the closest option, add an optional brief explanation where possible or decline a personal response. A missing comment box did not require compressing the whole experience into one fixed answer. Someone else's emoji likewise could not reveal their entire day or mental health. Today's task designs fictional paper cards without submitting real surveys or collecting classmates' responses."
+      },
+      "concept": {
+        "zh": "選項只能描述部分經驗；不要把一個符號當成完整的人或健康判斷。",
+        "en": "Response options describe only part of an experience. One symbol is not a whole person or a health judgement."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "穎欣找不到完全符合的符號，哪個理解較合適？",
+            "en": "No emoji fits Yan exactly. Which interpretation is appropriate?"
+          },
+          "options": [
+            {
+              "zh": "她的感受一定錯了。",
+              "en": "Her feelings must be wrong."
+            },
+            {
+              "zh": "問卷一定知道她真正的心情。",
+              "en": "The form must know her true feelings."
+            },
+            {
+              "zh": "工具可能太簡化，可以保留混合感受和不回答的選擇。",
+              "en": "The tool may be too simple; mixed feelings and declining remain possible."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "選項不足不會令感受變成錯誤。",
+              "en": "Limited options do not make feelings wrong."
+            },
+            {
+              "zh": "問卷沒有讀心能力，選項也有範圍。",
+              "en": "A form cannot read minds, and its options have limits."
+            },
+            {
+              "zh": "這把工具限制和人的經驗分開，不逼自己配合標籤。",
+              "en": "This separates the tool's limits from experience without forcing a label."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "哪些解讀保留了符號的限制？",
+            "en": "Match each interpretation to its scope."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "人物選了這個符號。",
+                "en": "The character selected this symbol."
+              },
+              "right": {
+                "zh": "卡片上可見的回答",
+                "en": "An answer visible on the card"
+              }
+            },
+            {
+              "left": {
+                "zh": "所以人物整天都很快樂。",
+                "en": "Therefore the character was happy all day."
+              },
+              "right": {
+                "zh": "超出回答範圍的推論",
+                "en": "An inference beyond the answer"
+              }
+            },
+            {
+              "left": {
+                "zh": "也可能同時有其他感受。",
+                "en": "Other feelings may coexist."
+              },
+              "right": {
+                "zh": "保留未知和複雜性",
+                "en": "Room for unknowns and complexity"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "這裡只閱讀虛構卡片，不用同學的真實答案作猜測遊戲。",
+            "en": "Read fictional cards only; do not turn classmates' real responses into a guessing game."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "設計情緒卡時，你想保留甚麼選擇？",
+          "en": "What choice would you preserve on a feeling card?"
+        },
+        "options": [
+          {
+            "zh": "可以有兩種感受",
+            "en": "More than one feeling"
+          },
+          {
+            "zh": "可以補充可能或不確定",
+            "en": "Maybe or uncertain"
+          },
+          {
+            "zh": "可以跳過私人回答",
+            "en": "Skip a personal answer"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一張虛構三符號卡片。",
+          "en": "Draw a fictional three-emoji card."
+        },
+        {
+          "zh": "加入一個混合感受或不回答選項。",
+          "en": "Add a mixed-feeling or no-answer option."
+        },
+        {
+          "zh": "寫明這不是健康評分，不收集他人的卡片。",
+          "en": "State that it is not a health score and do not collect others' cards."
+        }
+      ],
+      "home": {
+        "zh": "討論一個符號能說明甚麼、不能說明甚麼，只用虛構人物。",
+        "en": "Discuss what one symbol can and cannot show using fictional characters."
+      }
+    },
+    {
+      "day": 39,
+      "unit": 1,
+      "title": {
+        "zh": "回想當時，也容許現在不同",
+        "en": "Remember then and allow a different now"
+      },
+      "story": {
+        "zh": "月末整理虛構活動記錄時，穎琳寫「那次表演全程都很可怕」。她翻到當天的紙卡，發現上面同時寫了「開始前緊張」和「結束時有點自豪」。糯米沒有要求她選一張才算真，而是分開兩個時間：當時記下的片段，以及現在回想的感受。穎琳可以補一句「現在想到那次，我仍有點不安」，不必刪去過去的自豪，也不用假裝完全記得每一刻。記錄是部分線索，不是審判自己前後是否一致的工具。今天用的是虛構人物紙卡，不要求學生翻開或交出自己的私人心情記錄。",
+        "en": "At the month's end, Yan described a fictional performance as frightening throughout. An earlier story card mentioned nervousness before starting and some pride at the end. Mochi did not demand that one card be declared true and the other false. They separated moments recorded then from feelings during recall now. Yan could add that remembering the event still felt uneasy without deleting earlier pride or pretending to remember every instant. A record was partial evidence, not a tool for judging whether she remained consistent. Today's exercise used fictional paper cards and did not require students to open or submit their own private emotion records."
+      },
+      "concept": {
+        "zh": "當時的片段與現在的回想可以不同；保留時間和不確定，比強迫一致更清楚。",
+        "en": "A moment recorded then can differ from recall now. Keeping time and uncertainty visible is clearer than forcing consistency."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把三張紙卡配到時間線索。",
+            "en": "Match the three cards to their time clues."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "演出前，我可能有點緊張。",
+                "en": "Before performing, I may have felt nervous."
+              },
+              "right": {
+                "zh": "當時的開始片段",
+                "en": "A beginning moment then"
+              }
+            },
+            {
+              "left": {
+                "zh": "結束時，我有一點自豪。",
+                "en": "At the end, I felt some pride."
+              },
+              "right": {
+                "zh": "當時的另一片段",
+                "en": "Another moment then"
+              }
+            },
+            {
+              "left": {
+                "zh": "現在回想，我仍不太確定。",
+                "en": "Remembering now, I am still uncertain."
+              },
+              "right": {
+                "zh": "現在的回想",
+                "en": "Present recall"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "分開時間，不需要把不同感受判定成矛盾或說謊。",
+            "en": "Separating time avoids treating different feelings automatically as contradiction or dishonesty."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "穎琳可以怎樣更新故事卡？",
+            "en": "How could Yan update the story card?"
+          },
+          "options": [
+            {
+              "zh": "刪掉所有不一致的詞，直到只剩一種感受。",
+              "en": "Delete every differing word until only one feeling remains."
+            },
+            {
+              "zh": "判定自己不可信。",
+              "en": "Decide she cannot be trusted."
+            },
+            {
+              "zh": "加上現在回想的感受，保留原來的時間和未知。",
+              "en": "Add present recall while keeping earlier timing and unknowns."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "不必為了整齊而抹去不同片段。",
+              "en": "Different moments need not be erased for neatness."
+            },
+            {
+              "zh": "感受和回想不同，不能直接變成人格判斷。",
+              "en": "Different feelings and recall do not directly justify a character judgement."
+            },
+            {
+              "zh": "新的補充能增加線索，不必取消舊的片段。",
+              "en": "An addition can provide context without cancelling earlier moments."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "回顧虛構故事時，你想先標示甚麼？",
+          "en": "What would you mark first when reviewing a fictional story?"
+        },
+        "options": [
+          {
+            "zh": "當時是哪一刻",
+            "en": "Which moment it was"
+          },
+          {
+            "zh": "現在回想的感受",
+            "en": "How recall feels now"
+          },
+          {
+            "zh": "仍不肯定的部分",
+            "en": "What is still uncertain"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫兩張不同時間的虛構心情卡。",
+          "en": "Write two fictional feeling cards from different times."
+        },
+        {
+          "zh": "在每張卡加上時間，不要求感受相同。",
+          "en": "Add timing without requiring matching feelings."
+        },
+        {
+          "zh": "寫一句容許補充的回顧，不讀取他人或自己的私人記錄。",
+          "en": "Write an open-ended review without accessing anyone's private records."
+        }
+      ],
+      "home": {
+        "zh": "用同一個虛構活動，想像開始、結束和日後回想可能有哪些不同感受。",
+        "en": "For one fictional activity, imagine different feelings at the beginning, end and later recall."
+      }
+    },
+    {
+      "day": 40,
+      "unit": 1,
+      "title": {
+        "zh": "感受偵探的開放式手冊",
+        "en": "The feeling detective’s open-ended guide"
+      },
+      "story": {
+        "zh": "糯米把情緒覺察站的紙卡整理成一本小手冊，封面原本寫著「猜中所有人的感受」。陽陽笑著加了一個問號：真正有用的手冊，應該提醒我們看見線索，也知道甚麼還不能確定。他們選了一個虛構操場故事：人物抱著球站在旁邊，可能失望、正在休息，或等朋友過來。手冊分成事件、可能感受、可選問題三格，沒有唯一的人格結論。你可以從這一頁開始，也可以重溫前面的故事；到達第40天頁面，不代表已完成其他39課。今天帶走的是一個願意觀察和詢問的方法，而不是永遠讀懂自己或別人的承諾。",
+        "en": "Mochi arranged the awareness station's cards into a guide titled guess everyone's feelings correctly. Sunny added a question mark: a useful guide should notice clues and also mark what remained uncertain. They chose a fictional playground scene in which someone held a ball at the side. The person might be disappointed, resting or waiting for a friend. Their guide had three boxes: event, possible feelings and an optional question, without a personality verdict. You can start on this page or revisit earlier stories; opening Day 40 does not complete the other lessons. The takeaway is a method of observing and asking, not a promise to read every mind."
+      },
+      "concept": {
+        "zh": "情緒覺察的下一步：看線索、容許多種解釋、尊重是否分享，再按需要求助。",
+        "en": "Carry awareness forward: observe clues, allow several interpretations, respect sharing choices and seek support as needed."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "替操場手冊整理三種內容。",
+            "en": "Organise three kinds of content for the playground guide."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "人物抱著球站在旁邊。",
+                "en": "The person stands at the side holding a ball."
+              },
+              "right": {
+                "zh": "可見事件",
+                "en": "Visible event"
+              }
+            },
+            {
+              "left": {
+                "zh": "可能失望，也可能只是等人。",
+                "en": "Possibly disappointed, or simply waiting."
+              },
+              "right": {
+                "zh": "保留不確定的感受線索",
+                "en": "Feeling clues with uncertainty"
+              }
+            },
+            {
+              "left": {
+                "zh": "想一起玩，還是想先休息？",
+                "en": "Would you like to join or rest first?"
+              },
+              "right": {
+                "zh": "可拒絕回答的問題",
+                "en": "A question that can be declined"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "用故事練習，不盯著真實同學猜測心情或要求解釋。",
+            "en": "Practise with the story, not by watching real classmates and demanding explanations."
+          }
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "把手冊變成一個尊重人物的流程。",
+            "en": "Turn the guide into a respectful process."
+          },
+          "items": [
+            {
+              "zh": "描述看到或聽到的內容，不加入動機。",
+              "en": "Describe what is seen or heard without adding motives."
+            },
+            {
+              "zh": "留下兩個可能解釋，也可以說不知道。",
+              "en": "Keep two possible interpretations or say unknown."
+            },
+            {
+              "zh": "如合適就問可選問題，尊重答案或不回答。",
+              "en": "When appropriate, ask an optional question and respect the answer or no answer."
+            }
+          ],
+          "explanation": {
+            "zh": "若有安全疑慮，找可信成人；觀察工具不取代支援。",
+            "en": "Seek a trusted adult for safety concerns; observation tools do not replace support."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你的虛構偵探手冊想突出哪一句？",
+          "en": "Which reminder would you highlight in a fictional detective guide?"
+        },
+        "options": [
+          {
+            "zh": "線索不是結論",
+            "en": "A clue is not a conclusion"
+          },
+          {
+            "zh": "感受可以混合和改變",
+            "en": "Feelings can mix and change"
+          },
+          {
+            "zh": "不分享也被尊重",
+            "en": "Not sharing is respected"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用一個虛構場景畫三格手冊。",
+          "en": "Draw a three-box guide for a fictional scene."
+        },
+        {
+          "zh": "寫事件、兩個可能感受和可選問題。",
+          "en": "Write the event, two possible feelings and an optional question."
+        },
+        {
+          "zh": "留下可以修改的空間，不記錄他人的私人答案。",
+          "en": "Leave room to revise and record no one else's private answers."
+        }
+      ],
+      "home": {
+        "zh": "一起替虛構手冊加一條提醒：甚麼時候應說「我還不知道」？",
+        "en": "Add a reminder to the fictional guide: when should we say we do not yet know?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,5251 @@
+{
+  "unit": 7,
+  "lessons": [
+    {
+      "day": 241,
+      "unit": 7,
+      "title": {
+        "zh": "習慣設計師：讓開始更容易",
+        "en": "Habit designer: make starting easier"
+      },
+      "story": {
+        "zh": "杰想每天整理書包，卻常常忘記。他把提醒寫在一本不常打開的簿裏。糯米建議把小卡放在放水樽的位置，並把任務縮成「先放好明天第一堂的書」。不是杰突然變得更有自制力，而是提醒更容易看見，第一步也變小了。",
+        "en": "Kit wants to pack his school bag daily but often forgets. His reminder is inside a notebook he rarely opens. Mochi suggests placing a small card by his water bottle and starting with tomorrow’s first-lesson book. Kit has not suddenly acquired more willpower; the cue is easier to see and the first step is smaller."
+      },
+      "concept": {
+        "zh": "習慣可以由提示、微小行動和回顧支持。不必追求連續不間斷；漏一天不會抹走已做的練習。好安排應減少負擔，而不是增加羞愧。",
+        "en": "A cue, a tiny action and review can support a habit. An unbroken streak is not required: missing a day does not erase previous practice. A helpful arrangement reduces burden rather than adding shame."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪個修改最直接令「開始」容易？",
+            "en": "Which change most directly makes starting easier?"
+          },
+          "options": [
+            {
+              "zh": "每次忘記就罰自己",
+              "en": "Punish himself whenever he forgets"
+            },
+            {
+              "zh": "把提示放在每天看得到的位置，先做一小步",
+              "en": "Put the cue somewhere visible daily and begin with one small step"
+            },
+            {
+              "zh": "一次安排十個新習慣",
+              "en": "Start ten new habits at once"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "懲罰沒有改善提示或任務大小。可以先調整環境。",
+              "en": "Punishment does not improve the cue or task size. Adjust the environment first."
+            },
+            {
+              "zh": "這同時減少忘記和任務過大的阻力。",
+              "en": "This reduces both forgetting and the barrier of a large task."
+            },
+            {
+              "zh": "改太多容易增加負擔；先試一項，看看是否合適。",
+              "en": "Many changes can add burden. Trial one and see whether it fits."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "安排一個微習慣實驗。",
+            "en": "Arrange a tiny-habit experiment."
+          },
+          "items": [
+            {
+              "zh": "找一個已經會發生的提示",
+              "en": "Choose a cue that already occurs"
+            },
+            {
+              "zh": "接上一個很小的行動",
+              "en": "Attach a very small action"
+            },
+            {
+              "zh": "幾次後回顧：保留、調小或改提示",
+              "en": "After a few tries, keep it, shrink it or change the cue"
+            }
+          ],
+          "explanation": {
+            "zh": "沒有固定次數能保證養成習慣。觀察實際條件，比追求完美連續更有用。",
+            "en": "No fixed number of repetitions guarantees a habit. Observe real conditions rather than chasing a perfect streak."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想減少哪一種開始的阻力？",
+          "en": "Which starting barrier would I like to reduce?"
+        },
+        "options": [
+          {
+            "zh": "看不到提醒",
+            "en": "Not seeing a reminder"
+          },
+          {
+            "zh": "第一步太大",
+            "en": "An oversized first step"
+          },
+          {
+            "zh": "安排的時間不合適",
+            "en": "An unsuitable time"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選一項你願意保留的小行動。",
+          "en": "Choose a small action you want to keep."
+        },
+        {
+          "zh": "把提示接在已有日常活動之後。",
+          "en": "Place its cue after an existing routine."
+        },
+        {
+          "zh": "試幾次；忘記時只重新開始，不扣分。",
+          "en": "Try a few times; restart without penalties if you forget."
+        }
+      ],
+      "home": {
+        "zh": "甚麼小小的環境改變，能讓我們更容易開始？",
+        "en": "What small environmental change could make starting easier?"
+      }
+    },
+    {
+      "day": 242,
+      "unit": 7,
+      "title": {
+        "zh": "自己的使用說明書",
+        "en": "Your personal field guide"
+      },
+      "story": {
+        "zh": "旅程中，澄試過安靜寫字、與朋友談和把任務分小。有些方法在學校有用，在家卻不方便。陽陽說：「我們不需要一本永遠正確的說明書，可以做一份會更新的版本。」澄開始記錄：甚麼場合、試過甚麼、幫助在哪裏、何時需要找人支持。",
+        "en": "During the journey, Ching has tried quiet writing, talking with a friend and smaller tasks. Some approaches help at school but are awkward at home. Sunny suggests a guide that can be updated rather than one that is always correct. Ching records the setting, what she tried, how it helped and when she needed support."
+      },
+      "concept": {
+        "zh": "自我認識不是替自己貼上一個永久類型，而是收集會改變的線索。某方法現在不合適，不等於你失敗。保留有效的方法、修改其他方法，也記下可求助的人。",
+        "en": "Self-knowledge is a collection of changing clues, not a permanent type. An unsuitable strategy does not mean you have failed. Keep useful approaches, revise others and identify people you can turn to."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句最適合放在可更新的說明書？",
+            "en": "Which entry best fits an updateable personal guide?"
+          },
+          "options": [
+            {
+              "zh": "我就是永遠不能合作的人",
+              "en": "I am someone who can never cooperate"
+            },
+            {
+              "zh": "工作清楚分工時，我較容易參與；下次想先問清楚角色",
+              "en": "I participate more easily with clear roles; next time I will clarify them first"
+            },
+            {
+              "zh": "一種方法應該在所有場合都有用",
+              "en": "One strategy should work everywhere"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這個永久標籤忽略情境，也封住了新的嘗試。",
+              "en": "This permanent label ignores context and closes off new trials."
+            },
+            {
+              "zh": "它記錄條件、觀察和下一步，日後可以修改。",
+              "en": "This records a condition, an observation and a next step that can later change."
+            },
+            {
+              "zh": "場合、資源和需要都會改變，方法也可以不同。",
+              "en": "Settings, resources and needs change, so strategies can differ."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "整理一頁個人說明書。",
+            "en": "Arrange one page of a personal field guide."
+          },
+          "items": [
+            {
+              "zh": "回想一個實際嘗試",
+              "en": "Recall one actual attempt"
+            },
+            {
+              "zh": "寫下何時有幫助、何時未必適合",
+              "en": "Note when it helped and when it might not fit"
+            },
+            {
+              "zh": "保留一個下一步和一位可求助的人",
+              "en": "Keep one next step and one person to ask for support"
+            }
+          ],
+          "explanation": {
+            "zh": "只寫你願意保留的內容。說明書屬於你，可以不向同學或家長展示。",
+            "en": "Keep only what you want to record. The guide belongs to you and need not be shown to peers or parents."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想放進說明書的第一條線索是甚麼？",
+          "en": "What first clue would I like in my guide?"
+        },
+        "options": [
+          {
+            "zh": "令我較容易開始的條件",
+            "en": "Conditions that make starting easier"
+          },
+          {
+            "zh": "我願意再用的溝通方法",
+            "en": "A communication approach I would use again"
+          },
+          {
+            "zh": "提醒我可以求助的訊號",
+            "en": "Signals reminding me I can seek support"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選一個你真的試過的方法，而不是理想答案。",
+          "en": "Choose something you actually tried, not an ideal answer."
+        },
+        {
+          "zh": "用「當＿＿，我可以試＿＿」寫一句。",
+          "en": "Write: “When __, I can try __.”"
+        },
+        {
+          "zh": "留空間下次改寫；不想儲存也可以。",
+          "en": "Leave room for revision; saving is optional."
+        }
+      ],
+      "home": {
+        "zh": "我們可以分享一個有用方法，而不要求對方交出私人答案嗎？",
+        "en": "Can we share a useful strategy without asking for private answers?"
+      }
+    },
+    {
+      "day": 243,
+      "unit": 7,
+      "title": {
+        "zh": "漏了一天，旅程還在",
+        "en": "Missed a day? The journey is still here"
+      },
+      "story": {
+        "zh": "桐本來每天睡前整理兩分鐘書桌，考試週卻停了幾天。她看着記錄中的空格，想把整個計劃放棄。糯米坐在空格旁，沒有消失，也沒有責怪她。桐重新看看情況，決定今晚只把一本書放好。過去的練習仍然存在，重新開始不用等到星期一。",
+        "en": "Tung usually clears her desk for two minutes before bed, but pauses during exam week. Seeing gaps in her record, she considers abandoning the whole plan. Mochi sits beside the empty spaces without disappearing or blaming her. Tung reviews the situation and decides to put away just one book tonight. Her earlier practice still exists; restarting need not wait until Monday."
+      },
+      "concept": {
+        "zh": "記錄用來幫助觀察，不是懲罰中斷。回顧時可以問：當時有甚麼需要？步驟是否太大？現在想保留、修改還是暫停？三種選擇都可以出於照顧自己的實際需要。",
+        "en": "Records support observation, not punishment for interruptions. Ask what you needed, whether the step was too large and whether to keep, revise or pause it now. Any of these choices can respond to your actual needs."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句最能支持有彈性的回顧？",
+            "en": "Which statement supports a flexible review?"
+          },
+          "options": [
+            {
+              "zh": "有空格即是之前全部白做",
+              "en": "A gap means all earlier effort was wasted"
+            },
+            {
+              "zh": "之前的練習仍在，我可以按現在需要調整",
+              "en": "Previous practice still counts; I can adjust to my current needs"
+            },
+            {
+              "zh": "為了補償，今晚必須做十倍",
+              "en": "I must do ten times as much tonight to make up for it"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "空格只表示那天沒有記錄，不能抹去先前的經驗。",
+              "en": "A gap only means no record for that day; it cannot erase earlier experience."
+            },
+            {
+              "zh": "這保留過去的努力，也容許今天有不同的條件。",
+              "en": "This recognises past effort while allowing today’s conditions to differ."
+            },
+            {
+              "zh": "補償式加量可能增加負擔；先選可負擔的一小步。",
+              "en": "Compensatory overwork may add burden. Choose a manageable step first."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "替三種情況找一個可選的回顧方式。",
+            "en": "Match each situation with one possible review response."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "方法仍有幫助，份量也合適",
+                "en": "The approach still helps and feels manageable"
+              },
+              "right": {
+                "zh": "保留，再觀察",
+                "en": "Keep it and observe"
+              }
+            },
+            {
+              "left": {
+                "zh": "方向重要，但第一步太大",
+                "en": "The direction matters but the first step is too big"
+              },
+              "right": {
+                "zh": "把行動縮小或換時段",
+                "en": "Shrink the action or change the timing"
+              }
+            },
+            {
+              "left": {
+                "zh": "現在有更迫切的需要要處理",
+                "en": "A more urgent need requires attention now"
+              },
+              "right": {
+                "zh": "容許暫停，安排稍後回顧",
+                "en": "Allow a pause and revisit later"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "沒有哪個選擇代表你比較好。重點是根據現在的條件作決定，而不是被連續日數牽着走。",
+            "en": "No option makes you a better person. Decide based on current conditions rather than being driven by a streak."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "今天我較想怎樣對待一個小習慣？",
+          "en": "How would I like to approach a small habit today?"
+        },
+        "options": [
+          {
+            "zh": "保留一個仍適合的做法",
+            "en": "Keep an approach that still fits"
+          },
+          {
+            "zh": "把步驟縮小再試",
+            "en": "Try a smaller step"
+          },
+          {
+            "zh": "先休息，日後再回顧",
+            "en": "Rest first and review later"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選一項普通習慣，不用挑最困難的目標。",
+          "en": "Choose an ordinary habit, not your hardest goal."
+        },
+        {
+          "zh": "問自己：保留、修改或暫停，哪個較合適？",
+          "en": "Ask whether keeping, revising or pausing fits best."
+        },
+        {
+          "zh": "若想再試，就做一小步；若休息，不需補償。",
+          "en": "If you want to try again, take one small step. Rest does not require compensation."
+        }
+      ],
+      "home": {
+        "zh": "當計劃中斷，我們可以怎樣支持重新選擇，而不是責備？",
+        "en": "When a plan is interrupted, how can we support a fresh choice rather than blame?"
+      }
+    },
+    {
+      "day": 244,
+      "unit": 7,
+      "title": {
+        "zh": "一週回顧：找規律，不找罪證",
+        "en": "A weekly review: patterns, not prosecution"
+      },
+      "story": {
+        "zh": "瑜回看一星期，發現星期二最難開始功課。她本來想寫「我星期二最懶」，但糯米提醒她看看安排：那天有課外活動，回家較遲，晚飯也較晚。瑜想到先把不急的工作移到其他日子，並保留一段休息。她沒有用一個星期把自己定型，只把它當作下一次安排的線索。",
+        "en": "Yu reviews her week and notices that Tuesday was hardest for starting homework. She wants to call herself lazy, but Mochi points to the schedule: an extracurricular activity, a later return home and a later dinner. Yu considers moving non-urgent work and keeping a break. She does not use one week to define herself; it becomes a clue for her next plan."
+      },
+      "concept": {
+        "zh": "回顧要看事情、條件和需要，而不是搜集責怪自己的證據。一週只是一小段樣本；可以留意規律，但不要把巧合當成永遠的事實。",
+        "en": "A review examines events, conditions and needs rather than collecting reasons for self-blame. One week is a small sample: notice possible patterns without treating coincidence as a permanent fact."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "瑜的哪個結論最有待驗證？",
+            "en": "Which conclusion needs checking rather than accepting as fact?"
+          },
+          "options": [
+            {
+              "zh": "這星期二我回家較遲",
+              "en": "I returned home later this Tuesday"
+            },
+            {
+              "zh": "我每個星期二都一定很懶",
+              "en": "I am definitely lazy every Tuesday"
+            },
+            {
+              "zh": "下星期可試調整一項非緊急工作",
+              "en": "I could try moving one non-urgent task next week"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "若記錄準確，這是當週的事件；仍未能推論所有星期二。",
+              "en": "If recorded accurately, this describes that week—not every Tuesday."
+            },
+            {
+              "zh": "這由一次經驗跳到永久標籤。可以改問時間安排是否影響開始。",
+              "en": "This jumps from one experience to a permanent label. Ask whether scheduling affected starting."
+            },
+            {
+              "zh": "這是一個可檢查的小實驗，不是對自己的定論。",
+              "en": "This is a testable experiment rather than a verdict on yourself."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "替回顧筆記配一個功能。",
+            "en": "Match each review note to its function."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "星期二比平常遲一小時回家",
+                "en": "I got home an hour later than usual on Tuesday"
+              },
+              "right": {
+                "zh": "描述當時條件",
+                "en": "Describe the conditions"
+              }
+            },
+            {
+              "left": {
+                "zh": "我需要先吃飯和休息一下",
+                "en": "I needed food and a short rest first"
+              },
+              "right": {
+                "zh": "辨認需要",
+                "en": "Identify a need"
+              }
+            },
+            {
+              "left": {
+                "zh": "下週試把一項工作提前",
+                "en": "Next week I will try moving one task earlier"
+              },
+              "right": {
+                "zh": "設計小實驗",
+                "en": "Design a small experiment"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "這些筆記不需要交給別人審核。也可以只在心裏回顧，或用虛構人物練習。",
+            "en": "These notes do not need someone else’s approval. You may review privately in your mind or practise with a fictional character."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "回顧時我想更留意甚麼？",
+          "en": "What would I like to notice during a review?"
+        },
+        "options": [
+          {
+            "zh": "安排和資源，而不只責怪自己",
+            "en": "Scheduling and resources, not only self-blame"
+          },
+          {
+            "zh": "當時有哪些需要",
+            "en": "The needs present then"
+          },
+          {
+            "zh": "下一次可以試的小改變",
+            "en": "A small change to try next"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "回想兩個普通學習時段。",
+          "en": "Recall two ordinary learning periods."
+        },
+        {
+          "zh": "比較一項條件，例如時間或任務大小。",
+          "en": "Compare one condition, such as timing or task size."
+        },
+        {
+          "zh": "把發現寫成「可能」，留待更多經驗確認。",
+          "en": "Frame the finding as a possibility to check with more experience."
+        }
+      ],
+      "home": {
+        "zh": "這星期有甚麼安排值得保留，有甚麼值得調整？",
+        "en": "Which arrangement from this week is worth keeping or adjusting?"
+      }
+    },
+    {
+      "day": 245,
+      "unit": 7,
+      "title": {
+        "zh": "數碼習慣：內容之後留下甚麼？",
+        "en": "Digital habits: what remains afterwards?"
+      },
+      "story": {
+        "zh": "放學後，樂想看一段搞笑短片放鬆，卻不知不覺看了很久，之後反而覺得趕。他不是要把所有上網時間取消。陽陽問：「剛才你想得到甚麼？看完後又怎樣？」樂發現，和朋友分享一段有趣影片會有連結感，但不停滑下一段未必有相同感覺。他想試一個更有意識的小安排。",
+        "en": "After school, Lok watches a funny clip to relax but keeps scrolling until he feels rushed. He does not want to cancel all internet use. Sunny asks what he wanted beforehand and what he noticed afterwards. Lok finds that sharing a funny clip with a friend feels connecting, while endless scrolling does not necessarily feel the same. He wants to test a more intentional arrangement."
+      },
+      "concept": {
+        "zh": "數碼活動可以帶來娛樂、學習和連結，也可能佔去其他需要的時間。重點不是只用一個時數評價自己，而是留意內容、情境、選擇和影響。",
+        "en": "Digital activities can offer enjoyment, learning and connection while also taking time from other needs. Rather than judging yourself by one time total, notice content, context, choice and effects."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪個問題最能幫樂了解這次使用經驗？",
+            "en": "Which question best helps Lok understand this experience?"
+          },
+          "options": [
+            {
+              "zh": "我是不是一個很差的人？",
+              "en": "Am I a bad person?"
+            },
+            {
+              "zh": "我原本想放鬆還是聯絡朋友？現在有達到嗎？",
+              "en": "Did I want rest or connection? Did this meet that purpose?"
+            },
+            {
+              "zh": "只要內容受歡迎就一定對我有幫助",
+              "en": "If the content is popular, it must help me"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "道德標籤沒有說明使用條件或需要。可以先觀察一次經驗。",
+              "en": "A moral label does not explain conditions or needs. Observe one experience first."
+            },
+            {
+              "zh": "它連結原來的目的與實際感受，能幫你調整下次安排。",
+              "en": "This connects the initial purpose with the actual experience and informs another arrangement."
+            },
+            {
+              "zh": "受歡迎不代表適合每個人或每個時刻，仍可看自己的經驗。",
+              "en": "Popularity does not mean suitability for every person or moment. Notice your own experience."
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "樂想試一個不把自己逼得太緊的改變，哪個較可觀察？",
+            "en": "Which change gives Lok an observable experiment without excessive pressure?"
+          },
+          "options": [
+            {
+              "zh": "先選好想看的內容，看完後問是否仍想繼續，並留意其他安排",
+              "en": "Choose content beforehand, then check whether to continue and notice other commitments"
+            },
+            {
+              "zh": "一有想看影片的念頭就責罵自己",
+              "en": "Criticise himself whenever he wants a video"
+            },
+            {
+              "zh": "永遠相信自動推薦最了解自己",
+              "en": "Always trust recommendations to know him best"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這保留選擇，也讓停止或繼續變成有意識的決定；重要聯絡和家庭規則仍需顧及。",
+              "en": "This preserves choice and makes stopping or continuing more deliberate; consider essential contact and household agreements too."
+            },
+            {
+              "zh": "想娛樂並不是需要被罰的事情。重點是安排是否照顧不同需要。",
+              "en": "Wanting entertainment is not something to punish. Consider whether arrangements support different needs."
+            },
+            {
+              "zh": "推薦系統提供內容，不等於知道你的整體需要；可以自己檢查影響。",
+              "en": "Recommendations supply content, not a complete understanding of your needs. You can check the effects yourself."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想觀察數碼活動的哪一面？",
+          "en": "Which aspect of digital activity would I like to notice?"
+        },
+        "options": [
+          {
+            "zh": "開始前想滿足的需要",
+            "en": "The need I have before starting"
+          },
+          {
+            "zh": "不同內容帶來的不同感受",
+            "en": "How different content feels"
+          },
+          {
+            "zh": "使用後其他安排有沒有受影響",
+            "en": "Whether other plans are affected afterwards"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選一次普通、合適的數碼活動。",
+          "en": "Choose an ordinary, appropriate digital activity."
+        },
+        {
+          "zh": "開始前說出目的，結束後比較有沒有達到。",
+          "en": "Name the purpose before starting and compare afterwards."
+        },
+        {
+          "zh": "想一個可保留或調整的小安排，不必公開瀏覽內容。",
+          "en": "Choose one small arrangement to keep or change without sharing browsing content."
+        }
+      ],
+      "home": {
+        "zh": "甚麼上網活動讓你覺得有連結或學到東西？不必展示私人紀錄。",
+        "en": "Which online activities feel connecting or useful for learning? No private history needs to be shown."
+      }
+    },
+    {
+      "day": 246,
+      "unit": 7,
+      "title": {
+        "zh": "工具箱可以退換",
+        "en": "A toolbox can change"
+      },
+      "story": {
+        "zh": "阿悅曾把「每天做一整頁筆記」寫進成長計劃，第一天很投入，後來卻覺得負擔太大。她看見糯米和陽陽的工具箱有三格：保留、調整、暫放。她把每頁筆記改成一個符號和一句可選句子，保留每週看看自己的安排，暫放不適合的裝飾任務。她沒有刪去以前的努力，也不把寵物成長當作心情好壞的證明。工具是幫助生活的，不是讓生活圍著打卡轉。",
+        "en": "Yuet once planned to fill a whole page of notes every day. She enjoyed the first day but later found it burdensome. Mochi and Sunny’s toolbox has three compartments: keep, adapt and set aside. She changes the page into one symbol and an optional sentence, keeps a weekly look at her plans and sets aside a decorative task that does not help. Earlier effort still counts, and pet growth is not evidence of how she feels. Tools should support life rather than make life revolve around checkmarks."
+      },
+      "concept": {
+        "zh": "有效回顧容許刪減和改動。參與紀錄描述做過甚麼，不證明心理健康；不合用的工具可以暫放，之後再決定。",
+        "en": "Useful review allows simplification and change. Participation records show what was done, not mental health. An unsuitable tool can be set aside and reconsidered later."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪個改法較符合工具服務生活的目的？",
+            "en": "Which adjustment keeps the tool in service of life?"
+          },
+          "options": [
+            {
+              "zh": "為保留打卡，每晚少睡一小時",
+              "en": "Sleep an hour less to protect checkmarks"
+            },
+            {
+              "zh": "減少份量，保留真正有幫助的部分",
+              "en": "Reduce the amount and keep the helpful part"
+            },
+            {
+              "zh": "一天沒做，刪去以前所有努力",
+              "en": "Erase all earlier effort after one missed day"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "完成紀錄不應以犧牲基本休息為代價。",
+              "en": "A completion record should not cost basic rest."
+            },
+            {
+              "zh": "把形式調整到可用，比維持不合適的份量更有意義。",
+              "en": "A usable format matters more than maintaining an unsuitable amount."
+            },
+            {
+              "zh": "缺席一天不會改寫以前發生過的努力。",
+              "en": "One missed day does not rewrite previous effort."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "替三種回顧發現選一個工具箱位置。",
+            "en": "Place each review finding in the toolbox."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "這個小提醒仍然有幫助",
+                "en": "This small reminder still helps"
+              },
+              "right": {
+                "zh": "保留",
+                "en": "Keep"
+              }
+            },
+            {
+              "left": {
+                "zh": "方向有用，但份量太多",
+                "en": "The direction helps but the amount is too much"
+              },
+              "right": {
+                "zh": "調整",
+                "en": "Adapt"
+              }
+            },
+            {
+              "left": {
+                "zh": "目前沒有幫助，也不是必要任務",
+                "en": "It is not currently helpful or required"
+              },
+              "right": {
+                "zh": "暫放",
+                "en": "Set aside"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "這是針對可選個人練習的整理；學校必要任務若遇困難，先商量支援或調整安排，不是直接忽略。",
+            "en": "This applies to optional personal practices. If a required school task is difficult, discuss support or adjustments rather than simply ignoring it."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我的可選工具箱現在較需要甚麼？",
+          "en": "What might my optional toolbox need now?"
+        },
+        "options": [
+          {
+            "zh": "留下一個小而有效的提醒",
+            "en": "Keeping one small helpful reminder"
+          },
+          {
+            "zh": "把份量縮小",
+            "en": "Making the amount smaller"
+          },
+          {
+            "zh": "暫放不適合的做法",
+            "en": "Setting aside an unsuitable practice"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用故事人物的一項可選習慣做回顧。",
+          "en": "Review an optional habit belonging to the story’s character."
+        },
+        {
+          "zh": "放進保留、調整或暫放其中一格，寫一個理由即可。",
+          "en": "Choose keep, adapt or set aside with one reason."
+        },
+        {
+          "zh": "選一個日後再看看是否合用的時機，不設懲罰。",
+          "en": "Choose a time to reconsider its usefulness without a penalty."
+        }
+      ],
+      "home": {
+        "zh": "哪些成長紀錄是幫助，哪些可能變成額外負擔？",
+        "en": "Which growth records help, and which might become extra work?"
+      }
+    },
+    {
+      "day": 247,
+      "unit": 7,
+      "title": {
+        "zh": "帶著地圖，繼續探索",
+        "en": "Carry a map, keep exploring"
+      },
+      "story": {
+        "zh": "旅程小隊走到第一個休息站，陽陽以為一定要選一條永遠不變的路。糯米卻拿出可擦寫地圖，上面只有三個記號：想保留的一個方法、想再試的一個問題、需要時可求助的一種角色。小隊可以走花園路、星光路或工房路，也可以之後改選。休息站不是完成全部旅程的終點，更不是判斷誰最健康的排名。每位旅人只帶走一個現在有用的線索，留下空白給未來的自己。",
+        "en": "The journey team reaches its first rest stop, and Sunny thinks everyone must choose a permanent route. Mochi brings an erasable map with three marks: one method to keep, one question to explore and one kind of helper to approach when needed. The team may take the garden, starlight or workshop route and reconsider later. This stop is neither completion of the whole journey nor a ranking of who is healthiest. Each traveller carries one clue that is useful now and leaves room for their future self."
+      },
+      "concept": {
+        "zh": "成長地圖是可以修改的方向，不是性格、健康或職業判決。選擇故事路線反映當下偏好，不限制下一次的自己。",
+        "en": "A growth map is a revisable direction, not a verdict on personality, health or career. A story route reflects a current preference without limiting your next choice."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "怎樣理解寵物和故事的成長紀錄？",
+            "en": "How should we understand pet and story progress?"
+          },
+          "options": [
+            {
+              "zh": "寵物長大證明我已經沒有困難",
+              "en": "A grown pet proves I have no difficulties"
+            },
+            {
+              "zh": "只是參與和故事選擇的紀錄，感受仍可以不同",
+              "en": "It records participation and story choices; feelings can still vary"
+            },
+            {
+              "zh": "選過一條路，以後不能改興趣",
+              "en": "Choosing a route means I cannot change interests"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "視覺成長不是健康評估，也不能代替真實需要的支援。",
+              "en": "Visual growth is not a health assessment or a substitute for real support."
+            },
+            {
+              "zh": "這保留遊戲的樂趣，同時不把完成數變成心理標籤。",
+              "en": "This keeps the fun without turning completion counts into psychological labels."
+            },
+            {
+              "zh": "故事路線不是永久身份，興趣和計劃都可以更新。",
+              "en": "A story route is not a permanent identity; interests and plans can change."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "整理一張可以修改的小地圖。",
+            "en": "Build a small revisable map."
+          },
+          "items": [
+            {
+              "zh": "選一個目前有用的方法或例子",
+              "en": "Choose a method or example that helps now"
+            },
+            {
+              "zh": "留下一個想再探索的問題和支援角色",
+              "en": "Add a question to explore and a helper role"
+            },
+            {
+              "zh": "約定日後回看，允許修訂或休息",
+              "en": "Plan a later look with room for revision or rest"
+            }
+          ],
+          "explanation": {
+            "zh": "不必一次填滿，也不代表完成全部280天。可以重溫任何已開放課節，或先休息。",
+            "en": "The map need not be full and does not mean all 280 days are complete. Revisit any available lesson or rest first."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "下一段小旅程，我較想帶著甚麼？",
+          "en": "What would I like to carry into the next small journey?"
+        },
+        "options": [
+          {
+            "zh": "一個值得再用的方法",
+            "en": "A method worth using again"
+          },
+          {
+            "zh": "一個還沒有答案的問題",
+            "en": "A question not yet answered"
+          },
+          {
+            "zh": "一個可以求助的方向",
+            "en": "A direction for finding support"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫三個空格，用虛構角色或自己的可選例子。",
+          "en": "Draw three spaces using a fictional character or optional personal examples."
+        },
+        {
+          "zh": "只填想填的格子，不放姓名、聯絡方式或私人經歷。",
+          "en": "Fill only the spaces you want, without names, contact details or private experiences."
+        },
+        {
+          "zh": "選擇重溫一課、看故事或休息；沒有需要追趕的排名。",
+          "en": "Choose a lesson to revisit, a story or a rest; there is no ranking to catch up with."
+        }
+      ],
+      "home": {
+        "zh": "怎樣提醒彼此：計劃可以變，但已經學過的經驗仍在？",
+        "en": "How can we remind each other that plans can change while past learning remains?"
+      }
+    },
+    {
+      "day": 248,
+      "unit": 7,
+      "title": {
+        "zh": "重溫不是重做全部",
+        "en": "Review need not mean repeating everything"
+      },
+      "story": {
+        "zh": "思敏打開成長羅盤，發現自己記不起上週某個技巧。她以為學過卻忘了等於白做。糯米拿來一張只有標題的故事卡，請她先想起一個線索，再打開原文比較。思敏記得「問清楚」，卻忘了要讓對方可以不回答。她只重溫這一小段，為故事人物寫了一句可選問題。陽陽說，回看可以補上細節，不用把整個旅程從頭重做，也不需要為忘記而扣分。",
+        "en": "Sze Man opens Growth Compass and cannot recall a technique from last week. She thinks forgetting means the lesson was wasted. Mochi offers a card with only the story title and invites her to recall one clue before comparing it with the text. Sze Man remembers “ask clearly” but forgot that the other person may decline to answer. She revisits that small part and writes an optional question for a character. Sunny explains that review can restore details without restarting the whole journey or deducting points for forgetting."
+      },
+      "concept": {
+        "zh": "先試回想，再回看和修正，可以讓重溫有目的。忘記不是品格或能力判決；可只重溫目前有用的一小段。",
+        "en": "Trying to recall, then checking and revising, can give review a purpose. Forgetting is not a verdict on character or ability; revisit a small useful part."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "思敏可以怎樣選今天的重溫範圍？",
+            "en": "How could Sze Man choose today’s review?"
+          },
+          "options": [
+            {
+              "zh": "找一課與今天的小問題有關，只看相關概念",
+              "en": "Choose a relevant lesson and revisit its key idea"
+            },
+            {
+              "zh": "挑一個記不清的遊戲，看看選項理由",
+              "en": "Pick an unclear game and explore the feedback"
+            },
+            {
+              "zh": "先看一個故事標題，想起一條線索後再比較",
+              "en": "Recall one clue from a title, then compare with the story"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "按用途重溫，不必用完成數衡量今天是否值得。",
+              "en": "Review for usefulness without judging the day by completion count."
+            },
+            {
+              "zh": "可以改選不同選項理解差異，不需要追求滿分。",
+              "en": "Different options can reveal differences without chasing a perfect score."
+            },
+            {
+              "zh": "回想後檢查能看見遺漏，但不用責備自己記得少。",
+              "en": "Checking after recall reveals gaps without blame for remembering little."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把重溫動作配到它的作用。",
+            "en": "Match each review action to its purpose."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "先不看原文，想起一條線索",
+                "en": "Recall one clue before opening the text"
+              },
+              "right": {
+                "zh": "看看目前記得甚麼",
+                "en": "Notice what is remembered now"
+              }
+            },
+            {
+              "left": {
+                "zh": "打開故事與概念比較",
+                "en": "Compare with the story and idea"
+              },
+              "right": {
+                "zh": "補充或修正細節",
+                "en": "Add or revise details"
+              }
+            },
+            {
+              "left": {
+                "zh": "把線索用在另一個虛構情境",
+                "en": "Use the clue in a different fictional situation"
+              },
+              "right": {
+                "zh": "探索如何轉用",
+                "en": "Explore how it transfers"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "這是學習練習，不是記憶力測驗。可直接看答案、跳過回想或休息。",
+            "en": "This is learning practice, not a memory assessment. Reading directly, skipping recall or resting are all allowed."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "哪種重溫方式比較想試？",
+          "en": "Which review approach would I like to try?"
+        },
+        "options": [
+          {
+            "zh": "按今天的需要找課",
+            "en": "Find a lesson for today’s need"
+          },
+          {
+            "zh": "比較不同選項理由",
+            "en": "Compare different feedback"
+          },
+          {
+            "zh": "把一個線索換情境使用",
+            "en": "Try one clue in a new context"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "從已開放課節選一個標題。",
+          "en": "Choose a title from the available lessons."
+        },
+        {
+          "zh": "先想一條線索或直接打開重看，兩者都可以。",
+          "en": "Recall one clue or open it directly; either is fine."
+        },
+        {
+          "zh": "只帶走一個想再試的細節；重溫不增加獨立完成課數。",
+          "en": "Take one detail to try again; revisits do not increase the distinct completion count."
+        }
+      ],
+      "home": {
+        "zh": "當孩子說忘記了，我們可以怎樣幫他找回線索？",
+        "en": "When a child says they forgot, how can we help them find a clue again?"
+      }
+    },
+    {
+      "day": 249,
+      "unit": 7,
+      "title": {
+        "zh": "新時間表，舊方法要搬家",
+        "en": "Moving a habit into a new timetable"
+      },
+      "story": {
+        "zh": "長假後，朗晴原本放學先整理書包的習慣不太順利，因為新學期多了一節課後活動。她不是忘了重視整潔，而是回家的時間和精神不同了。糯米拿出兩張時間表，請她找出改變的條件。她把完整整理改到晚飯後，回家先只把翌日必需品放在固定位置。她想試幾天再看看是否合用，也願意請家人幫忙騰出空間。調整習慣是在回應生活，不是推翻以前學過的事。",
+        "en": "After a long break, Long Ching’s habit of sorting her bag immediately after school stops fitting well because a new activity changes her return time. She has not stopped caring about organisation; the timing and her available energy have changed. Mochi places the old and new timetables side by side. Long Ching moves the fuller check to after dinner and initially places only tomorrow’s essentials in a fixed spot. She plans to try it and review, with family help to make space if needed. Adapting a habit responds to life rather than rejecting earlier learning."
+      },
+      "concept": {
+        "zh": "習慣依靠情境線索。時間表、位置或責任改變時，可以重新安排提示和份量，而不是只責怪自己不夠自律。",
+        "en": "Habits rely on contextual cues. When schedules, places or responsibilities change, adjust the cue and amount rather than simply blaming self-discipline."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "朗晴可以先檢查哪個改變？",
+            "en": "Which change could Long Ching examine first?"
+          },
+          "options": [
+            {
+              "zh": "回家時間是否變了",
+              "en": "Whether her return time changed"
+            },
+            {
+              "zh": "原本放物品的位置是否仍可用",
+              "en": "Whether the usual storage place is still available"
+            },
+            {
+              "zh": "今天需要做的工作是否增加",
+              "en": "Whether today’s responsibilities increased"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "時間移動可能令原有提示消失，重新安排比責備更具體。",
+              "en": "A timing change can remove an old cue; rescheduling is more concrete than blame."
+            },
+            {
+              "zh": "位置也是條件，整理空間可能比加提醒更有用。",
+              "en": "Location matters; making space may help more than another reminder."
+            },
+            {
+              "zh": "工作量不同時，份量和支援也可能需要調整。",
+              "en": "A changed workload may call for a different amount or more support."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把生活變化配到可調整的部分。",
+            "en": "Match each life change to something adjustable."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "回家時間延後",
+                "en": "Returning home later"
+              },
+              "right": {
+                "zh": "習慣的提示時間",
+                "en": "The timing cue"
+              }
+            },
+            {
+              "left": {
+                "zh": "固定位置被其他物品佔用",
+                "en": "The usual place is occupied"
+              },
+              "right": {
+                "zh": "物品的存放環境",
+                "en": "The storage environment"
+              }
+            },
+            {
+              "left": {
+                "zh": "新增必須完成的工作",
+                "en": "An additional required responsibility"
+              },
+              "right": {
+                "zh": "任務份量與協助安排",
+                "en": "Task size and support arrangements"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "配對只是起點，不保證某個改法一定有效。可短期試行再回顧，必要時與家人或老師商量。",
+            "en": "These links are starting points, not guarantees. Try a manageable adjustment and review it with family or teacher support if needed."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "生活安排改變時，我想先看甚麼？",
+          "en": "What would I check first when routines change?"
+        },
+        "options": [
+          {
+            "zh": "時間提示",
+            "en": "Timing cues"
+          },
+          {
+            "zh": "環境和位置",
+            "en": "Environment and location"
+          },
+          {
+            "zh": "份量與需要的協助",
+            "en": "Amount and needed support"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替故事人物畫舊、新兩個簡單時間表。",
+          "en": "Draw simple old and new schedules for the character."
+        },
+        {
+          "zh": "圈出一項變化，提出一個小調整。",
+          "en": "Circle one change and propose a small adjustment."
+        },
+        {
+          "zh": "留一個回顧問題，不用記錄私人作息或精確時間。",
+          "en": "Leave one review question without recording your private routine or exact times."
+        }
+      ],
+      "home": {
+        "zh": "家中安排改變時，我們可以怎樣一起調整，而不是只提醒更多次？",
+        "en": "When family arrangements change, how can we adapt together rather than just add reminders?"
+      }
+    },
+    {
+      "day": 250,
+      "unit": 7,
+      "title": {
+        "zh": "作品集選甚麼，不只是最好看",
+        "en": "A portfolio is more than the prettiest work"
+      },
+      "story": {
+        "zh": "小隊要整理學期展示，思敏第一個想法是只放最漂亮的完成品。糯米問，有沒有作品能說明她如何修正一個問題？她找到一張改過兩次的版面、一個讓分工更清楚的清單，還有一段不含私人內容的學習說明。展示不必包含所有經歷，更不用公開心情筆記。思敏可以選擇讓觀眾看見做法的改變，也保留不想分享的部分。",
+        "en": "The team prepares a term display, and Sze Man first wants only the prettiest final work. Mochi asks whether something shows how she revised a problem. She finds a twice-edited layout, a clearer task list and a learning explanation without personal details. A display need not contain every experience or private feelings. Sze Man can show changes in her approach while keeping other parts private. Selection is about purpose and audience, not proving she has no difficulties."
+      },
+      "concept": {
+        "zh": "作品集可以展示過程、修改和學到的方法，不只展示成果。分享前要看目的、對象和私人界線；沒有必要公開心情答案。",
+        "en": "A portfolio can show process, revisions and methods, not only outcomes. Consider purpose, audience and privacy; feelings answers need not be shared."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "思敏想展示如何改進工作，可以選甚麼？",
+            "en": "What could show how Sze Man improved her work?"
+          },
+          "options": [
+            {
+              "zh": "不含私人資料的前後版本和修改原因",
+              "en": "Non-private before-and-after versions with a reason"
+            },
+            {
+              "zh": "一張說明分工如何更清楚的示意清單",
+              "en": "An illustrative list showing clearer roles"
+            },
+            {
+              "zh": "一段描述用了哪個方法的簡短說明",
+              "en": "A brief description of a method used"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "讓觀眾看見具體改變，不需要用分數證明。",
+              "en": "This shows a concrete change without relying on scores."
+            },
+            {
+              "zh": "合作過程也可成為證據，但先移除姓名和私人資料。",
+              "en": "Team process can provide evidence; remove names and private details first."
+            },
+            {
+              "zh": "簡短說明能補充作品看不見的選擇和理由。",
+              "en": "An explanation adds choices and reasons not visible in the work alone."
+            }
+          ]
+        },
+        {
+          "type": "pick",
+          "question": {
+            "zh": "替虛構展示選兩張學習證據卡。",
+            "en": "Choose two learning-evidence cards for a fictional display."
+          },
+          "choose": 2,
+          "options": [
+            {
+              "zh": "說清這份作品想展示甚麼",
+              "en": "State what the work is meant to show"
+            },
+            {
+              "zh": "用一句話說明嘗試的方法",
+              "en": "Explain a method tried in one sentence"
+            },
+            {
+              "zh": "選一個前後改動例子",
+              "en": "Choose one before-and-after example"
+            },
+            {
+              "zh": "留下一條之後想探索的問題",
+              "en": "Include a question for later exploration"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "目的能幫助選擇，不必把所有作品塞進去。",
+              "en": "Purpose guides selection; not every piece must be included."
+            },
+            {
+              "zh": "說明方法能讓人理解你做過的選擇，不必把私人經歷寫進去。",
+              "en": "Explaining a method makes choices understandable without including private experiences."
+            },
+            {
+              "zh": "小改動也可以說明方法，不需要戲劇化成功故事。",
+              "en": "A small revision can show a method without a dramatic success story."
+            },
+            {
+              "zh": "作品也可以展示仍在學習的地方，不必假裝所有問題都已解決。",
+              "en": "Work can show ongoing learning without pretending every question has been solved."
+            }
+          ],
+          "explanation": {
+            "zh": "兩張卡是先處理的重點，不代表跳過其他私隱與同意檢查。此處只規劃虛構展示，不會上載檔案；真實展示仍須取得適當同意。",
+            "en": "Two cards set the first priorities, not permission to skip privacy or consent checks. This plans an imaginary display without uploads; real displays still require appropriate permission."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "整理學習證據時，我想多留意甚麼？",
+          "en": "What would I notice when selecting learning evidence?"
+        },
+        "options": [
+          {
+            "zh": "方法怎樣改變",
+            "en": "How a method changed"
+          },
+          {
+            "zh": "哪些內容應保留私人",
+            "en": "What should stay private"
+          },
+          {
+            "zh": "觀眾需要知道的背景",
+            "en": "Context the audience needs"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用故事挑一件可展示的虛構作品。",
+          "en": "Choose an imaginary piece of work from the story."
+        },
+        {
+          "zh": "加一句說明它呈現甚麼學習。",
+          "en": "Add one sentence about the learning it shows."
+        },
+        {
+          "zh": "檢查私隱與共同作者意願，不需上載任何檔案。",
+          "en": "Check privacy and contributors’ wishes without uploading files."
+        }
+      ],
+      "home": {
+        "zh": "展示成長時，怎樣讓孩子選擇分享範圍？",
+        "en": "How can a child choose the boundaries of sharing growth?"
+      }
+    },
+    {
+      "day": 251,
+      "unit": 7,
+      "title": {
+        "zh": "提醒是幫手，不是責罵聲",
+        "en": "A reminder should help, not scold"
+      },
+      "story": {
+        "zh": "阿皓把手機提醒寫成「又未做？你真懶」，每次看到都想關掉。陽陽問這句話究竟有沒有說清下一步。阿皓把它改成「有空時先放好明天要用的書；忙的話晚飯後再看」。他也減少重複通知，保留一個比較合適的時間。提醒不是要求他永遠準時，也不會用寵物失去成長來威脅。它只是一個能修改的路標，幫他找到想做的小步驟。",
+        "en": "Ho writes a phone reminder saying, “Still not done? You are lazy,” and wants to dismiss it every time. Sunny asks whether the message actually gives a next step. Ho rewrites it: “When available, put tomorrow’s books together; if busy, check after dinner.” He reduces repeated alerts to a more suitable time. The reminder does not demand perfect punctuality or threaten lost pet growth. It is a revisable signpost towards a small action he wants to take."
+      },
+      "concept": {
+        "zh": "有用的提醒說清小動作和時機，不靠羞辱、排名或懲罰。可以調整提醒方式，也可以不用通知。",
+        "en": "A useful reminder names an action and timing without shame, ranking or punishment. Its format can change, and notifications are optional."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "阿皓可以怎樣改寫提醒？",
+            "en": "How could Ho rewrite the reminder?"
+          },
+          "options": [
+            {
+              "zh": "現在方便嗎？先做一個小步驟。",
+              "en": "Is now a suitable time? Start one small step."
+            },
+            {
+              "zh": "如果時間不合，另選今晚合適時段。",
+              "en": "If this time does not fit, choose a suitable time tonight."
+            },
+            {
+              "zh": "看看明天要用的書，其他整理可稍後。",
+              "en": "Check tomorrow’s books; other sorting can wait."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "給出起點，也保留對情境的選擇。",
+              "en": "This provides a starting point and room for context."
+            },
+            {
+              "zh": "容許調整，但仍需按真實責任安排後續。",
+              "en": "This allows adjustment while respecting actual responsibilities."
+            },
+            {
+              "zh": "清楚區分必要小步和其餘工作。",
+              "en": "This separates an essential small step from other work."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把提醒語句配到它提供的資訊。",
+            "en": "Match reminder phrases to the information they offer."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "先放好明天的書",
+                "en": "Put tomorrow’s books together first"
+              },
+              "right": {
+                "zh": "具體小動作",
+                "en": "A concrete small action"
+              }
+            },
+            {
+              "left": {
+                "zh": "晚飯後再確認",
+                "en": "Check after dinner"
+              },
+              "right": {
+                "zh": "可安排的時機",
+                "en": "A planned time"
+              }
+            },
+            {
+              "left": {
+                "zh": "這個提醒可關閉或修改",
+                "en": "This reminder can be turned off or changed"
+              },
+              "right": {
+                "zh": "使用者的選擇",
+                "en": "User choice"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "本課不會替你開通知或更改裝置設定；可只在紙上設計一句提醒。",
+            "en": "This lesson does not enable notifications or change device settings; design a reminder on paper only."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我希望提醒帶來甚麼？",
+          "en": "What would I want from a reminder?"
+        },
+        "options": [
+          {
+            "zh": "清楚起點",
+            "en": "A clear starting point"
+          },
+          {
+            "zh": "合適時機",
+            "en": "Suitable timing"
+          },
+          {
+            "zh": "不帶責罵的語氣",
+            "en": "A non-scolding tone"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構人物寫一句原本不好用的提醒。",
+          "en": "Write an unhelpful reminder for a fictional character."
+        },
+        {
+          "zh": "改成小動作、合適時機和可調整選項。",
+          "en": "Rewrite it with an action, suitable timing and flexibility."
+        },
+        {
+          "zh": "檢查有沒有羞辱或寵物受罰的字句，移除它們。",
+          "en": "Remove shaming words or threats of pet punishment."
+        }
+      ],
+      "home": {
+        "zh": "家庭提醒怎樣才能幫忙開始，而不是令對方只想逃開？",
+        "en": "How can family reminders help someone start instead of wanting to avoid them?"
+      }
+    },
+    {
+      "day": 252,
+      "unit": 7,
+      "title": {
+        "zh": "好用過的工具，也可以換",
+        "en": "A useful tool can be replaced"
+      },
+      "story": {
+        "zh": "文軒以前用一張很詳細的清單準備上學，覺得安心。新學期課表簡化後，清單反而令他花時間勾選很多已不需要的項目。他擔心停用便等於放棄好習慣。Mochi把舊清單摺成一張小卡：工具的工作是幫忙，不是要求人永遠服從。文軒保留「出門前看課表」這個目的，把清單縮成三項，先試兩天，再觀察有否遺漏。他也可保留舊版作參考，不需要刪掉成長紀錄。換方法不是退步，能說清甚麼情況適合甚麼工具，也是一種學習。",
+        "en": "Man Hin once used a detailed school-bag checklist and found it reassuring. A simpler timetable now makes many boxes unnecessary, but he worries that stopping means abandoning a good habit. Mochi folds the old checklist into a smaller card: a tool should help a person, not require permanent obedience. Man Hin keeps the aim of checking tomorrow’s timetable, reduces the list to three items and tries it for two days before noticing omissions. He can keep the old version as a reference; no growth record needs deleting. Changing a method is not going backwards. Explaining when a tool fits is learning too."
+      },
+      "concept": {
+        "zh": "回顧不只問「有沒有堅持」，也問「現在是否有幫助」。保留目的、調整工具、觀察效果，比為了連續紀錄勉強維持更有意義。",
+        "en": "Review asks not only whether a habit continued but whether it still helps. Keep the purpose, adjust the tool and notice the effect rather than maintaining a streak at any cost."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "文軒可以怎樣安全地小試新清單？",
+            "en": "How could Man Hin make a small trial of a new checklist?"
+          },
+          "options": [
+            {
+              "zh": "保留必要項目，試後查看有否遺漏",
+              "en": "Keep essentials and review omissions after a trial"
+            },
+            {
+              "zh": "請熟悉課表的人一起看是否漏了重要內容",
+              "en": "Ask someone familiar with the timetable to check essentials"
+            },
+            {
+              "zh": "先在一個普通上學日試用短版",
+              "en": "Try the short version on an ordinary school day"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "縮短不是隨意省略必需品；先知道清單要完成甚麼。",
+              "en": "Shortening is not dropping essentials at random; know the purpose first."
+            },
+            {
+              "zh": "別人的觀察能補充線索，但不必交出私人筆記。",
+              "en": "Another view can add clues without sharing private notes."
+            },
+            {
+              "zh": "小範圍試用讓方法可修訂，不需立即改掉所有安排。",
+              "en": "A limited trial leaves room to revise without changing every routine."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "替一件不再合用的學習工具安排回顧。",
+            "en": "Review a learning tool that no longer fits well."
+          },
+          "items": [
+            {
+              "zh": "說清工具原本要幫甚麼",
+              "en": "Name the purpose the tool served"
+            },
+            {
+              "zh": "按現在情況試一個小調整",
+              "en": "Try a small adjustment for current conditions"
+            },
+            {
+              "zh": "觀察後選擇保留、修改或停用",
+              "en": "Observe, then keep, revise or retire it"
+            }
+          ],
+          "explanation": {
+            "zh": "不適合時可以停用並尋求協助。練習不會刪除你的課節紀錄，也不因停止某種習慣扣除寵物成長。",
+            "en": "An unsuitable tool may be retired and help requested. This exercise deletes no lesson records and does not reduce pet growth for stopping a habit."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "評估一個工具時，我最想問甚麼？",
+          "en": "What would I most want to ask about a tool?"
+        },
+        "options": [
+          {
+            "zh": "它現在幫到甚麼？",
+            "en": "What does it help with now?"
+          },
+          {
+            "zh": "是否增加不必要負擔？",
+            "en": "Does it add unnecessary burden?"
+          },
+          {
+            "zh": "哪個小修改值得試？",
+            "en": "What small revision is worth trying?"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用故事中的清單寫出一個目的。",
+          "en": "Name one purpose of the story’s checklist."
+        },
+        {
+          "zh": "畫舊版與新版各一小格，指出改動理由。",
+          "en": "Sketch an old and new version and explain the change."
+        },
+        {
+          "zh": "寫一個觀察問題，不用連續天數評價自己。",
+          "en": "Write one observation question without judging yourself by a streak."
+        }
+      ],
+      "home": {
+        "zh": "我們可以保留哪些有用目的，同時放下不再適合的做法？",
+        "en": "Which useful aims could we keep while letting go of methods that no longer fit?"
+      }
+    },
+    {
+      "day": 253,
+      "unit": 7,
+      "title": {
+        "zh": "一星期的線索，不是最後結論",
+        "en": "A week of clues is not a final verdict"
+      },
+      "story": {
+        "zh": "思穎試了一星期放學後先整理書包。三天做得順利，一天有校隊練習，另一天生病休息。她想寫「我只能做到三天，所以沒有毅力」。Mochi把這句話遮住，請她看看日期旁的情境。五天並不一樣；紀錄能幫她發現普通日子容易開始，活動日需要另一提示，生病時則應休息。她可以保留有效的部分，對仍未知道的事留下問號。這份小回顧不是心理評估，也不需要把休息日補成連續紀錄；新一星期仍可以改方法或選另一個目標。",
+        "en": "Sze Wing tries packing her school bag soon after school for one week. Three days go smoothly, one includes team practice, and she rests while ill on another. She wants to write that managing only three days means she lacks persistence. Mochi covers that verdict and asks her to read the circumstances beside each day. The days were not equivalent: ordinary days offered an easier start, activity days may need a different cue, and illness calls for rest. She can keep useful parts and leave unknowns open. This small review is not a psychological assessment or a demand to make up rest days for a streak."
+      },
+      "concept": {
+        "zh": "短期紀錄提供情境線索，不足以定義一個人。留意資料的限制，能令回顧更公平、下一步更具體。",
+        "en": "Short records provide contextual clues, not a definition of a person. Noticing their limits makes review fairer and the next step more specific."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句回顧較貼近思穎的紀錄？",
+            "en": "Which review stays closer to Sze Wing’s record?"
+          },
+          "options": [
+            {
+              "zh": "普通日子較容易開始，活動日還需試方法",
+              "en": "Ordinary days were easier; activity days need another trial"
+            },
+            {
+              "zh": "生病的那天是休息，不是人格證據",
+              "en": "The illness day was rest, not personality evidence"
+            },
+            {
+              "zh": "這星期資料有限，先保留有用的一部分",
+              "en": "This week offers limited data; keep one useful part"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "指出條件比把自己分成有或沒有毅力更有用。",
+              "en": "Naming conditions helps more than classifying yourself as persistent or not."
+            },
+            {
+              "zh": "不用用完成任務來證明休息值得。",
+              "en": "Rest does not need to be earned by completing a task."
+            },
+            {
+              "zh": "不確定可以保留，不需要為每份紀錄下結論。",
+              "en": "Uncertainty may remain; every record need not end with a verdict."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "分辨紀錄、限制和下一步。",
+            "en": "Distinguish a record, a limitation and a next step."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "三個普通日子順利整理",
+                "en": "Packing went smoothly on three ordinary days"
+              },
+              "right": {
+                "zh": "已觀察到的事情",
+                "en": "Observed information"
+              }
+            },
+            {
+              "left": {
+                "zh": "只有一星期，情境不同",
+                "en": "Only one week with different circumstances"
+              },
+              "right": {
+                "zh": "資料的限制",
+                "en": "Limit of the evidence"
+              }
+            },
+            {
+              "left": {
+                "zh": "活動日試另一個提示",
+                "en": "Try another cue on activity days"
+              },
+              "right": {
+                "zh": "可修訂的小嘗試",
+                "en": "A revisable small trial"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "本活動使用虛構紀錄，不會從登入次數或課節數推斷心理狀況。寵物不會因休息而退步。",
+            "en": "This uses fictional records and does not infer mental health from logins or lesson counts. Pets do not lose growth because of rest."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "回顧自己時，我想更公平地留意甚麼？",
+          "en": "What would I notice more fairly in a review?"
+        },
+        "options": [
+          {
+            "zh": "不同日子的條件",
+            "en": "Different daily conditions"
+          },
+          {
+            "zh": "紀錄仍未能說明的事",
+            "en": "What the record cannot establish"
+          },
+          {
+            "zh": "值得保留的小部分",
+            "en": "A useful part worth keeping"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構五天各加一個情境標籤。",
+          "en": "Give each fictional day a context label."
+        },
+        {
+          "zh": "把一句自我批評改成具體觀察。",
+          "en": "Turn a self-critical verdict into a specific observation."
+        },
+        {
+          "zh": "選一個可試、可停、可修訂的下一步。",
+          "en": "Choose a next step that can be tried, stopped or revised."
+        }
+      ],
+      "home": {
+        "zh": "我們可以怎樣談沒有完成的日子，而不把人和紀錄混為一談？",
+        "en": "How can we discuss unfinished days without confusing a person with a record?"
+      }
+    },
+    {
+      "day": 254,
+      "unit": 7,
+      "title": {
+        "zh": "把工具配給情境，不是配給標籤",
+        "en": "Match a tool to a situation, not a label"
+      },
+      "story": {
+        "zh": "Mochi和Sunny收到三封虛構求助信：有人不知道如何開始大任務，有人想表達不願意入鏡，也有人收到了互相矛盾的活動建議。嘉敏想把自己最喜歡的深呼吸方法送給所有人。後來她發現，這三封信需要的可能是拆小步、界線句子和查證問題，而不是同一種暫停工具。她可以先讀清情境，問對方想要哪種幫助，再挑一張可試的卡。工具箱愈來愈多，不代表每次全部都要用；知道何時不用，也是回顧所得的線索。",
+        "en": "Mochi and Sunny receive three fictional help letters: someone cannot start a large task, someone wants to decline a photograph, and someone has conflicting activity advice. Ka Man wants to send her favourite breathing method to everyone. She then notices the letters may call for task breakdown, a boundary sentence and information-checking questions instead of one pause tool. She can understand the situation, ask what kind of help is wanted and offer a card to try. A growing toolbox does not require using every tool each time; recognising when not to use one is part of learning."
+      },
+      "concept": {
+        "zh": "工具要回應眼前需要，而不是貼上「這類人都用這方法」。可以先試、比較、停用，也可以尋求更合適的協助。",
+        "en": "A tool should respond to present needs rather than a label about what people like this should use. Try, compare, stop or seek more suitable help."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "嘉敏拿起工具卡前，可以先問甚麼？",
+            "en": "What could Ka Man ask before choosing a tool card?"
+          },
+          "options": [
+            {
+              "zh": "這個人現在想處理甚麼？",
+              "en": "What does this person want to address now?"
+            },
+            {
+              "zh": "對方希望我提供甚麼幫助？",
+              "en": "What help would the person welcome?"
+            },
+            {
+              "zh": "這張卡有甚麼限制？",
+              "en": "What are this card’s limits?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "先看任務或需要，避免只推薦自己最喜歡的方法。",
+              "en": "Start with the need rather than a favourite method."
+            },
+            {
+              "zh": "先問可以保留對方的選擇，也可能發現只需要聆聽。",
+              "en": "Asking preserves choice and may reveal that listening is enough."
+            },
+            {
+              "zh": "工具不是保證；超出同儕能處理的事要找合適的大人。",
+              "en": "A tool is not a guarantee; matters beyond peer support need an appropriate adult."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "替三封信配一個探索起點。",
+            "en": "Match each letter with an exploration starting point."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "大任務不知道從哪裡開始",
+                "en": "Unsure where to start a large task"
+              },
+              "right": {
+                "zh": "拆成一個可做的小步",
+                "en": "Break off one actionable small step"
+              }
+            },
+            {
+              "left": {
+                "zh": "不想入鏡但想一起慶祝",
+                "en": "Wants to celebrate without being photographed"
+              },
+              "right": {
+                "zh": "說明感受和拍攝界線",
+                "en": "State the feeling and photo boundary"
+              }
+            },
+            {
+              "left": {
+                "zh": "不同活動建議令人困惑",
+                "en": "Different activity suggestions are confusing"
+              },
+              "right": {
+                "zh": "找出關注並查證條件",
+                "en": "Identify concerns and check conditions"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "這些是故事中的可行起點，不是唯一答案或治療建議。需要可隨情境改變。",
+            "en": "These are possible story starting points, not sole answers or treatment advice. Needs can change with context."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "回看工具箱時，我想增加哪種理解？",
+          "en": "What understanding would I add to my toolbox review?"
+        },
+        "options": [
+          {
+            "zh": "它回應甚麼需要",
+            "en": "Which need a tool addresses"
+          },
+          {
+            "zh": "它有甚麼限制",
+            "en": "What its limits are"
+          },
+          {
+            "zh": "何時要問或求助",
+            "en": "When to ask or seek help"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選兩張課程工具卡，為每張寫一個合適情境。",
+          "en": "Choose two course tools and write a fitting situation for each."
+        },
+        {
+          "zh": "再寫一個不宜只靠這張卡的情境。",
+          "en": "Add a situation where that card alone is insufficient."
+        },
+        {
+          "zh": "不需提交真人求助信或私人對話。",
+          "en": "Do not submit real help letters or private conversations."
+        }
+      ],
+      "home": {
+        "zh": "分享建議前，我們怎樣確認方法適合這個情境，而不是只是自己習慣？",
+        "en": "Before suggesting a method, how can we check its fit rather than only our familiarity with it?"
+      }
+    },
+    {
+      "day": 255,
+      "unit": 7,
+      "title": {
+        "zh": "成長地圖，不需要每格一樣滿",
+        "en": "A growth map need not have equal boxes"
+      },
+      "story": {
+        "zh": "學期回顧時，悅彤看到自己做了不少合作練習，卻很少寫私人反思，便擔心成長地圖不夠平均。Sunny請她先看每格真正代表甚麼：有些是看過的課節，有些是自己選擇保存的線索，不是身心健康的分數。她可以對合作有更多興趣，也可以保留不記錄私事的界線。下一步不必把最少的一格補滿，可以挑一個現在有用的主題、重溫舊方法或休息。Mochi和Sunny會跟着參與和故事選擇長大，不要求她把所有感受寫出來才值得被陪伴。",
+        "en": "During a term review, Yuet Tung notices many teamwork activities but few saved personal reflections and worries that her growth map is uneven. Sunny asks what the boxes actually represent: some show lessons viewed and others show clues she chose to save, not scores for physical or mental health. She may be more interested in teamwork and may keep private experiences unwritten. Her next step need not fill the smallest box; she can choose a useful topic, revisit a tool or rest. Mochi and Sunny grow through participation and story choices, not through a requirement to disclose every feeling to deserve companionship."
+      },
+      "concept": {
+        "zh": "平台紀錄反映參與及自選儲存，不是完整的你。不同步伐和不平均的紀錄都不能用來判斷心理健康、人格或價值。",
+        "en": "Platform records reflect participation and optional saving, not the whole person. Uneven records or different paces cannot establish mental health, personality or worth."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "悅彤可以怎樣選下一步？",
+            "en": "How could Yuet Tung choose a next step?"
+          },
+          "options": [
+            {
+              "zh": "選一個目前生活用得着的主題",
+              "en": "Choose a topic useful in current life"
+            },
+            {
+              "zh": "重溫一個想再理解的故事",
+              "en": "Revisit a story she wants to understand better"
+            },
+            {
+              "zh": "今天休息，稍後再決定",
+              "en": "Rest today and decide later"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "有用比填滿所有圖格更重要，不必先完成其他階段。",
+              "en": "Usefulness matters more than filling boxes; other stages are not prerequisites."
+            },
+            {
+              "zh": "重溫也能帶來新理解，無需捏造新的完成紀錄。",
+              "en": "Revisiting can add understanding without inventing new completion records."
+            },
+            {
+              "zh": "休息不會扣除已儲存進度或寵物成長。",
+              "en": "Rest does not remove saved progress or pet growth."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "幫伙伴解讀三種平台紀錄。",
+            "en": "Help the companions interpret three platform records."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "已完成課節數",
+                "en": "Completed lesson count"
+              },
+              "right": {
+                "zh": "平台上的課節參與紀錄",
+                "en": "Recorded lesson participation"
+              }
+            },
+            {
+              "left": {
+                "zh": "私人線索筆記",
+                "en": "Private discovery notes"
+              },
+              "right": {
+                "zh": "學生自願保存的探索方向",
+                "en": "Directions the student voluntarily saved"
+              }
+            },
+            {
+              "left": {
+                "zh": "伙伴故事章節",
+                "en": "Companion story chapters"
+              },
+              "right": {
+                "zh": "參與及故事選擇的旅程",
+                "en": "A journey of participation and story choices"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "沒有寫筆記不代表沒有思考；完成課節也不代表已在現實做到所有方法。本課不是完成280天的證書。",
+            "en": "No note does not mean no reflection; a completed lesson does not prove real-life use of every method. This lesson is not a 280-day completion certificate."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "看自己的紀錄時，我想保留哪個提醒？",
+          "en": "Which reminder would I keep when viewing my records?"
+        },
+        "options": [
+          {
+            "zh": "紀錄不是完整的我",
+            "en": "Records are not the whole of me"
+          },
+          {
+            "zh": "私人線索可以不保存",
+            "en": "Private clues need not be saved"
+          },
+          {
+            "zh": "下一步可依目前需要選",
+            "en": "Next steps can follow current needs"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一張虛構成長地圖，讓各格不一樣。",
+          "en": "Draw a fictional growth map with unequal boxes."
+        },
+        {
+          "zh": "寫出圖表能說和不能說的各一件事。",
+          "en": "Write one thing the chart can show and one it cannot."
+        },
+        {
+          "zh": "選探索、重溫或休息作下一步，不需要補滿。",
+          "en": "Choose exploration, review or rest rather than filling every box."
+        }
+      ],
+      "home": {
+        "zh": "我們看孩子的進度時，怎樣欣賞參與而不把圖表當作整個人的評價？",
+        "en": "How can we appreciate participation without treating a child’s progress chart as a judgement of the whole person?"
+      }
+    },
+    {
+      "day": 256,
+      "unit": 7,
+      "title": {
+        "zh": "記得最深的，不一定是全部",
+        "en": "What stands out is not the whole record"
+      },
+      "story": {
+        "zh": "回顧小組合作時，芊芊只想到最後一次忘記帶材料，便說整個月都沒有幫到人。Sunny請她先看共同工作記錄中可以公開的部分：她曾整理問題、測試遊戲規則，也有一次沒有完成交接。Mochi沒有把困難塗掉，而是讓不同片段一起出現。芊芊可以承認忘帶材料帶來的影響，並記住其他具體貢獻。紀錄也可能不完整，沒有寫下的幫忙不等於不存在。回顧的目的是找下一步，不是選最好或最差的一天來代表整個自己。",
+        "en": "When reviewing teamwork, Chin Chin remembers the last time she forgot materials and concludes she helped nobody all month. Sunny asks her to look at the shareable part of the work record: she organised questions, tested game rules and once missed a handover. Mochi does not erase the difficulty, but lets different moments appear together. Chin Chin can acknowledge the impact of the missing materials while recognising other contributions. Records may also be incomplete; unrecorded help does not automatically mean no help occurred. Review should inform the next step rather than let one best or worst day stand for the whole person."
+      },
+      "concept": {
+        "zh": "突出的記憶和整體紀錄不一定相同。並排看具體片段、承認資料限制，比用「永遠」「完全沒有」作結更公平。",
+        "en": "A vivid memory may differ from the broader record. Compare concrete moments and acknowledge limits rather than conclude with always or never."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪個回顧句子較符合故事中的資訊？",
+            "en": "Which review sentence fits the story’s information?"
+          },
+          "options": [
+            {
+              "zh": "我做過整理和測試，也需要改善交接",
+              "en": "I organised and tested, and can improve handover"
+            },
+            {
+              "zh": "忘帶材料有影響，但不是整個月唯一的事",
+              "en": "Forgetting materials mattered, but was not the only event"
+            },
+            {
+              "zh": "記錄未必完整，先看已知的具體部分",
+              "en": "The record may be incomplete; begin with concrete known parts"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "優點與需要修正的部分可以同時被看見。",
+              "en": "Contributions and areas to repair can be visible together."
+            },
+            {
+              "zh": "承認影響不需把整個人或整個月否定。",
+              "en": "Acknowledge impact without dismissing the person or month."
+            },
+            {
+              "zh": "不要為了平衡而編造好事；未知可以保持未知。",
+              "en": "Do not invent positives for balance; unknowns can stay unknown."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "幫伙伴分辨回顧中的三種說法。",
+            "en": "Help the companions distinguish three review statements."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "記錄寫着曾測試規則",
+                "en": "The record says rules were tested"
+              },
+              "right": {
+                "zh": "具體已知例子",
+                "en": "Specific known example"
+              }
+            },
+            {
+              "left": {
+                "zh": "整個月完全沒有幫忙",
+                "en": "No help was given all month"
+              },
+              "right": {
+                "zh": "超出資料的概括",
+                "en": "Generalisation beyond the evidence"
+              }
+            },
+            {
+              "left": {
+                "zh": "有些事情可能沒有記錄",
+                "en": "Some events may be unrecorded"
+              },
+              "right": {
+                "zh": "需要保留的限制",
+                "en": "Limit to acknowledge"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "使用虛構記錄，不需要讀取或展示同學的私人訊息。完整理解一個人也不只靠平台紀錄。",
+            "en": "Use fictional records, not classmates’ private messages. Understanding a person extends beyond platform records."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "做回顧時，哪個提醒對我較有用？",
+          "en": "Which reminder would help my reviews?"
+        },
+        "options": [
+          {
+            "zh": "找具體例子",
+            "en": "Look for concrete examples"
+          },
+          {
+            "zh": "避免用一次代替全部",
+            "en": "Avoid one event standing for everything"
+          },
+          {
+            "zh": "不編造也不抹掉",
+            "en": "Neither invent nor erase"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構小組寫兩項貢獻和一項待修正行動。",
+          "en": "Write two contributions and one action to improve for a fictional team."
+        },
+        {
+          "zh": "把「完全沒有」改成符合已知資料的句子。",
+          "en": "Replace “nothing at all” with an evidence-fitting sentence."
+        },
+        {
+          "zh": "留一個問號給未記錄的部分，再選一個下一步。",
+          "en": "Leave a question mark for unrecorded parts and choose a next step."
+        }
+      ],
+      "home": {
+        "zh": "回顧一天時，我們能否同時聽見順利和困難，而不要求一定正面？",
+        "en": "Can we hear both useful and difficult moments in a day without demanding a positive verdict?"
+      }
+    },
+    {
+      "day": 257,
+      "unit": 7,
+      "title": {
+        "zh": "寫給之後的我：這張卡可以改",
+        "en": "A note to future me: this card can change"
+      },
+      "story": {
+        "zh": "學期快結束，朗讀小組要留一張工具卡給下次活動使用。梓朗最初寫「我以後一定每天練習，永不緊張」。Mochi建議把保證改成可用資訊：上次三詞提示卡幫他記住次序；若下次活動規則不同，要先詢問能否使用；若太累或卡住，可以調整、休息或找老師。Sunny在卡角加一個鉛筆圖案，代表之後可以修改。這不是對未來自己下命令，也不要求280天已完成。卡片可以只用虛構人物寫，私人版本可留在自己選擇的地方，不必交給平台或家長。",
+        "en": "As the term ends, the reading group leaves a tool card for a future activity. Tsz Long first writes that he will practise every day and never feel nervous. Mochi suggests useful information instead of guarantees: three keyword cues helped him remember a sequence, new activity rules may require checking permission, and fatigue or difficulty may call for adjustment, rest or teacher help. Sunny adds a pencil icon to show the card can change. It is not an order to a future self or a claim that 280 days are complete. Students may write for a fictional person, and no private version needs submitting."
+      },
+      "concept": {
+        "zh": "延續計劃可以是有條件、可修改的提示，而不是完美承諾。寫下曾有用的做法、限制和支援，比要求永不困難更實際。",
+        "en": "A continuation plan can be conditional and revisable rather than a perfect promise. Record useful methods, limits and support instead of demanding no future difficulty."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句適合放進梓朗的未來工具卡？",
+            "en": "Which sentence belongs on Tsz Long’s future tool card?"
+          },
+          "options": [
+            {
+              "zh": "三詞提示曾有幫助，下次先看是否適用",
+              "en": "Three keywords helped before; check whether they fit next time"
+            },
+            {
+              "zh": "若安排改變，可以修訂，不算違約",
+              "en": "If conditions change, revise the plan without treating it as a broken contract"
+            },
+            {
+              "zh": "需要時可找老師協助，不必獨自做到",
+              "en": "Teacher help is available to seek; I need not manage alone"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "保留情境和限制，不把一次成功當成永遠有效。",
+              "en": "Keep context and limits rather than turn one success into a permanent guarantee."
+            },
+            {
+              "zh": "工具卡服務學習，不應成為責備未來自己的證據。",
+              "en": "A learning card should not become evidence for blaming a future self."
+            },
+            {
+              "zh": "具體支援途徑能令計劃更可行；實際可用安排仍需確認。",
+              "en": "A support route makes a plan more feasible, while actual availability still needs checking."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "製作一張可修改的延續卡。",
+            "en": "Make a revisable continuation card."
+          },
+          "items": [
+            {
+              "zh": "記一個曾有幫助的具體做法與情境",
+              "en": "Record a useful method and its context"
+            },
+            {
+              "zh": "寫出何時需調整、停止或求助",
+              "en": "Note when to adapt, stop or ask for help"
+            },
+            {
+              "zh": "留出之後更新的空格",
+              "en": "Leave space for a later update"
+            }
+          ],
+          "explanation": {
+            "zh": "不需約定每天上線、連續完成或公開私人感受。伙伴成長不會因修改計劃而倒退。",
+            "en": "No daily logins, streaks or public feelings are required. Revising a plan does not reverse companion growth."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "給之後的自己，我想留下哪種提醒？",
+          "en": "What reminder would I leave a future self?"
+        },
+        "options": [
+          {
+            "zh": "可試的方法，不是命令",
+            "en": "A method to try, not an order"
+          },
+          {
+            "zh": "可修改的空間",
+            "en": "Room to revise"
+          },
+          {
+            "zh": "不必獨自承擔的支援",
+            "en": "Support so I need not manage alone"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構梓朗畫一張有鉛筆標記的工具卡。",
+          "en": "Draw a pencil-marked tool card for fictional Tsz Long."
+        },
+        {
+          "zh": "填一項做法、一項限制和一個求助途徑。",
+          "en": "Add a method, a limit and a support route."
+        },
+        {
+          "zh": "留一格空白給之後修改，不用上載或儲存私人版本。",
+          "en": "Leave an update space; no private upload or save is needed."
+        }
+      ],
+      "home": {
+        "zh": "我們可以怎樣讓計劃幫助未來的自己，而不是拿來責備沒有完全做到？",
+        "en": "How can a plan help a future self rather than blame them for not following it perfectly?"
+      }
+    },
+    {
+      "day": 258,
+      "unit": 7,
+      "title": {
+        "zh": "課室好用，回家要怎樣改？",
+        "en": "A classroom tool may need adapting at home"
+      },
+      "story": {
+        "zh": "在課室，小組用「輪流說一句」讓討論更清楚。文軒回家後想立即規定全家吃飯時都照做，妹妹卻想先安靜吃飯，家人也不明白為甚麼突然多了一條規則。Sunny提醒他，從課程帶回方法，不等於有權替別人設規矩。文軒可以先說明在校怎樣有幫助，問大家願不願意在一次簡短計劃討論中試用；也可只調整自己的聆聽方式。家裡的時間、關係和需要不同，工具要經同意再適應，不是原樣搬運才算學會。",
+        "en": "In class, one-sentence turns help a group discussion stay clear. At home, Man Hin wants to make everyone use the rule at dinner, but his sister wants to eat quietly and others do not understand the sudden instruction. Sunny explains that bringing home a course method does not give authority to set rules for others. Man Hin can describe how it helped at school and ask whether the family would try it for a short planning discussion, or simply adjust his own listening. Home has different timing, relationships and needs; adapting a tool by agreement shows learning more than copying it unchanged."
+      },
+      "concept": {
+        "zh": "轉移學習要看情境與同意。可分享方法、提出小試驗，也要接受對方不想參與或需要修改。",
+        "en": "Transferring learning requires context and consent. Share a method or offer a small trial while accepting refusal or adaptation."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "文軒可以怎樣提出家中小試驗？",
+            "en": "How could Man Hin propose a small home trial?"
+          },
+          "options": [
+            {
+              "zh": "分享在校例子，問大家是否想試",
+              "en": "Share the school example and ask whether others want to try"
+            },
+            {
+              "zh": "只先練習自己不打斷別人",
+              "en": "First practise not interrupting others himself"
+            },
+            {
+              "zh": "選大家同意的短討論，試後可取消或改動",
+              "en": "Choose an agreed short discussion with permission to stop or change"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "解釋用途比宣布新規矩更尊重。",
+              "en": "Explaining a purpose is more respectful than declaring a rule."
+            },
+            {
+              "zh": "自己的可控行動不需要逼所有人一起參與。",
+              "en": "A personal action does not require forcing everyone to participate."
+            },
+            {
+              "zh": "試驗要可退出，不以不配合標籤拒絕者。",
+              "en": "A trial should allow opting out without labelling someone uncooperative."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "把一張課室工具卡帶到新情境。",
+            "en": "Bring a classroom tool into a new setting."
+          },
+          "items": [
+            {
+              "zh": "說清原本方法幫了甚麼",
+              "en": "Explain what the original method helped"
+            },
+            {
+              "zh": "了解新情境需要並徵求參與意願",
+              "en": "Understand the new needs and ask about participation"
+            },
+            {
+              "zh": "小範圍試用後共同決定是否修改",
+              "en": "Try on a small scale and agree whether to revise"
+            }
+          ],
+          "explanation": {
+            "zh": "只用虛構家庭演練即可，不要求真實家人合作，也不會收集家庭對話。",
+            "en": "A fictional family is enough; no real family participation or conversation collection is required."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "分享課程方法時，我想更留意甚麼？",
+          "en": "What would I notice when sharing a course method?"
+        },
+        "options": [
+          {
+            "zh": "新情境是否相同",
+            "en": "Whether the new context differs"
+          },
+          {
+            "zh": "對方是否願意",
+            "en": "Whether others are willing"
+          },
+          {
+            "zh": "可否先調整自己",
+            "en": "Whether I can adjust my own action first"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選一張課程工具，寫出原本用途。",
+          "en": "Choose a course tool and name its original purpose."
+        },
+        {
+          "zh": "為虛構家庭改一個條件。",
+          "en": "Adapt one condition for a fictional family."
+        },
+        {
+          "zh": "加一句可以拒絕或停止的邀請。",
+          "en": "Add an invitation that allows refusal or stopping."
+        }
+      ],
+      "home": {
+        "zh": "當孩子分享新方法時，我們怎樣一起試用，而不是把它變成每人必須遵守的新規矩？",
+        "en": "How can a child’s new method become a shared trial rather than another compulsory household rule?"
+      }
+    },
+    {
+      "day": 259,
+      "unit": 7,
+      "title": {
+        "zh": "三種旅程風格，都不是高低榜",
+        "en": "Three journey styles, not a ranking"
+      },
+      "story": {
+        "zh": "Mochi和Sunny在故事岔路口放了三張畫：一張是一起照顧小花園，一張是探索新小路，一張是合作製作紙劇場。雅琳問哪張代表自己心理狀態最好，Sunny搖頭：這些只是故事中想把注意放在哪裡，並不是健康成績。今天選照顧，不代表以後不能探索；喜歡創作，也不表示必須最外向。雅琳可以選一個想看的故事方向，或先不選。伙伴的結局都保留溫暖和成長，不用透過公開私事、保持開心或超越同學才能得到好的陪伴。",
+        "en": "At a story fork, Mochi and Sunny set out pictures of tending a small garden together, exploring a new path and making a paper theatre. Nga Lam asks which shows the best mental health. Sunny explains that they are story directions for attention, not health results. Choosing care today does not prevent exploration later, and enjoying creation does not require being outgoing. Nga Lam may imagine a direction or leave it open. The companions’ endings all preserve warmth and growth; good companionship is not earned through private disclosures, constant happiness or outperforming classmates."
+      },
+      "concept": {
+        "zh": "故事選擇表達當下想探索的方向，不是人格、健康或道德排名。不同結局可以同樣有價值。",
+        "en": "A story choice expresses a direction to explore now, not a personality, health or moral ranking. Different endings can be equally valuable."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "雅琳可以怎樣理解三張故事畫？",
+            "en": "How could Nga Lam understand the three story pictures?"
+          },
+          "options": [
+            {
+              "zh": "照顧、探索和創作是不同方向，不是分數",
+              "en": "Care, exploration and creation are directions, not scores"
+            },
+            {
+              "zh": "現在喜歡一張，之後也可以喜歡另一張",
+              "en": "A preference now may differ later"
+            },
+            {
+              "zh": "沒有想選也可以先看看故事",
+              "en": "It is fine to leave the choice open and read"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "不需要找一張最高級的畫來證明自己有進步。",
+              "en": "No highest-level picture is needed to prove progress."
+            },
+            {
+              "zh": "喜好可變，不把一次選擇變成固定身份。",
+              "en": "Preferences may change without fixing an identity."
+            },
+            {
+              "zh": "略過個人選擇不會失去已完成課節或伙伴成長。",
+              "en": "Skipping a personal choice does not remove lesson records or companion growth."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "幫伙伴把故事方向與活動連起來。",
+            "en": "Connect story directions with the companions’ activities."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "照顧",
+                "en": "Care"
+              },
+              "right": {
+                "zh": "一起規劃小花園的輪流照料",
+                "en": "Plan shared turns tending a small garden"
+              }
+            },
+            {
+              "left": {
+                "zh": "探索",
+                "en": "Exploration"
+              },
+              "right": {
+                "zh": "在虛構地圖上提出新問題",
+                "en": "Ask new questions on a fictional map"
+              }
+            },
+            {
+              "left": {
+                "zh": "創作",
+                "en": "Creation"
+              },
+              "right": {
+                "zh": "合作編一幕紙劇場",
+                "en": "Create a paper-theatre scene together"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "本課只討論故事方向，不會替你設定或改寫伙伴結局。真正伙伴頁的解鎖依參與和故事選擇，不用健康分數。",
+            "en": "This lesson discusses directions without setting or changing your companion ending. Companion-page unlocks use participation and story choices, not health scores."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "如果只作今天的故事想像，我想留意甚麼？",
+          "en": "For today’s story imagination only, what would I notice?"
+        },
+        "options": [
+          {
+            "zh": "溫柔照顧與分工",
+            "en": "Care and shared responsibility"
+          },
+          {
+            "zh": "好奇提問與發現",
+            "en": "Curiosity and discovery"
+          },
+          {
+            "zh": "合作表達與創作",
+            "en": "Shared expression and creation"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "為虛構伙伴畫三個同樣溫暖的故事方向。",
+          "en": "Draw three equally warm story directions for fictional companions."
+        },
+        {
+          "zh": "每個方向加一件可用紙筆想像的事。",
+          "en": "Add one paper-and-pencil activity for each."
+        },
+        {
+          "zh": "不用選出最好，也不用公開私人感受。",
+          "en": "No best direction or private disclosure is required."
+        }
+      ],
+      "home": {
+        "zh": "我們怎樣欣賞不同的成長方向，而不是只把某一種表現當成好結局？",
+        "en": "How can we appreciate different growth directions instead of treating one performance style as the good ending?"
+      }
+    },
+    {
+      "day": 260,
+      "unit": 7,
+      "title": {
+        "zh": "中途行囊：留下工具，也留下空白",
+        "en": "Midway backpack: keep tools and leave space"
+      },
+      "story": {
+        "zh": "Mochi和Sunny在旅程中途整理行囊，發現裡面有情緒詞卡、暫停卡、交接表和探索問題。家朗想全部帶上，因為怕少一張便代表沒有進步。Sunny請他先想下一段虛構旅程需要甚麼，再挑兩件重點工具；其他卡可以留在地圖上，之後再看。Mochi特意留一個空袋給尚未知道的需要。這個故事提醒：走到第260天的課頁，不代表前面259課已完成；平台只記錄真正儲存的參與。行囊沒有健康分數，伙伴不會因休息、改選或少寫私人筆記而失去成長。",
+        "en": "Mochi and Sunny sort their backpack at a midway stop and find emotion cards, pause cards, handover notes and exploration questions. Ka Long wants everything because leaving a card feels like failing to progress. Sunny asks what the next fictional stretch needs and suggests two priority tools, with others available on the map later. Mochi leaves an empty pocket for unknown needs. Opening the Day 260 page does not mean completing the previous 259 lessons; the platform records only saved participation. The backpack has no health score, and rest, changed choices or fewer private notes do not reduce companion growth."
+      },
+      "concept": {
+        "zh": "回顧是選擇合用工具，不是把所有格子填滿。課節編號、參與紀錄、私人筆記和真正生活改變是不同的事。",
+        "en": "Review selects useful tools rather than fills every box. Lesson numbers, participation records, private notes and real-life change are different things."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "替行囊標籤分清三件事。",
+            "en": "Distinguish three backpack labels."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "打開第260天",
+                "en": "Opening Day 260"
+              },
+              "right": {
+                "zh": "正在看的課節編號",
+                "en": "The number of the lesson being viewed"
+              }
+            },
+            {
+              "left": {
+                "zh": "帳戶顯示已完成幾課",
+                "en": "The account shows completed lessons"
+              },
+              "right": {
+                "zh": "實際儲存的參與紀錄",
+                "en": "Actually saved participation"
+              }
+            },
+            {
+              "left": {
+                "zh": "在生活中試過並覺得有幫助",
+                "en": "Tried a method in life and found it useful"
+              },
+              "right": {
+                "zh": "需要另外觀察的生活經驗",
+                "en": "A real-life experience requiring separate observation"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "不能從課號或登入次數推斷健康改善，也不會由本課替你補記未完成的課節。",
+            "en": "A lesson number or login count cannot establish improved health, and this lesson does not credit unfinished lessons."
+          }
+        },
+        {
+          "type": "pick",
+          "question": {
+            "zh": "替下一段虛構旅程選兩件重點工具。",
+            "en": "Choose two priority tools for the next fictional stretch."
+          },
+          "choose": 2,
+          "options": [
+            {
+              "zh": "分清已知和猜想的卡",
+              "en": "A known-versus-guessed card"
+            },
+            {
+              "zh": "可調整的暫停與求助卡",
+              "en": "An adjustable pause-and-help card"
+            },
+            {
+              "zh": "說清界線和同意的卡",
+              "en": "A boundaries-and-consent card"
+            },
+            {
+              "zh": "低風險小試驗的問題卡",
+              "en": "A low-risk trial question card"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "不清楚時保留問號，不用急着定義自己或別人。",
+              "en": "Leave question marks rather than define yourself or others prematurely."
+            },
+            {
+              "zh": "方法可改，也可以休息或求助，不需證明已冷靜。",
+              "en": "Adapt, rest or seek help without proving calmness."
+            },
+            {
+              "zh": "分享或協作要有選擇，其他人的同意不能略過。",
+              "en": "Sharing and cooperation require choice; others’ consent cannot be skipped."
+            },
+            {
+              "zh": "小試驗取得線索，不負責判定一生方向。",
+              "en": "Small trials gather clues rather than determine a life direction."
+            }
+          ],
+          "explanation": {
+            "zh": "兩件只是今天故事的重點，安全、尊重和同意始終適用，即使沒有選該卡。這不會改變伙伴結局或儲存私人答案。",
+            "en": "The pair prioritises today’s story. Safety, respect and consent always apply, even without selecting that card. This neither changes companion endings nor saves private answers."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "中途回看時，我想給自己哪種空間？",
+          "en": "What room would I give myself at a midway review?"
+        },
+        "options": [
+          {
+            "zh": "選合用的工具",
+            "en": "Choose suitable tools"
+          },
+          {
+            "zh": "保留未知與空白",
+            "en": "Keep unknowns and empty space"
+          },
+          {
+            "zh": "按需要休息或改路",
+            "en": "Rest or change course when needed"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一個虛構行囊，放兩件工具並留一格空白。",
+          "en": "Draw a fictional backpack with two tools and an empty pocket."
+        },
+        {
+          "zh": "寫一項工具能幫及不能保證的事情。",
+          "en": "Write what one tool may help and cannot guarantee."
+        },
+        {
+          "zh": "選擇下一課、重溫或休息，不把本頁當畢業證書。",
+          "en": "Choose another lesson, review or rest without treating this page as a certificate."
+        }
+      ],
+      "home": {
+        "zh": "陪孩子回顧時，我們怎樣看見真正的小發現，而不只追求課號或完成數？",
+        "en": "How can a review notice genuine small discoveries rather than chase lesson numbers or counts?"
+      }
+    },
+    {
+      "day": 261,
+      "unit": 7,
+      "title": {
+        "zh": "我可以分享學到的，不必分享全部私事",
+        "en": "Share the learning without every private detail"
+      },
+      "story": {
+        "zh": "家長想知道成長課程學了甚麼，雅琳卻不想把私人線索逐題說出來。她以為只有全部公開或完全不談兩種選擇。Mochi拿出第三張卡：分享一個故事、工具或一般主題。雅琳可以介紹「把已知和猜想分開」，用課程虛構人物示範，也可說自己目前不想談個人原因。家長可以從完成紀錄知道她有參與，但紀錄不代表知道她所有感受。平台中的私人筆記仍只在學生帳戶顯示；本課的對話練習不會把它們改成共享，也不要求秘密處理安全問題。",
+        "en": "A parent asks what the growth course covers, but Nga Lam does not want to discuss every private clue. She assumes the choices are total disclosure or no conversation. Mochi offers a third card: share a story, tool or general theme. Nga Lam can explain separating known facts from guesses using fictional course characters while keeping personal reasons private. Participation records can show engagement, not reveal every feeling. Private notes remain visible in the student account rather than becoming shared through this activity. Privacy also does not require hiding a safety concern instead of seeking appropriate support."
+      },
+      "concept": {
+        "zh": "分享學習與公開私人答案是不同選擇。可以談工具和故事、設定界線，也可以在需要時向可信任成人求助。",
+        "en": "Sharing learning and disclosing private answers are different choices. Discuss tools or stories, set boundaries and seek trusted adult help when needed."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "雅琳可以怎樣介紹課程而保留私隱？",
+            "en": "How could Nga Lam describe the course while keeping privacy?"
+          },
+          "options": [
+            {
+              "zh": "我們學了分開事實和猜想，我用故事示範",
+              "en": "We practised separating facts and guesses; I can show a story example"
+            },
+            {
+              "zh": "我想談方法，私人答案暫時不想分享",
+              "en": "I would like to discuss the method, not my private answers now"
+            },
+            {
+              "zh": "今天先不談，之後可選一個故事一起看",
+              "en": "Not today; we could choose a story together another time"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "分享概念已是有意義的對話，不需附上私人證據。",
+              "en": "Sharing a concept is meaningful without private evidence."
+            },
+            {
+              "zh": "清楚界線有助理解，不代表拒絕所有支持。",
+              "en": "A clear boundary does not refuse all support."
+            },
+            {
+              "zh": "稍後選擇應由雙方商量，不需要被迫交出筆記。",
+              "en": "A later choice can be agreed without forced access to notes."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "分辨三種可以不同處理的資訊。",
+            "en": "Distinguish three kinds of information."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "虛構人物的故事和工具",
+                "en": "Fictional stories and tools"
+              },
+              "right": {
+                "zh": "可以用來一般討論的教材",
+                "en": "Material for general discussion"
+              }
+            },
+            {
+              "left": {
+                "zh": "學生自願保存的私人線索",
+                "en": "A student’s voluntarily saved private clue"
+              },
+              "right": {
+                "zh": "不是自動向家長公開的答案",
+                "en": "An answer not automatically shown to parents"
+              }
+            },
+            {
+              "left": {
+                "zh": "需要立即安全支援的情況",
+                "en": "A situation needing immediate safety support"
+              },
+              "right": {
+                "zh": "應尋求合適成人協助",
+                "en": "Seek appropriate adult help"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "家長可看連結學生的參與，不等於可讀私人答案。本課沒有改動帳戶權限或分享設定。",
+            "en": "A parent can see linked participation, not private answers. This lesson changes no permissions or sharing settings."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "談學習時，我想保留哪種選擇？",
+          "en": "What choice would I keep when discussing learning?"
+        },
+        "options": [
+          {
+            "zh": "用故事談方法",
+            "en": "Discuss methods through stories"
+          },
+          {
+            "zh": "說清私人界線",
+            "en": "State privacy boundaries"
+          },
+          {
+            "zh": "需要時選擇可信任支援",
+            "en": "Choose trusted support when needed"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選一個公開課程概念，用虛構角色示範。",
+          "en": "Choose a public course concept and illustrate it with a fictional character."
+        },
+        {
+          "zh": "寫一句溫和而清楚的分享界線。",
+          "en": "Write a gentle, clear sharing boundary."
+        },
+        {
+          "zh": "不用複製私人筆記或提供真實對話。",
+          "en": "Do not copy private notes or supply real conversations."
+        }
+      ],
+      "home": {
+        "zh": "我們能怎樣問孩子今天學了甚麼，同時不要求每個私人答案？",
+        "en": "How can we ask about learning without demanding every private answer?"
+      }
+    },
+    {
+      "day": 262,
+      "unit": 7,
+      "title": {
+        "zh": "小小慶祝，不需要獎品或比較",
+        "en": "A small celebration needs no prize or comparison"
+      },
+      "story": {
+        "zh": "Mochi和Sunny完成了一次故事練習，家朗想辦一個只有最高完成數才能參加的慶祝。悅彤問，那些今天只讀了一段、選擇休息或沒有保存私人答案的人呢？大家決定把慶祝改成分享一個願意公開的小發現，或只安靜欣賞紙上花園。有人可以畫一片葉子，有人說謝謝，也有人不想參加。這不是頒發健康或品格獎項，更不需要購買禮物。課程參與可以被看見，但不必把陪伴和歸屬感變成靠數字贏回來的待遇。",
+        "en": "After a story exercise, Ka Long proposes a celebration only for those with the highest completion counts. Yuet Tung asks about people who read one passage, rested or saved no private answer today. The group instead offers an optional small discovery to share or quiet appreciation of a paper garden. Someone may draw a leaf, offer thanks or decline. This is not an award for health or character and requires no gifts. Participation can be recognised without making companionship and belonging benefits that must be won through numbers."
+      },
+      "concept": {
+        "zh": "慶祝可以欣賞參與、方法和合作，而不比較健康、人格或私人披露。休息者和較慢步伐的人也值得被尊重。",
+        "en": "Celebration can appreciate participation, methods and cooperation without comparing health, personality or disclosure. Rest and slower paces deserve respect."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪種慶祝保留不同參與方式？",
+            "en": "Which celebration leaves room for different participation?"
+          },
+          "options": [
+            {
+              "zh": "可畫葉子、說一句或安靜看，不排名",
+              "en": "Draw a leaf, say a sentence or watch quietly without rankings"
+            },
+            {
+              "zh": "分享一個公開故事工具，不要求私人經歷",
+              "en": "Share a public story tool without personal experiences"
+            },
+            {
+              "zh": "讓不想參與的人自由選擇其他安靜活動",
+              "en": "Let those declining choose another quiet activity"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "不同方式都可有位置，不需先取得最高分。",
+              "en": "Different formats can belong without a top score."
+            },
+            {
+              "zh": "公開教材也值得討論，不用以披露私事證明投入。",
+              "en": "Public material matters without disclosure proving engagement."
+            },
+            {
+              "zh": "退出不是破壞氣氛，不應受到嘲笑或扣進度。",
+              "en": "Declining is not spoiling things and should bring neither ridicule nor lost progress."
+            }
+          ]
+        },
+        {
+          "type": "pick",
+          "question": {
+            "zh": "替紙上花園選兩項可選慶祝活動。",
+            "en": "Choose two optional celebration activities for the paper garden."
+          },
+          "choose": 2,
+          "options": [
+            {
+              "zh": "畫一片寫着方法的葉子",
+              "en": "Draw a leaf naming a method"
+            },
+            {
+              "zh": "替虛構人物寫一句欣賞",
+              "en": "Write appreciation for a fictional character"
+            },
+            {
+              "zh": "重看一張喜歡的故事圖",
+              "en": "Revisit a favourite story picture"
+            },
+            {
+              "zh": "留一個可安靜休息的位置",
+              "en": "Leave room for quiet rest"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "寫工具而非健康分數，葉子大小不代表人的價值。",
+              "en": "Name a tool, not a health score; leaf size does not show worth."
+            },
+            {
+              "zh": "欣賞具體行動，不評誰最好或最乖。",
+              "en": "Appreciate an action without judging who is best or most obedient."
+            },
+            {
+              "zh": "重溫不必新增完成數，也可以只是欣賞。",
+              "en": "Revisiting need not add a completion count."
+            },
+            {
+              "zh": "休息本來就可以，不需選到這張卡才獲准。",
+              "en": "Rest is allowed regardless of whether this card is selected."
+            }
+          ],
+          "explanation": {
+            "zh": "兩項是故事活動選擇，不會發獎品、改伙伴結局或增加未完成課節；尊重和休息始終可用。",
+            "en": "These are story activities, not prizes, ending changes or credit for unfinished lessons. Respect and rest remain available."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "慶祝學習時，我想欣賞甚麼？",
+          "en": "What would I appreciate in learning celebrations?"
+        },
+        "options": [
+          {
+            "zh": "一個有用方法",
+            "en": "A useful method"
+          },
+          {
+            "zh": "一次具體合作",
+            "en": "A specific collaboration"
+          },
+          {
+            "zh": "按自己步伐參與",
+            "en": "Participation at one’s own pace"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一個沒有排行榜的虛構紙上花園。",
+          "en": "Draw a fictional paper garden without a leaderboard."
+        },
+        {
+          "zh": "加兩種可選參與方式和一個退出空間。",
+          "en": "Add two optional formats and room to decline."
+        },
+        {
+          "zh": "不用購買獎品、分享私人答案或比較真人紀錄。",
+          "en": "Buy no prizes, share no private answers and compare no real records."
+        }
+      ],
+      "home": {
+        "zh": "我們如何慶祝孩子的學習，同時讓慢一點或需要休息的人也有歸屬感？",
+        "en": "How can learning celebrations include those who move slowly or need rest?"
+      }
+    },
+    {
+      "day": 263,
+      "unit": 7,
+      "title": {
+        "zh": "教給故事角色，檢查自己懂了多少",
+        "en": "Explain to a story character to check understanding"
+      },
+      "story": {
+        "zh": "陽陽讀過「先查問再推斷」，便請糯米教他用在一個新的故事：同伴在走廊沒有揮手。糯米先背出標語，卻說不出要查甚麼。於是他把概念改成自己的話：沒揮手是觀察，故意不理我是猜測，也許對方根本沒看見。糯米發現自己懂了這部分，但不確定怎樣不逼問地查清，便回到溝通課找例子。他不用把朋友變成測試對象，也不用公開私人經驗。能說明一個新例子，比只認得一句口號更能指出哪裏已清楚、哪裏仍要學。",
+        "en": "Sunny has read “check before assuming” and asks Mochi to explain it in a new story: a companion did not wave in the corridor. Mochi repeats the slogan but cannot say what to check. He then uses his own words: not waving is an observation, intentional rejection is a guess, and perhaps the companion did not see him. He understands that distinction but is unsure how to ask without demanding an answer, so he revisits a communication lesson. No real friend needs to become a test subject, and no private experience needs sharing. Explaining a new example reveals understanding and useful questions better than recognising a slogan alone."
+      },
+      "concept": {
+        "zh": "用自己的話和新例子解釋，再標示不清楚的地方；這是學習檢查，不是能力排名。",
+        "en": "Explain in your own words with a new example, then mark what remains unclear. This checks learning, not ability rank."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "安排糯米的自我檢查。",
+            "en": "Arrange Mochi’s learning check."
+          },
+          "items": [
+            {
+              "zh": "選一個公開故事概念",
+              "en": "Choose a public story concept"
+            },
+            {
+              "zh": "不用照抄，換新人物或情境說明",
+              "en": "Explain it with a new character or setting rather than copying"
+            },
+            {
+              "zh": "指出不清楚處，再找例子或求助",
+              "en": "Identify uncertainty, then revisit an example or ask for help"
+            }
+          ],
+          "explanation": {
+            "zh": "不必流利演講；畫圖、短句、安靜書寫都可以。",
+            "en": "A fluent speech is unnecessary; drawing, short phrases and quiet writing are valid."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "只記得標語但說不出例子，下一步可以是甚麼？",
+            "en": "If only the slogan comes to mind, what is a useful next step?"
+          },
+          "options": [
+            {
+              "zh": "回到故事找一個觀察與猜測",
+              "en": "Return to the story for one observation and one guess"
+            },
+            {
+              "zh": "畫兩格圖，再問自己缺了哪個連結",
+              "en": "Draw two panels and notice the missing connection"
+            },
+            {
+              "zh": "認定自己學不會，永遠不再試",
+              "en": "Decide learning is impossible and never try again"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "重溫是找資料，不是失去進度。",
+              "en": "Revisiting finds information; it does not remove progress."
+            },
+            {
+              "zh": "換表達方式可讓缺口看得見。",
+              "en": "A different format may make a gap visible."
+            },
+            {
+              "zh": "暫時想不到例子只指出下一步需要支持，不能決定終身能力。",
+              "en": "A missing example points to support needed now, not lifelong ability."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "重溫時，我想試哪種說明？",
+          "en": "Which explanation would I try when reviewing?"
+        },
+        "options": [
+          {
+            "zh": "換一個故事例子",
+            "en": "Use a new fictional example"
+          },
+          {
+            "zh": "畫出步驟",
+            "en": "Draw the steps"
+          },
+          {
+            "zh": "寫下仍不懂的問題",
+            "en": "Write the remaining question"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選一課公開概念，不使用私人筆記。",
+          "en": "Choose a public lesson concept, not private notes."
+        },
+        {
+          "zh": "用一句話或兩格圖教給糯米或陽陽。",
+          "en": "Explain it to Mochi or Sunny in a sentence or two panels."
+        },
+        {
+          "zh": "留下問號也可以，不需要提交給任何人。",
+          "en": "A question mark is welcome; nothing needs submitting to anyone."
+        }
+      ],
+      "home": {
+        "zh": "我們能否問「你會怎樣向故事角色解釋」，而不是只問「全部明白未」？",
+        "en": "Could we ask how to explain an idea to a story character rather than only asking whether everything is understood?"
+      }
+    },
+    {
+      "day": 264,
+      "unit": 7,
+      "title": {
+        "zh": "離線小卡也能延續一個方法",
+        "en": "An offline card can carry one useful method"
+      },
+      "story": {
+        "zh": "周末出門前，欣然想重看一課，但裝置正在由家人使用。她以為看不到平台就不能練習。陽陽請她想起一個公開故事方法，她選了「先說觀察，再問意思」，畫在一張廢紙上，準備用於虛構人物對話。她沒有抄帳戶密碼、同學名字或私人筆記，也不需要借別人的帳戶登入。之後重新上線時，紙上練習不會自動變成已完成課節，平台進度仍以實際儲存為準。工具可以離線使用，休息也可以；沒有裝置不表示之前的學習消失。",
+        "en": "Before a weekend outing, Yan Yin wants to revisit a lesson, but a family member is using the device. She assumes practice must stop without the platform. Sunny asks her to recall one public story tool. She draws “name the observation, then ask what it means” on scrap paper for a fictional dialogue. She does not copy passwords, classmates’ names or private notes, and does not borrow another person’s account. When she returns online, paper practice will not automatically count as a completed lesson; platform progress still reflects actual saved records. A tool can be used offline, and rest is allowed too. Lack of a device does not erase earlier learning."
+      },
+      "concept": {
+        "zh": "學習方法可帶離螢幕；公開概念和私人帳戶資料要分開，離線練習不冒充已儲存進度。",
+        "en": "Learning tools can travel beyond a screen. Keep public ideas separate from private account information, and do not confuse offline practice with saved progress."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "哪些內容適合哪個位置？",
+            "en": "Match each item with an appropriate place."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "虛構故事的查問句",
+                "en": "A checking sentence from a fictional story"
+              },
+              "right": {
+                "zh": "可放在普通學習小卡",
+                "en": "Can go on an ordinary learning card"
+              }
+            },
+            {
+              "left": {
+                "zh": "帳戶密碼",
+                "en": "An account password"
+              },
+              "right": {
+                "zh": "不放在公開小卡或分享",
+                "en": "Do not put on a public card or share"
+              }
+            },
+            {
+              "left": {
+                "zh": "平台顯示已儲存的完成記錄",
+                "en": "Completion shown as saved by the platform"
+              },
+              "right": {
+                "zh": "才是帳戶內的課節進度",
+                "en": "The account’s recorded lesson progress"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "私人發現仍由自己決定是否儲存；本活動不匯出資料或改變任何帳戶。",
+            "en": "Saving a private discovery remains a personal choice. This activity exports no data and changes no account."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "沒有裝置時，欣然可以選哪個下一步？",
+            "en": "Without a device, what could Yan Yin choose?"
+          },
+          "options": [
+            {
+              "zh": "畫一個公開故事工具給自己看",
+              "en": "Draw a public story tool for herself"
+            },
+            {
+              "zh": "先休息，另找合適時間回來",
+              "en": "Rest and return at another suitable time"
+            },
+            {
+              "zh": "寫一個虛構例子，之後再核對概念",
+              "en": "Write a fictional example and check the concept later"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "不用寫私人資料，也不需要證明有做給任何人看。",
+              "en": "No private data or proof for another person is required."
+            },
+            {
+              "zh": "休息不會扣除已儲存進度或伙伴成長。",
+              "en": "Rest does not subtract saved progress or companion growth."
+            },
+            {
+              "zh": "不確定處可留問號；離線活動不自動計作完成。",
+              "en": "Leave a question mark where unsure; offline work is not automatically recorded as completion."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "離開螢幕時，我想帶走甚麼？",
+          "en": "What might I carry beyond the screen?"
+        },
+        "options": [
+          {
+            "zh": "一句可用的問題",
+            "en": "One useful question"
+          },
+          {
+            "zh": "一個方法圖示",
+            "en": "One method drawing"
+          },
+          {
+            "zh": "稍後再來的空間",
+            "en": "Room to return later"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用廢紙畫一張不含私人資料的小卡。",
+          "en": "Draw a scrap-paper card without private information."
+        },
+        {
+          "zh": "選一個公開故事方法和虛構例子。",
+          "en": "Choose a public story tool and fictional example."
+        },
+        {
+          "zh": "需要時自行使用或休息，不必上傳或拍照。",
+          "en": "Use it when useful or rest; no uploading or photograph is needed."
+        }
+      ],
+      "home": {
+        "zh": "裝置有限時，家人如何保留學習與休息的選擇，而不比較登入次數？",
+        "en": "When devices are limited, how can family preserve learning and rest without comparing login counts?"
+      }
+    },
+    {
+      "day": 265,
+      "unit": 7,
+      "title": {
+        "zh": "方法沒幫上忙，也是一條回顧線索",
+        "en": "An unhelpful method is still a review clue"
+      },
+      "story": {
+        "zh": "樂希曾把功課提醒寫在門邊，這星期卻總在離家後才看見。她想把整張成長卡塗黑，說自己又失敗了。陽陽陪她回看：提醒放在門外，而書包在室內另一角；這個安排未必能在合適時候出現。她可以移動提示、改在收書包時核對，或先問家人是否有可用位置。這不是要求她每天做更多紀錄，也不保證改位置就一定有效。回顧的目的，是知道方法在哪些條件有用，哪些要改，不是把一次卡住變成人的評分。",
+        "en": "Lok Hei once put a homework reminder near the door, but this week sees it only after leaving. She wants to cross out her whole growth card and call herself a failure. Sunny reviews the arrangement with her: the note is outside, while the schoolbag is in another indoor corner. The cue may arrive too late to be useful. She could move it, check while packing or ask her family about a suitable place. This does not require more daily tracking, and a new position is not guaranteed to work. Review identifies the conditions in which a method helps or needs changing, rather than turning a setback into a personal score."
+      },
+      "concept": {
+        "zh": "把「我不行」改成可檢查的條件問題；可以改、停或求助，不必收集更多私人資料。",
+        "en": "Turn a personal verdict into a checkable question about conditions. Adapt, stop or seek help without collecting more private data."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把回顧語句改成可用線索。",
+            "en": "Connect review statements with useful clues."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "提醒在離家後才看見",
+                "en": "The reminder appears after departure"
+              },
+              "right": {
+                "zh": "時機可能太遲",
+                "en": "The timing may be too late"
+              }
+            },
+            {
+              "left": {
+                "zh": "書包和提示不在同一位置",
+                "en": "Bag and cue are in different places"
+              },
+              "right": {
+                "zh": "使用位置需要檢查",
+                "en": "The use location needs checking"
+              }
+            },
+            {
+              "left": {
+                "zh": "想先問家人是否可移動",
+                "en": "Wants to ask before moving it"
+              },
+              "right": {
+                "zh": "需要協商環境",
+                "en": "The setting needs agreement"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "只用故事資料，不分析學生真實家庭或追蹤位置。",
+            "en": "Use only story information; do not analyse a real household or track location."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "如果移動提示仍沒用，樂希可以怎樣？",
+            "en": "If moving the cue still does not help, what could Lok Hei do?"
+          },
+          "options": [
+            {
+              "zh": "停止這個方法，試另一個較簡單安排",
+              "en": "Stop that method and try a simpler arrangement"
+            },
+            {
+              "zh": "向可信任成人說明哪一步仍卡住",
+              "en": "Explain the stuck point to a trusted adult"
+            },
+            {
+              "zh": "認定之前所有努力都沒有價值",
+              "en": "Decide that every earlier effort was worthless"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "停用工具不等於失去學習或已儲存進度。",
+              "en": "Stopping a tool does not erase learning or saved progress."
+            },
+            {
+              "zh": "描述困難可幫對方提供具體支持。",
+              "en": "Describing the difficulty helps someone offer specific support."
+            },
+            {
+              "zh": "一次無效不能取消其他經驗；可把結論縮回這個方法和情境。",
+              "en": "One unhelpful attempt does not cancel other experience; limit the conclusion to this method and setting."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "回顧無效的方法時，我想檢查甚麼？",
+          "en": "What would I check in an unhelpful method?"
+        },
+        "options": [
+          {
+            "zh": "出現的時機",
+            "en": "When it appears"
+          },
+          {
+            "zh": "使用的條件",
+            "en": "Conditions for using it"
+          },
+          {
+            "zh": "是否值得停用或求助",
+            "en": "Whether to stop or seek support"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一個在太遲時才出現的虛構提示。",
+          "en": "Draw a fictional cue that appears too late."
+        },
+        {
+          "zh": "改一個條件，並寫「未知道是否更有用」。",
+          "en": "Change one condition and write “not yet sure whether this helps”."
+        },
+        {
+          "zh": "留一個停用或求助選項，不必追蹤真實習慣。",
+          "en": "Leave an option to stop or ask for help; no real habit tracking is needed."
+        }
+      ],
+      "home": {
+        "zh": "方法失效時，家人可否一起查條件，而不立刻說孩子沒有恆心？",
+        "en": "When a method fails, could family examine conditions without immediately calling the child uncommitted?"
+      }
+    },
+    {
+      "day": 266,
+      "unit": 7,
+      "title": {
+        "zh": "進度數字不能代替整個故事",
+        "en": "A progress number is not the whole story"
+      },
+      "story": {
+        "zh": "陽陽看到旅程頁有些課已完成，有些還沒完成，想替糯米算一個「有多成長」分數。糯米提醒他，記錄只表示帳戶曾儲存課節完成，不知道人在生活中是否試過方法，也不知道當天遇到甚麼。有人反覆重溫同一課，有人在沒有裝置時用過一句查問；這些不能靠一條進度棒完整比較。兩位伙伴把問題改成：哪個故事值得再看？有哪個方法想在合適時試試？已儲存記錄仍有用，但不用變成健康、品格或努力程度的判決，也不用和同學競賽。",
+        "en": "Sunny sees completed and unfinished lessons and wants to calculate how much Mochi has grown. Mochi points out that the record shows saved lesson completion, not whether a tool was tried in life or what happened that day. Someone may revisit one lesson several times; another may use a helpful question without a device. A progress bar cannot fully compare those experiences. The companions change their questions: which story is worth revisiting, and which method might be tried when suitable? Saved records remain useful without becoming a verdict on health, character or effort, and without turning the journey into a competition with classmates."
+      },
+      "concept": {
+        "zh": "完成記錄是一種有限資料；它不能測量心理健康、品格或全部學習，也不需要用來排名。",
+        "en": "Completion is limited information. It measures neither mental health, character nor all learning, and need not rank anyone."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "哪些是記錄能說明的，哪些不是？",
+            "en": "What can a record show, and what can it not show?"
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "某課曾在帳戶儲存完成",
+                "en": "A lesson was saved as completed"
+              },
+              "right": {
+                "zh": "平台可記錄的參與",
+                "en": "Participation the platform can record"
+              }
+            },
+            {
+              "left": {
+                "zh": "學生一定開心健康",
+                "en": "The student must be happy and healthy"
+              },
+              "right": {
+                "zh": "不能由完成數推斷",
+                "en": "Cannot be inferred from completion count"
+              }
+            },
+            {
+              "left": {
+                "zh": "這個故事想再看一次",
+                "en": "This story is worth revisiting"
+              },
+              "right": {
+                "zh": "學生可自行選擇的下一步",
+                "en": "A next step the learner can choose"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "重溫不會重複增加完成數；跳過私人答案仍可完成，伙伴不按情緒好壞成長。",
+            "en": "Revisiting does not duplicate completion. Private answers can be skipped, and companions do not grow according to good or bad emotions."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "家長看見完成數較少，可以先怎樣問？",
+            "en": "A parent sees fewer completed lessons. What could they ask first?"
+          },
+          "options": [
+            {
+              "zh": "有沒有哪個故事想一起用虛構人物討論？",
+              "en": "Is there a story we could discuss using fictional characters?"
+            },
+            {
+              "zh": "這個數字證明你不努力嗎？",
+              "en": "Does this number prove you are not trying?"
+            },
+            {
+              "zh": "時間、裝置或閱讀方式有沒有需要協助？",
+              "en": "Would support with time, device access or reading format help?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "邀請交流學習，不要求查看私人答案。",
+              "en": "Invite a learning conversation without demanding private answers."
+            },
+            {
+              "zh": "完成數不能直接測量努力，這樣問容易變成指責。",
+              "en": "Completion count does not directly measure effort; this framing risks blame."
+            },
+            {
+              "zh": "先查可用條件，不從數字猜測孩子的感受。",
+              "en": "Check practical conditions rather than guessing feelings from numbers."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "看自己的進度時，我想記得甚麼？",
+          "en": "What would I remember when looking at progress?"
+        },
+        "options": [
+          {
+            "zh": "它只記錄一部分參與",
+            "en": "It records part of participation"
+          },
+          {
+            "zh": "我可以選擇重溫或休息",
+            "en": "I can choose to revisit or rest"
+          },
+          {
+            "zh": "私人答案不需要拿來證明努力",
+            "en": "Private answers need not prove effort"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一條虛構進度棒，寫它能說明的一件事。",
+          "en": "Draw a fictional progress bar and one thing it can show."
+        },
+        {
+          "zh": "再寫兩件它不能告訴別人的事。",
+          "en": "Write two things it cannot tell someone."
+        },
+        {
+          "zh": "選一個公開故事重溫方向，不需比較真人進度。",
+          "en": "Choose a public story to revisit without comparing real learners."
+        }
+      ],
+      "home": {
+        "zh": "看學習紀錄時，我們如何用它安排支持，而不是推斷孩子的健康或品格？",
+        "en": "How can learning records guide support rather than assumptions about a child’s health or character?"
+      }
+    },
+    {
+      "day": 267,
+      "unit": 7,
+      "title": {
+        "zh": "兩條不同線索，不急着選一個標籤",
+        "en": "Two different clues need not become one label"
+      },
+      "story": {
+        "zh": "糯米翻開成長筆記，發現一個故事中自己喜歡小組討論，另一個故事卻選了安靜畫圖。他擔心答案不一致，想刪掉其中一個。陽陽提醒他，兩個情境不同：第一個題目熟悉而時間充足，第二個剛接觸新概念，想先整理。兩條線索都可保留為當時想探索的方向，不需要合成永久人格。下次他可以問甚麼條件幫助自己參與，也可以改變想法。平台選項只是反思起點，不能把一連串答案變成健康判斷或固定社交類型。",
+        "en": "Mochi revisits his growth notes and sees that one story prompted group discussion while another prompted quiet drawing. He worries that the answers conflict and wants to remove one. Sunny points to the different settings: the first topic was familiar and time was available; the second introduced an unfamiliar idea needing some organising. Both clues can remain directions he wanted to explore at those moments, without combining them into a permanent personality. Next time he can ask what conditions help participation, and he may change his mind. Platform options begin reflection; a series of answers cannot establish health or a fixed social type."
+      },
+      "concept": {
+        "zh": "偏好可隨情境改變；比較條件比追求永遠一致的自我標籤更有用。",
+        "en": "Preferences may change with context. Compare conditions rather than seek a permanently consistent self-label."
+      },
+      "games": [
+        {
+          "type": "pick",
+          "question": {
+            "zh": "選兩個幫糯米理解差異的情境問題。",
+            "en": "Choose two context questions to help Mochi understand the difference."
+          },
+          "choose": 2,
+          "options": [
+            {
+              "zh": "題目是否熟悉？",
+              "en": "Was the topic familiar?"
+            },
+            {
+              "zh": "當時有多少準備時間？",
+              "en": "How much preparation time was available?"
+            },
+            {
+              "zh": "有哪些可選表達方式？",
+              "en": "Which expression formats were available?"
+            },
+            {
+              "zh": "和誰合作、分工是否清楚？",
+              "en": "Who was involved, and were roles clear?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "熟悉度可能影響選擇，不等於固定能力。",
+              "en": "Familiarity may affect a choice without defining ability."
+            },
+            {
+              "zh": "時間限制值得看，不從速度判定性格。",
+              "en": "Timing matters without inferring personality from speed."
+            },
+            {
+              "zh": "選項本身會影響所選，不是只由人決定。",
+              "en": "Available options shape choices too; the person is not the only factor."
+            },
+            {
+              "zh": "合作條件可改，不要求提供真人姓名。",
+              "en": "Team conditions can change; no real names are needed."
+            }
+          ],
+          "explanation": {
+            "zh": "只討論虛構筆記，不讀取或分析你的私人答案，也不產生人格類型。",
+            "en": "Discuss fictional notes only. This does not read or analyse private answers or produce a personality type."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "兩條線索不同時，哪句總結較合適？",
+            "en": "Which summary fits two different clues?"
+          },
+          "options": [
+            {
+              "zh": "不同條件下，我可能需要不同方法",
+              "en": "Different conditions may call for different methods"
+            },
+            {
+              "zh": "不一致就代表之前說謊",
+              "en": "Inconsistency proves the earlier answer was a lie"
+            },
+            {
+              "zh": "我想再觀察條件，暫時不下結論",
+              "en": "I want to notice conditions before drawing a conclusion"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "保留彈性，不要求永遠同一選擇。",
+              "en": "Keep flexibility rather than require the same choice forever."
+            },
+            {
+              "zh": "改變和情境差異不等於說謊。",
+              "en": "Change and contextual differences are not proof of lying."
+            },
+            {
+              "zh": "未知可以保留，不需要用測驗立即定型。",
+              "en": "Uncertainty can remain; a quiz need not classify you immediately."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "遇到不同的自我線索，我想怎樣看？",
+          "en": "How would I view differing clues about myself?"
+        },
+        "options": [
+          {
+            "zh": "比較情境",
+            "en": "Compare the settings"
+          },
+          {
+            "zh": "容許偏好改變",
+            "en": "Allow preferences to change"
+          },
+          {
+            "zh": "保留未確定",
+            "en": "Leave uncertainty open"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫兩個虛構情境：熟悉題目和新題目。",
+          "en": "Draw two fictional settings: a familiar and an unfamiliar topic."
+        },
+        {
+          "zh": "替角色各選一個方法，寫出條件差異。",
+          "en": "Choose a method for each and describe differing conditions."
+        },
+        {
+          "zh": "寫一句不含永久人格標籤的回顧。",
+          "en": "Write a review without permanent personality labels."
+        }
+      ],
+      "home": {
+        "zh": "孩子今天的選擇和上次不同時，我們可否好奇地問條件，而不是說他反覆？",
+        "en": "When today’s choice differs from last time, could we ask about conditions rather than call the child inconsistent?"
+      }
+    },
+    {
+      "day": 268,
+      "unit": 7,
+      "title": {
+        "zh": "用一個小故事帶走工具，不替自己定結局",
+        "en": "Carry a tool in a small story without fixing your ending"
+      },
+      "story": {
+        "zh": "糯米和陽陽準備一本迷你旅程書，每頁只放一個虛構情境、一個試過的想法和一個仍想問的問題。陽陽想加一個最勇敢冠軍，糯米提醒他，照顧、探索和創作都可以成為溫暖方向，不需要比較誰的結局較高級。他們為迷路的紙飛機畫三種故事續頁：請人一起看地圖、查一個新線索、畫一個清楚路牌。這只是創作練習，不會解鎖未完成章節，也不改動帳戶伙伴結局。故事可以留下未完待續，正如學習不需要在一頁證明全部答案。",
+        "en": "Mochi and Sunny make a miniature journey book. Each page holds a fictional situation, an idea tried and a question still open. Sunny wants a “bravest champion” award, but Mochi notes that care, exploration and creation can all be warm directions without ranking endings. They draw three possible pages for a lost paper aeroplane: ask someone to read the map together, check a new clue or draw a clear sign. This is a creative exercise, not a way to unlock unfinished chapters or change account companion endings. The story can remain “to be continued”, just as learning need not prove every answer on one page."
+      },
+      "concept": {
+        "zh": "把工具放進故事，保留多種正向路線和未知；創作不是健康評分或實際帳戶結局。",
+        "en": "Put a tool into a story while preserving several positive routes and unknowns. Creativity is not a health score or an account ending."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "替紙飛機選一頁續篇，哪個方向想先看看？",
+            "en": "Which continuation would you explore first for the paper aeroplane?"
+          },
+          "options": [
+            {
+              "zh": "照顧：請一位角色一起看地圖",
+              "en": "Care: ask a character to read the map together"
+            },
+            {
+              "zh": "探索：查清一個未知線索",
+              "en": "Explore: check one unknown clue"
+            },
+            {
+              "zh": "創作：畫一個容易理解的路牌",
+              "en": "Create: draw an understandable sign"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "求助和陪伴是完整方向，不比獨自行動低級。",
+              "en": "Support and company are complete directions, not inferior to acting alone."
+            },
+            {
+              "zh": "保留好奇和不確定，不要求冒險才算探索。",
+              "en": "Curiosity can include uncertainty; exploration need not require risk."
+            },
+            {
+              "zh": "設計讓事情較易理解，不要求畫得漂亮才有價值。",
+              "en": "Making something understandable matters without requiring beautiful art."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把迷你故事頁的三部分配對。",
+            "en": "Match the three parts of a mini-story page."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "紙飛機不知道下一個路標",
+                "en": "The plane does not know the next sign"
+              },
+              "right": {
+                "zh": "情境",
+                "en": "Situation"
+              }
+            },
+            {
+              "left": {
+                "zh": "請角色一起看地圖",
+                "en": "Ask a character to read the map together"
+              },
+              "right": {
+                "zh": "可用工具或行動",
+                "en": "A usable tool or action"
+              }
+            },
+            {
+              "left": {
+                "zh": "還要查地圖是否適用",
+                "en": "Still need to check whether the map applies"
+              },
+              "right": {
+                "zh": "留下的問題",
+                "en": "An open question"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "三種路線平等，不生成性格、健康或能力判斷；本課不改實際伙伴故事選擇。",
+            "en": "The routes are equal and produce no personality, health or ability judgement. This lesson does not alter actual companion-story choices."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我的迷你故事想留下甚麼？",
+          "en": "What would I leave in a mini-story?"
+        },
+        "options": [
+          {
+            "zh": "一個可用方法",
+            "en": "A useful method"
+          },
+          {
+            "zh": "一個需要支持的地方",
+            "en": "A place for support"
+          },
+          {
+            "zh": "一個未完的問題",
+            "en": "An unfinished question"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "摺或畫三格紙頁，也可只用短句。",
+          "en": "Fold or draw three paper panels, or use short phrases."
+        },
+        {
+          "zh": "寫虛構情境、工具和問號，不放私人答案。",
+          "en": "Add a fictional situation, tool and question mark, not private answers."
+        },
+        {
+          "zh": "選擇保留、改寫或休息，不需要分享或上傳。",
+          "en": "Keep it, revise it or rest; sharing and uploading are not required."
+        }
+      ],
+      "home": {
+        "zh": "回顧成長時，家人可否容許故事未完，而不要求最成功或最勇敢的結局？",
+        "en": "When reviewing growth, could family allow an unfinished story without demanding the most successful or bravest ending?"
+      }
+    },
+    {
+      "day": 269,
+      "unit": 7,
+      "title": {
+        "zh": "私人筆記是選擇，不是必須交出的證明",
+        "en": "Private notes are a choice, not proof to surrender"
+      },
+      "story": {
+        "zh": "糯米在故事中留下「想練習求助」的線索，後來發現現在較想留意清楚說明需求。他以為舊線索必須永遠保存，否則就像否認以前的自己。陽陽提醒，筆記是當時自選的方向，不是系統判決。學生可選不儲存新線索，已儲存的私人線索也可在自己的筆記頁按清楚確認程序刪除，課節完成記錄不會因此消失。家長只看參與，不需要取得這些私人內容。本課只解釋選擇，不替你儲存、刪除或分享任何筆記；你也可以完全用虛構角色思考。",
+        "en": "Mochi’s fictional note says he wants to practise asking for help. Later he wants to focus on explaining a need clearly. He assumes the old clue must remain forever or he would be denying his earlier self. Sunny explains that a note records a chosen direction, not a system verdict. Students may decline to save a new clue, and can delete saved private clues through the clear confirmation process on their own notebook page without erasing lesson completion. Parents see participation, not these private contents. This lesson explains choices only: it saves, deletes and shares no notes, and can be explored entirely through fictional characters."
+      },
+      "concept": {
+        "zh": "私人線索由學生選擇是否保存；改變或刪除線索不等於失去參與，家長不因此得到私人答案。",
+        "en": "Students choose whether to keep private clues. Changing or deleting a clue does not erase participation or give parents private answers."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把三種記錄分清。",
+            "en": "Distinguish three records."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "帳戶儲存已完成某課",
+                "en": "The account records a completed lesson"
+              },
+              "right": {
+                "zh": "參與進度",
+                "en": "Participation progress"
+              }
+            },
+            {
+              "left": {
+                "zh": "自願保存想留意的方向",
+                "en": "An optionally saved direction to notice"
+              },
+              "right": {
+                "zh": "私人發現線索",
+                "en": "A private discovery clue"
+              }
+            },
+            {
+              "left": {
+                "zh": "本課的糯米故事",
+                "en": "This lesson’s Mochi story"
+              },
+              "right": {
+                "zh": "公開教材內容",
+                "en": "Public learning content"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "課節和筆記是不同資料；本活動不執行刪除或改變權限。",
+            "en": "Lessons and notes are different data. This activity performs no deletion or permission change."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "糯米不想儲存這次線索，可以怎樣？",
+            "en": "Mochi does not want to save this clue. What is possible?"
+          },
+          "options": [
+            {
+              "zh": "不勾選儲存，也可完成課節",
+              "en": "Leave saving unchecked and still complete the lesson"
+            },
+            {
+              "zh": "必須交出私人答案才算努力",
+              "en": "Surrender private answers to prove effort"
+            },
+            {
+              "zh": "跳過私人線索，只看故事和做活動",
+              "en": "Skip the personal clue and use the story and games"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "自願儲存與參與分開，不需要選私人答案換進度。",
+              "en": "Optional saving is separate from participation; private answers are not payment for progress."
+            },
+            {
+              "zh": "私人內容不能成為證明努力的要求。",
+              "en": "Private content should not be required as proof of effort."
+            },
+            {
+              "zh": "跳過不扣進度，也不以情緒選項決定伙伴成長。",
+              "en": "Skipping does not subtract progress or tie companion growth to emotional choices."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "使用筆記時，我想保留甚麼選擇？",
+          "en": "What choice would I preserve with notes?"
+        },
+        "options": [
+          {
+            "zh": "可以不儲存",
+            "en": "I can choose not to save"
+          },
+          {
+            "zh": "可以保留私人空間",
+            "en": "I can keep private space"
+          },
+          {
+            "zh": "可以日後改變想法",
+            "en": "I can change my mind later"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用虛構角色畫三格：公開故事、完成記錄、私人線索。",
+          "en": "Draw three fictional boxes: public story, completion and private clue."
+        },
+        {
+          "zh": "寫一項每格不能推斷的事情。",
+          "en": "Write something each box cannot establish."
+        },
+        {
+          "zh": "只在紙上理解選擇，不刪除任何真實資料。",
+          "en": "Understand the choices on paper; delete no real data."
+        }
+      ],
+      "home": {
+        "zh": "家人如何表達願意支持，同時不要求孩子公開私人筆記來證明信任？",
+        "en": "How can family offer support without requiring private notes as proof of trust?"
+      }
+    },
+    {
+      "day": 270,
+      "unit": 7,
+      "title": {
+        "zh": "分享學習工具，不用成為朋友的專家",
+        "en": "Share a learning tool without becoming a friend’s expert"
+      },
+      "story": {
+        "zh": "糯米學會把大任務分小步，很想幫陽陽解決所有煩惱。陽陽卻說今天只是想有人聽一聽。糯米停下來，問對方想不想聽一個故事工具，並接受現在不想。他也記得，課節並沒有讓自己變成心理專家，不能用朋友的反應判斷健康或承諾一定改善。若朋友有持續困難、感到不安全或需要成人幫忙，可以陪他聯絡可信任成人，不獨自背起全部責任。關心可以是聆聽、尊重界線和一起找支持，而不一定是給最多建議。",
+        "en": "After learning to divide a task into small steps, Mochi wants to solve every worry Sunny has. Sunny says he only wants someone to listen today. Mochi pauses, asks whether a story tool would be welcome and accepts that it is not wanted now. He remembers that completing lessons has not made him a mental-health expert: he cannot judge a friend’s health from a reaction or promise improvement. If a friend has ongoing difficulty, feels unsafe or needs adult help, he can support contact with a trusted adult instead of carrying sole responsibility. Care can mean listening, respecting boundaries and finding support, not giving the most advice."
+      },
+      "concept": {
+        "zh": "學習工具不是診斷資格；同伴可關心和陪伴，必要支援不需由一個學生獨自承擔。",
+        "en": "Learning a tool is not diagnostic expertise. Peers can care and offer company, while needed support should not rest on one student alone."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把同伴支持和界線連起來。",
+            "en": "Connect peer support with its boundary."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "問對方想聽還是想一起想方法",
+                "en": "Ask whether listening or ideas would help"
+              },
+              "right": {
+                "zh": "尊重當下選擇",
+                "en": "Respect the present choice"
+              }
+            },
+            {
+              "left": {
+                "zh": "不以課節答案判斷朋友健康",
+                "en": "Do not judge a friend’s health from lesson answers"
+              },
+              "right": {
+                "zh": "不扮演診斷專家",
+                "en": "Do not act as a diagnostician"
+              }
+            },
+            {
+              "left": {
+                "zh": "需要時陪同找可信任成人",
+                "en": "Support contact with a trusted adult when needed"
+              },
+              "right": {
+                "zh": "把支持擴大，不獨自負責",
+                "en": "Widen support rather than carry it alone"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "遇到安全疑慮要尋求負責成人或緊急協助，不用等完成課程或保守危險秘密。",
+            "en": "Safety concerns call for a responsible adult or urgent help, without waiting to finish a course or keeping a dangerous secret."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "陽陽暫時不想聽方法，糯米可以怎樣？",
+            "en": "Sunny does not want a method now. What could Mochi do?"
+          },
+          "options": [
+            {
+              "zh": "先聽一會，尊重不想分享的部分",
+              "en": "Listen and respect what Sunny does not want to share"
+            },
+            {
+              "zh": "堅持自己的方法一定會令他變好",
+              "en": "Insist the method will definitely make him better"
+            },
+            {
+              "zh": "若超出自己能幫的範圍，提議一起找成人支持",
+              "en": "If it exceeds what he can help with, suggest adult support together"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "聆聽不需要查問所有私事，也可保留自己的時間界線。",
+              "en": "Listening needs neither every private detail nor unlimited availability."
+            },
+            {
+              "zh": "學過一課不能保證別人改善，強迫可能增加負擔。",
+              "en": "A lesson cannot guarantee improvement for someone else, and pressure may add burden."
+            },
+            {
+              "zh": "求助不是背叛關心；同伴不應代替所需的成人或專業支援。",
+              "en": "Seeking help is not a betrayal of care; peers should not replace needed adult or professional support."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "支持朋友時，我想記得哪條界線？",
+          "en": "Which boundary would I remember when supporting a friend?"
+        },
+        "options": [
+          {
+            "zh": "先問是否想聽方法",
+            "en": "Ask whether ideas are wanted"
+          },
+          {
+            "zh": "不判斷健康或保證結果",
+            "en": "Do not judge health or promise outcomes"
+          },
+          {
+            "zh": "可以一起找成人支持",
+            "en": "Adult support can be sought together"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫一段虛構伙伴對話，不用真實朋友經歷。",
+          "en": "Write a fictional companion dialogue, not a real friend’s experience."
+        },
+        {
+          "zh": "加入一句可拒絕的工具邀請。",
+          "en": "Add a tool invitation that can be declined."
+        },
+        {
+          "zh": "再加一句擴大支持和保留自己界線的話。",
+          "en": "Add a sentence widening support while preserving one’s own boundaries."
+        }
+      ],
+      "home": {
+        "zh": "我們如何讓孩子知道，關心朋友不等於要獨自解決朋友所有困難？",
+        "en": "How can we show children that caring for a friend does not mean solving every difficulty alone?"
+      }
+    },
+    {
+      "day": 271,
+      "unit": 7,
+      "title": {
+        "zh": "百分比描述一組答案，不定義每個人",
+        "en": "A percentage describes a set of answers, not every person"
+      },
+      "story": {
+        "zh": "陽陽畫了十張虛構故事卡，六張選藍色路牌，四張選橙色。糯米說六成選藍色，所以每個人都應該選藍色。陽陽指出，六成只描述這十張卡，不代表藍色比較正確，也不代表其他班一定相同。若換題目、選項或參與的人，結果都可能改變。課程中的匿名群體數字也不能判定個人應有甚麼感受；沒有足夠真實、合適和獲同意的資料時，不能編一個比例安慰人。這個練習明確是虛構顏色卡，不是學校學生統計。",
+        "en": "Sunny draws ten fictional story cards: six choose blue signs and four choose orange. Mochi says that because sixty percent chose blue, everyone should choose it. Sunny explains that the percentage describes these ten cards, not the correct colour or another class. Different questions, options or participants could produce different results. Anonymous group numbers in a course also cannot prescribe how an individual should feel. Without enough real, appropriate and consented data, an encouraging percentage must not be invented. This exercise is explicitly about fictional colour cards, not statistics collected from the school’s students."
+      },
+      "concept": {
+        "zh": "群體比例需要來源和範圍；常見不等於正確，少數不等於不正常，也不能由群體推斷個人。",
+        "en": "Group percentages need a source and scope. Common is not automatically correct, less common is not abnormal, and a group cannot define an individual."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "十張虛構卡有六張選藍色，哪句正確？",
+            "en": "Six of ten fictional cards choose blue. Which statement is accurate?"
+          },
+          "options": [
+            {
+              "zh": "這十張卡中，60%選藍色",
+              "en": "Among these ten cards, 60% chose blue"
+            },
+            {
+              "zh": "全校60%學生一定喜歡藍色",
+              "en": "Exactly 60% of the whole school must like blue"
+            },
+            {
+              "zh": "選橙色的人不正常",
+              "en": "Choosing orange is abnormal"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "計算和範圍都清楚，不能延伸成真實學生資料。",
+              "en": "Both calculation and scope are clear; this does not become real student data."
+            },
+            {
+              "zh": "虛構十張卡不能代表全校，也沒有真實調查。",
+              "en": "Ten fictional cards cannot represent the school; no real survey exists here."
+            },
+            {
+              "zh": "比例不是正常與否的判決，也不是誰該被配對的依據。",
+              "en": "A percentage is not a verdict on normality or a basis for assigning people to one another."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "看比例前先找甚麼？",
+            "en": "What should be checked before interpreting a percentage?"
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "哪些答案被計入？",
+                "en": "Which answers were counted?"
+              },
+              "right": {
+                "zh": "資料範圍",
+                "en": "Data scope"
+              }
+            },
+            {
+              "left": {
+                "zh": "是真實資料還是虛構練習？",
+                "en": "Is it real data or a fictional exercise?"
+              },
+              "right": {
+                "zh": "來源性質",
+                "en": "Nature of the source"
+              }
+            },
+            {
+              "left": {
+                "zh": "這能否說明某個人的感受？",
+                "en": "Can it tell an individual’s feelings?"
+              },
+              "right": {
+                "zh": "推斷界線",
+                "en": "Limits of inference"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "本課不查閱同學答案、不產生群體健康比例，也不改動自願分享設定。",
+            "en": "This lesson reads no classmates’ answers, generates no group health percentage and changes no sharing settings."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "看群體數字時，我想先記得甚麼？",
+          "en": "What would I remember when seeing group numbers?"
+        },
+        "options": [
+          {
+            "zh": "查來源和範圍",
+            "en": "Check source and scope"
+          },
+          {
+            "zh": "比例不等於規定",
+            "en": "A percentage is not a rule"
+          },
+          {
+            "zh": "不以少數標籤別人",
+            "en": "Do not label a less common response"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫十張虛構顏色卡，六藍四橙。",
+          "en": "Draw ten fictional colour cards: six blue and four orange."
+        },
+        {
+          "zh": "寫60%，同時寫清楚只代表這十張卡。",
+          "en": "Write 60% and state that it describes only these ten cards."
+        },
+        {
+          "zh": "加一句不能推斷真人心情的提醒，不做班級調查。",
+          "en": "Add a reminder that it cannot infer real feelings; conduct no class survey."
+        }
+      ],
+      "home": {
+        "zh": "看見「大部分人」的說法時，家人可否一起問來源，而不要求孩子和多數人一樣？",
+        "en": "When hearing “most people”, could family ask for the source rather than require a child to match the majority?"
+      }
+    },
+    {
+      "day": 272,
+      "unit": 7,
+      "title": {
+        "zh": "我的工具適合我，未必適合每個朋友",
+        "en": "A tool that helps me may not help every friend"
+      },
+      "story": {
+        "zh": "陽陽用畫圖整理想法覺得有幫助，就送每個朋友一張畫格紙，說這一定能讓大家更清楚。糯米較想說出來，另一位故事角色想先安靜寫字。陽陽起初覺得自己的好意被拒絕，後來發現拒絕工具不是拒絕他。他可以介紹自己在甚麼情況用過，問對方想不想試，並接受不同方法。也不用把朋友分成永久視覺型或說話型；同一人另一天可能會改變。分享經驗最好連同條件和限制，讓工具成為選項而不是規定。",
+        "en": "Drawing helps Sunny organise an idea, so he gives every friend a panel sheet and promises clearer thinking. Mochi would rather speak, while another fictional character wants quiet writing first. Sunny initially feels his kindness was rejected, then notices that declining a tool is not rejecting him. He can explain the situation in which it helped, ask whether someone wants to try and accept another method. Friends need not become permanent visual or speaking types; the same person may choose differently another day. Sharing experience is more useful with its conditions and limits, so the tool becomes an option rather than a rule."
+      },
+      "concept": {
+        "zh": "分享方法時說明適用情境，保留對方選擇；不用一次偏好建立固定學習類型。",
+        "en": "When sharing a method, name its context and preserve choice. One preference does not establish a fixed learning type."
+      },
+      "games": [
+        {
+          "type": "pick",
+          "question": {
+            "zh": "替陽陽準備兩句有彈性的工具介紹。",
+            "en": "Choose two flexible ways for Sunny to introduce the tool."
+          },
+          "choose": 2,
+          "options": [
+            {
+              "zh": "我上次在整理很多點子時覺得有用",
+              "en": "It helped me last time when organising many ideas"
+            },
+            {
+              "zh": "你想試，還是用另一個方式？",
+              "en": "Would you like to try it or use another method?"
+            },
+            {
+              "zh": "如果不合適，可以停或改",
+              "en": "If it does not fit, you can stop or adapt it"
+            },
+            {
+              "zh": "我還不知道它對這個任務是否有用",
+              "en": "I do not yet know whether it helps with this task"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "經驗有情境，不把一次效果說成普遍保證。",
+              "en": "The experience has a context, not a universal guarantee."
+            },
+            {
+              "zh": "邀請留有真正其他選項。",
+              "en": "The invitation leaves genuine alternatives."
+            },
+            {
+              "zh": "停止方法不失去友誼、進度或尊重。",
+              "en": "Stopping a method loses neither friendship, progress nor respect."
+            },
+            {
+              "zh": "承認未知可以令分享更誠實。",
+              "en": "Acknowledging uncertainty makes sharing more honest."
+            }
+          ],
+          "explanation": {
+            "zh": "四句都可有用，不產生人格分類；只使用虛構角色，不分析朋友的私人答案。",
+            "en": "All four may help and create no personality classification; use fictional characters, not friends’ private answers."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "糯米選擇說出來而不畫圖，陽陽可如何理解？",
+            "en": "Mochi chooses speaking instead of drawing. How could Sunny understand that?"
+          },
+          "options": [
+            {
+              "zh": "今天這個方法較適合他，不代表拒絕我",
+              "en": "That method fits him today; it does not mean rejecting me"
+            },
+            {
+              "zh": "不同意工具就代表不重視友情",
+              "en": "Declining the tool means not valuing friendship"
+            },
+            {
+              "zh": "我可以問是否想有人聽，也可接受不需要",
+              "en": "I can offer to listen and accept that it may not be needed"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "分開工具選擇和關係判斷。",
+              "en": "Separate a tool choice from a judgement about the relationship."
+            },
+            {
+              "zh": "友情不應用來迫使採用某種方法。",
+              "en": "Friendship should not pressure someone into a method."
+            },
+            {
+              "zh": "支持也需要同意和自己的時間界線。",
+              "en": "Support also needs consent and one’s own time boundaries."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "分享有用方法時，我想記得甚麼？",
+          "en": "What would I remember when sharing a useful method?"
+        },
+        "options": [
+          {
+            "zh": "說明情境",
+            "en": "Describe the context"
+          },
+          {
+            "zh": "允許不同方式",
+            "en": "Allow different methods"
+          },
+          {
+            "zh": "不把拒絕工具當拒絕人",
+            "en": "Do not treat declining a tool as rejecting a person"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一張虛構工具介紹卡，寫曾在哪裏有用。",
+          "en": "Draw a fictional tool card with a context where it helped."
+        },
+        {
+          "zh": "加一個可拒絕或改用的選項。",
+          "en": "Add an option to decline or adapt."
+        },
+        {
+          "zh": "寫一句不貼學習類型標籤的回應。",
+          "en": "Write a response without learning-type labels."
+        }
+      ],
+      "home": {
+        "zh": "家人分享自己的有效方法時，可否同時容許孩子試另一種，而不當作不聽話？",
+        "en": "When family shares a helpful method, could children try another without that being treated as disobedience?"
+      }
+    },
+    {
+      "day": 273,
+      "unit": 7,
+      "title": {
+        "zh": "把成長寫成有證據的小故事",
+        "en": "A small growth story with evidence"
+      },
+      "story": {
+        "zh": "課程接近尾聲，子晴想寫「我已經變成一個完美的人」。糯米和陽陽邀請她改寫成一段比較可信的小故事：以前遇到不清楚的任務，她有時會先猜；在一個紙卡練習裡，她試過先問一個具體問題；下一次，她想記得確認資料來源。這個故事只需要一個小例子，不必公開私人感受，也不需要每次都做到同樣好。她可以使用虛構人物，或說某個方法暫時未合用。寵物會陪伴不同步伐的旅程，不會因為情緒高低而判定成長。回顧的價值，是找到可延續或修改的一步，而不是交出完美結局。",
+        "en": "Near the end of the course, Ching wanted to write that she had become a perfect person. Mochi and Sunny invited a more believable small story. Previously, she sometimes guessed when a task was unclear. In one paper-card exercise, she had tried asking a specific question first. Next time, she wanted to check the source of information. One example was enough; she did not need to reveal private feelings or perform consistently every time. She could use a fictional character or note that a method had not helped yet. The companions did not judge growth by emotional scores. Reflection offered a next step, not a demand for a perfect ending."
+      },
+      "concept": {
+        "zh": "用情境、嘗試和下一步來描述學習；完成數和情緒分數不能代表一個人的價值。",
+        "en": "Describe learning through context, an attempt and a next step. Completion counts and mood scores cannot represent a person's worth."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "排列一個不誇大的學習故事。",
+            "en": "Arrange a learning story without exaggerated claims."
+          },
+          "items": [
+            {
+              "zh": "說明一個具體或虛構的情境。",
+              "en": "Describe one concrete or fictional context."
+            },
+            {
+              "zh": "指出曾嘗試的方法與觀察到的結果。",
+              "en": "Name a method tried and an observed result."
+            },
+            {
+              "zh": "選一個可延續、修改或請人協助的下一步。",
+              "en": "Choose a next step to continue, adapt or seek help."
+            }
+          ],
+          "explanation": {
+            "zh": "沒有變好的結果也能誠實寫下；不需要保證永遠成功。",
+            "en": "An outcome that did not improve can be recorded honestly; no promise of lasting success is needed."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句回顧比較有證據，又保留彈性？",
+            "en": "Which reflection is grounded in evidence and leaves flexibility?"
+          },
+          "options": [
+            {
+              "zh": "我以後再也不會困惑。",
+              "en": "I will never be confused again."
+            },
+            {
+              "zh": "完成很多天，所以我的心理一定比別人健康。",
+              "en": "I completed many days, so I must be mentally healthier than others."
+            },
+            {
+              "zh": "那次我先問清楚要求；下次想再試，必要時找老師協助。",
+              "en": "That time I clarified the task first; I may try again and ask a teacher when needed."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "困惑仍可能出現，回顧不需要作不可能的保證。",
+              "en": "Confusion may return; reflection needs no impossible promise."
+            },
+            {
+              "zh": "完成紀錄是參與資料，不能比較或判斷心理健康。",
+              "en": "Completion records describe participation, not comparative mental health."
+            },
+            {
+              "zh": "具體例子加上可修改的下一步，比固定身份標籤更實用。",
+              "en": "A concrete example and adaptable next step are more useful than a fixed identity label."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你想用哪種方式整理小故事？",
+          "en": "How would you organise a small learning story?"
+        },
+        "options": [
+          {
+            "zh": "三格漫畫",
+            "en": "Three-panel comic"
+          },
+          {
+            "zh": "情境、嘗試、下一步三句話",
+            "en": "Three sentences: context, attempt, next step"
+          },
+          {
+            "zh": "以虛構人物代替自己",
+            "en": "Use a fictional character"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選一個紙上例子，或使用虛構人物。",
+          "en": "Choose a paper example or fictional character."
+        },
+        {
+          "zh": "寫出情境、嘗試和下一步，不評分自己的健康。",
+          "en": "Write context, attempt and next step without scoring your health."
+        },
+        {
+          "zh": "自行決定是否分享；這個練習不會解鎖或改寫寵物結局。",
+          "en": "Decide whether to share; this exercise does not unlock or rewrite companion endings."
+        }
+      ],
+      "home": {
+        "zh": "互相聽一段虛構成長小故事，只問「下一步需要甚麼支持？」而不是評誰進步最多。",
+        "en": "Listen to a fictional growth story and ask what support the next step needs, rather than ranking progress."
+      }
+    },
+    {
+      "day": 274,
+      "unit": 7,
+      "title": {
+        "zh": "先試回想，再翻工具卡",
+        "en": "Try recalling before opening the card"
+      },
+      "story": {
+        "zh": "芷琪收藏了很多課程工具卡，卻不確定遇到情境時能否找到合適的一張。糯米提出一個沒有分數的小測試：先看虛構故事，嘗試說出一個可用方法，再翻卡檢查自己有沒有漏掉安全或尊重別人的部分。芷琪想起「先暫停」，但忘了需要說明稍後何時回應。她把這個缺口加到自己的練習紙，而不是責備自己記性差。也可以一開始就看卡，或請人讀出提示。這個活動是在比較工具怎樣幫助自己，不是證明誰記得最多；不需要交出私人筆記，也不會改變寵物成長分數。",
+        "en": "Chi had collected many course tool cards but was unsure which she could use in a situation. Mochi suggested an unscored trial: read a fictional story, recall one possible method, then open a card to check for missing safety or respect considerations. Chi remembered pause first but missed explaining when she would return to the conversation. She added that gap to her practice paper instead of blaming her memory. Looking at the card immediately or asking someone to read a prompt was also allowed. The activity explored how tools helped rather than ranking recall, required no private notes and did not change companion growth scores."
+      },
+      "concept": {
+        "zh": "回想後核對是找線索，不是記憶力排名；提示和協助都是可用的學習工具。",
+        "en": "Recalling and checking finds clues rather than ranks memory. Prompts and assistance are valid learning tools."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "排列一次不計分的工具回想。",
+            "en": "Arrange an unscored tool-recall trial."
+          },
+          "items": [
+            {
+              "zh": "讀一個虛構情境，嘗試提出方法或選擇看提示。",
+              "en": "Read a fictional situation and suggest a method or use a prompt."
+            },
+            {
+              "zh": "對照工具卡，檢查安全、尊重與遺漏步驟。",
+              "en": "Check the card for safety, respect and missing steps."
+            },
+            {
+              "zh": "補上一個線索，決定下次怎樣使用工具。",
+              "en": "Add one clue and decide how to use the tool next time."
+            }
+          ],
+          "explanation": {
+            "zh": "可以隨時看提示；遺漏的部分用來修改工具，不用來給人貼標籤。",
+            "en": "Prompts can be used at any time. Gaps guide revisions, not personal labels."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "芷琪忘記了一個步驟，哪種回應有助學習？",
+            "en": "Chi missed a step. Which response supports learning?"
+          },
+          "options": [
+            {
+              "zh": "把缺少的返回時間加到提示卡。",
+              "en": "Add the missing return time to the prompt card."
+            },
+            {
+              "zh": "判定自己永遠不會溝通。",
+              "en": "Decide she can never communicate."
+            },
+            {
+              "zh": "不准使用任何提示才算成功。",
+              "en": "Ban all prompts to count as success."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "具體補充讓下一次有更清楚的線索。",
+              "en": "A specific addition gives a clearer clue for next time."
+            },
+            {
+              "zh": "一次遺漏不能決定一個人的能力或未來。",
+              "en": "One omission cannot define ability or the future."
+            },
+            {
+              "zh": "這不是無提示比賽，工具和支持可以一起使用。",
+              "en": "This is not a no-prompt contest; tools and support can be used together."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你想用哪種方式試工具？",
+          "en": "How would you try a tool?"
+        },
+        "options": [
+          {
+            "zh": "先回想，再核對",
+            "en": "Recall, then check"
+          },
+          {
+            "zh": "一開始就看提示",
+            "en": "Use prompts immediately"
+          },
+          {
+            "zh": "請人讀出虛構情境",
+            "en": "Ask someone to read the fictional situation"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選一個虛構對話，不使用私人筆記。",
+          "en": "Choose a fictional conversation without private notes."
+        },
+        {
+          "zh": "試提出一個方法，或直接看已學過的工具。",
+          "en": "Suggest a method or directly consult a learned tool."
+        },
+        {
+          "zh": "寫一個補充線索，不記錄健康或能力分數。",
+          "en": "Write one extra clue without health or ability scores."
+        }
+      ],
+      "home": {
+        "zh": "輪流替虛構人物選工具，再一起檢查是否漏了安全或尊重對方的步驟。",
+        "en": "Take turns choosing tools for fictional characters, then check for missing safety or respect steps."
+      }
+    },
+    {
+      "day": 275,
+      "unit": 7,
+      "title": {
+        "zh": "最後仍可以留一個問號",
+        "en": "An unfinished question can belong in a review"
+      },
+      "story": {
+        "zh": "到整理成長冊的時候，承恩以為每一頁都必須有完整答案。他對「我最重視甚麼」仍然有幾個不同想法，想隨便選一個讓頁面看起來完成。糯米和陽陽邀請他留下三個欄位：現在知道、仍想了解、可以找誰支持。他知道自己喜歡做紙上設計，仍想了解喜歡的是配色、解難還是與人合作；下一步可以用不同小任務觀察。這不是未完成課程的懲罰，也不會阻止任何參與記錄。回顧可以整理未知，而不只是列出答案。承恩可以用虛構人物完成這張卡，將自己的私人想法保留給自己。",
+        "en": "While arranging a growth booklet, Shing thought every page needed a finished answer. He still had several ideas about what mattered most to him and considered choosing one simply to make the page look complete. Mochi and Sunny suggested three columns: what I know now, what I still wonder and who could support exploration. He knew he liked paper design but wondered whether colour, problem-solving or teamwork appealed most. Different small tasks could offer clues. An open question was not a punishment or a barrier to participation records. Review could organise uncertainty instead of only listing answers, and a fictional character could be used to keep personal thoughts private."
+      },
+      "concept": {
+        "zh": "回顧可以保留未知；下一步是可選的小探索，不是必須完成的人生定論。",
+        "en": "A review can preserve unknowns. A next step is an optional small exploration, not a final life verdict."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把句子放入回顧的三個欄位。",
+            "en": "Place each sentence in a review column."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "我試過替虛構展覽畫一張指示卡。",
+                "en": "I tried drawing a direction card for a fictional exhibition."
+              },
+              "right": {
+                "zh": "現在知道的經驗",
+                "en": "Experience known now"
+              }
+            },
+            {
+              "left": {
+                "zh": "我還想了解自己喜歡哪一部分。",
+                "en": "I still wonder which part I enjoyed."
+              },
+              "right": {
+                "zh": "仍想了解的問題",
+                "en": "An open question"
+              }
+            },
+            {
+              "left": {
+                "zh": "可以請老師建議一個小練習。",
+                "en": "I could ask a teacher for a small exercise."
+              },
+              "right": {
+                "zh": "可選的支持",
+                "en": "Optional support"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "三欄不是完整度評分；沒有答案的部分可以保留，也可以跳過私人內容。",
+            "en": "The columns do not score completeness; unanswered parts can remain, and private content can be skipped."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪個結尾容許繼續成長？",
+            "en": "Which ending leaves room for continued growth?"
+          },
+          "options": [
+            {
+              "zh": "我現在有一個問題，日後有需要時可以再探索。",
+              "en": "I have a question now and can explore later if useful."
+            },
+            {
+              "zh": "沒有唯一答案就不算學過。",
+              "en": "Without one answer, nothing was learned."
+            },
+            {
+              "zh": "必須向所有人交代私人想法。",
+              "en": "Private thoughts must be explained to everyone."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "問號可以成為之後的入口，不需要立即消除。",
+              "en": "A question mark can become an entry point later; it need not disappear now."
+            },
+            {
+              "zh": "學習也包括發現問題和辨認未知。",
+              "en": "Learning includes discovering questions and recognising uncertainty."
+            },
+            {
+              "zh": "分享由自己選擇，可以使用虛構人物代替。",
+              "en": "Sharing is a choice, and a fictional character can be used instead."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你想在回顧中留哪一種空間？",
+          "en": "What space would you leave in a review?"
+        },
+        "options": [
+          {
+            "zh": "一個仍想了解的問題",
+            "en": "An open question"
+          },
+          {
+            "zh": "一個可求助的方向",
+            "en": "A possible source of support"
+          },
+          {
+            "zh": "暫時不必回答的部分",
+            "en": "A part that can remain unanswered"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫出現在知道、仍想了解、可選支持三欄。",
+          "en": "Draw columns for known now, still wondering and optional support."
+        },
+        {
+          "zh": "使用虛構人物，每欄可寫一句，也可留白。",
+          "en": "Use a fictional character; write one sentence per column or leave it blank."
+        },
+        {
+          "zh": "加上「這張卡可以修改」，不把它當成固定身份證明。",
+          "en": "Add this card can change, rather than treating it as proof of a fixed identity."
+        }
+      ],
+      "home": {
+        "zh": "一起替虛構人物保留一個好問題，討論甚麼時候再探索會有用，而不是催促得出答案。",
+        "en": "Keep a useful question for a fictional character and discuss when exploring it might help, without rushing an answer."
+      }
+    },
+    {
+      "day": 276,
+      "unit": 7,
+      "title": {
+        "zh": "幫未來的自己找到第一步",
+        "en": "Help future you find the first step"
+      },
+      "story": {
+        "zh": "糯米和陽陽準備把旅程工具收進背包，卻發現有些卡只寫了「加油」和「好好溝通」。這些話很溫暖，但故事中的未來小旅人不知道遇到問題時先做甚麼。承希選一張卡，加上使用情境和第一步：「當小組指示不一致時，先寫下兩個版本，再向負責老師確認。」他不需要把所有方法都裝進同一張卡，也不需要寫私人事件。背包仍可以留空位，日後換上更合適的工具。這張紙上提示不會自動更改帳戶、課節進度或寵物結局；它只是讓一個學過的方法在下次更容易被找到。",
+        "en": "Mochi and Sunny packed their journey tools but found cards saying only keep going and communicate well. The words were warm, yet a fictional future traveller would not know the first action to take. Sing selected one card and added a context and a first step: when group instructions differ, write down both versions and check with the responsible teacher. He did not need every method on one card or any private event. The backpack could keep room for better-fitting tools later. This paper prompt would not automatically change an account, lesson progress or companion ending; it simply made a learned method easier to locate next time."
+      },
+      "concept": {
+        "zh": "一句鼓勵可以配上一個情境和第一步；小提示應可修改，不必包辦所有情況。",
+        "en": "Pair encouragement with a context and a first step. A small cue can be revised and need not cover every situation."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "將工具卡的部分配對。",
+            "en": "Match the parts of a tool card."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "當小組指示不一致時",
+                "en": "When group instructions differ"
+              },
+              "right": {
+                "zh": "使用情境",
+                "en": "Use context"
+              }
+            },
+            {
+              "left": {
+                "zh": "先寫下兩個版本，再向老師確認",
+                "en": "Write both versions, then check with a teacher"
+              },
+              "right": {
+                "zh": "具體第一步",
+                "en": "Concrete first step"
+              }
+            },
+            {
+              "left": {
+                "zh": "這個方法不適用時可以換",
+                "en": "Change the method if it does not fit"
+              },
+              "right": {
+                "zh": "保留調整空間",
+                "en": "Room to adapt"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "工具卡是提示，不是保證成功或取代合適成人支援。",
+            "en": "A tool card is a cue, not a guarantee of success or replacement for appropriate adult support."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪張卡比較容易在需要時使用？",
+            "en": "Which card is easier to use when needed?"
+          },
+          "options": [
+            {
+              "zh": "你必須永遠做到最好。",
+              "en": "You must always do your best."
+            },
+            {
+              "zh": "你是哪一種人就只能用哪種方法。",
+              "en": "Your type decides the only method you may use."
+            },
+            {
+              "zh": "聽不清要求時，先問『第一步是甚麼？』",
+              "en": "When a request is unclear, ask what the first step is."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "要求很大，卻沒有可開始的線索。",
+              "en": "This adds pressure without a starting clue."
+            },
+            {
+              "zh": "方法不應由固定人格標籤限制。",
+              "en": "Methods should not be restricted by fixed personality labels."
+            },
+            {
+              "zh": "它有情境和清楚行動，也可按需要調整。",
+              "en": "It contains a context and clear action that can be adapted."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你的虛構背包想先放甚麼提示？",
+          "en": "Which cue would you put in a fictional backpack first?"
+        },
+        "options": [
+          {
+            "zh": "一個澄清問題",
+            "en": "A clarification question"
+          },
+          {
+            "zh": "一個暫停與返回步驟",
+            "en": "A pause-and-return step"
+          },
+          {
+            "zh": "一個求助方向",
+            "en": "A direction for seeking help"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一張背包工具卡，只用虛構情境。",
+          "en": "Draw a backpack tool card using a fictional context."
+        },
+        {
+          "zh": "寫一句鼓勵、一個使用情境和第一步。",
+          "en": "Write encouragement, a use context and a first step."
+        },
+        {
+          "zh": "留一格寫「可以修改」，不填任何帳戶密碼。",
+          "en": "Leave a can be revised box and include no account passwords."
+        }
+      ],
+      "home": {
+        "zh": "互相讀一張虛構工具卡：不看其他資料，能否知道第一步做甚麼？",
+        "en": "Read a fictional tool card to each other: is the first step clear without other information?"
+      }
+    },
+    {
+      "day": 277,
+      "unit": 7,
+      "title": {
+        "zh": "閱讀角開張：把幾個工具一起用",
+        "en": "Reading-corner mission: combine a few tools"
+      },
+      "story": {
+        "zh": "糯米和陽陽在故事裡準備一個班級閱讀角。糯米很興奮，想把所有書立刻排好；陽陽卻擔心入口指示不清楚。兩個感受都可以留下，他們先把共同目的寫成「讓第一次到訪的人找到一本想看的書」。接著按老師確認的空間和安全安排，用紙上草圖比較兩種標示，再問對方是否想聽修改建議。閱讀角不是這一天要真的完成的工程，而是一個綜合練習：辨認感受、問清楚需要、分工、做小測試。玩家可以挑兩個工具來分析故事，不需要在一天內證明已掌握所有能力，也不會由答案決定寵物的價值或性格。",
+        "en": "In a story, Mochi and Sunny planned a class reading corner. Mochi wanted to arrange all the books immediately, while Sunny worried about unclear entrance signs. Both feelings could remain as they wrote a shared purpose: help first-time visitors find a book they wanted to read. Following teacher-confirmed space and safety arrangements, they compared two signs on paper and asked whether feedback was welcome. The corner was not a real project to finish today but a combined practice in noticing feelings, clarifying needs, dividing work and testing a small idea. Players could examine two tools without proving every skill at once or assigning the companions worth or personality through answers."
+      },
+      "concept": {
+        "zh": "不同單元的工具可以配合使用；先看情境需要，不必一次展示全部能力。",
+        "en": "Tools from different stages can work together. Respond to the situation rather than display every skill at once."
+      },
+      "games": [
+        {
+          "type": "pick",
+          "question": {
+            "zh": "安全與老師確認先做好。選兩個工具分析閱讀角故事。",
+            "en": "Safety and teacher confirmation come first. Choose two tools to analyse the reading-corner story."
+          },
+          "choose": 2,
+          "options": [
+            {
+              "zh": "承認興奮與擔心可以同時存在",
+              "en": "Acknowledge excitement and concern together"
+            },
+            {
+              "zh": "問清楚第一次到訪的人需要甚麼",
+              "en": "Clarify first-time visitors' needs"
+            },
+            {
+              "zh": "把標示工作分成小步驟",
+              "en": "Break signage work into small steps"
+            },
+            {
+              "zh": "修改前先問是否想聽建議",
+              "en": "Ask whether feedback is welcome before offering it"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "不必先把一個感受消除，才可合作。",
+              "en": "Cooperation need not wait for one feeling to disappear."
+            },
+            {
+              "zh": "用途有助決定要測甚麼，不靠裝飾多寡評價。",
+              "en": "Purpose helps decide what to test instead of judging decoration."
+            },
+            {
+              "zh": "清楚小步驟讓分工和交接更容易討論。",
+              "en": "Clear steps make roles and handovers easier to discuss."
+            },
+            {
+              "zh": "尊重意願不代表所有意見都會被採用。",
+              "en": "Respecting willingness does not guarantee every suggestion is adopted."
+            }
+          ],
+          "explanation": {
+            "zh": "這是紙上故事組合，沒有最佳人格答案，也不會自動建造閱讀角或改變寵物結局。",
+            "en": "This is a paper-story combination, not a personality answer; it builds no real corner and changes no companion ending."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "選了兩個工具後，怎樣判斷它們是否合用？",
+            "en": "After choosing two tools, how can their usefulness be considered?"
+          },
+          "options": [
+            {
+              "zh": "看能否用上最多術語。",
+              "en": "Count the most impressive terms used."
+            },
+            {
+              "zh": "說明它們回應哪個需要，以及仍有甚麼未知。",
+              "en": "Explain which need they address and what remains unknown."
+            },
+            {
+              "zh": "用答案決定誰心理更健康。",
+              "en": "Use the answers to decide who is mentally healthier."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "工具的作用比名稱多寡更重要。",
+              "en": "What tools do matters more than how many terms are named."
+            },
+            {
+              "zh": "把工具連到具體情境，也保留限制，才容易繼續探索。",
+              "en": "Connecting tools to a situation while keeping limits visible supports further exploration."
+            },
+            {
+              "zh": "故事選擇不是心理健康評估，也不作人與人的比較。",
+              "en": "Story choices are not a mental-health assessment or comparison of people."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你想如何整理綜合練習的線索？",
+          "en": "How would you organise clues from the combined practice?"
+        },
+        "options": [
+          {
+            "zh": "情境需要與工具配對",
+            "en": "Match situation needs to tools"
+          },
+          {
+            "zh": "記下仍待確認的問題",
+            "en": "Note questions still to check"
+          },
+          {
+            "zh": "保留一個下一步",
+            "en": "Keep one next step"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一個虛構閱讀角的紙上草圖。",
+          "en": "Sketch a fictional reading corner on paper."
+        },
+        {
+          "zh": "選兩個課程工具，寫出各自回應的需要。",
+          "en": "Choose two course tools and name the need each addresses."
+        },
+        {
+          "zh": "留下限制和下一步，不移動真實家具或要求公開私人答案。",
+          "en": "Leave a limit and next step; do not move real furniture or request private answers."
+        }
+      ],
+      "home": {
+        "zh": "一起討論閱讀角故事：兩個不同工具如何互相配合，而不需要替人物評分？",
+        "en": "Discuss how two different tools can complement each other in the reading-corner story without scoring the characters."
+      }
+    },
+    {
+      "day": 278,
+      "unit": 7,
+      "title": {
+        "zh": "三條伙伴路線，都能帶走工具",
+        "en": "Three companion paths can all carry tools"
+      },
+      "story": {
+        "zh": "故事中的糯米想整理一個照顧角，陽陽想探索新路線，另一位旅人則想設計一本小冊子。有人問哪條路才是最好的結局。兩隻伙伴打開背包，發現照顧需要聆聽和界線，探索需要提問和查證，創作需要嘗試和修改；三條路也可以互相借用工具。這一頁不要求玩家在好人、勇敢的人或有創意的人之間選一個固定身份。喜歡一條故事路線，也不代表其他能力不存在。今天只是閱讀和比較虛構分支，不會更改伙伴主線的已存選擇或解鎖條件。學生可以保留自己的步伐，把不同方法帶到下一段旅程。",
+        "en": "In a story, Mochi wanted to organise a care corner, Sunny wanted to explore a new route, and another traveller wanted to design a booklet. Someone asked which path produced the best ending. Opening their backpacks revealed tools each might need: listening and boundaries for care, questions and verification for exploration, and trials and revision for creation. Paths could borrow tools from one another. This page did not ask players to choose a fixed identity as kind, brave or creative. A preferred story route did not erase other abilities. Today's fictional comparison would not change saved companion story choices or unlock conditions; students could continue at their own pace."
+      },
+      "concept": {
+        "zh": "故事路線是選擇，不是人格或健康等級；不同路線都可以有有意義的學習。",
+        "en": "Story paths are choices, not personality or health grades. Different paths can all offer meaningful learning."
+      },
+      "games": [
+        {
+          "type": "pick",
+          "question": {
+            "zh": "從三條虛構路線中選兩張工具卡；不更改伙伴主線。",
+            "en": "Choose two tool cards across the fictional paths; this does not change the companion storyline."
+          },
+          "choose": 2,
+          "options": [
+            {
+              "zh": "照顧：先問需要，保留界線",
+              "en": "Care: ask about needs and keep boundaries"
+            },
+            {
+              "zh": "探索：分清知道與待查證",
+              "en": "Explore: separate known from unverified"
+            },
+            {
+              "zh": "創作：先試小版本再修改",
+              "en": "Create: try a small version and revise"
+            },
+            {
+              "zh": "同行：容許伙伴選不同步伐",
+              "en": "Travel together: allow different paces"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "關心不是替別人承擔所有事，也可以求助。",
+              "en": "Care does not mean taking on everything; help can be sought."
+            },
+            {
+              "zh": "不知道可以變成問題，不必假裝全懂。",
+              "en": "Unknowns can become questions without pretending to know everything."
+            },
+            {
+              "zh": "草稿提供線索，不是固定能力評分。",
+              "en": "A draft offers clues rather than a fixed ability score."
+            },
+            {
+              "zh": "不同進度不代表較差，也不需要公開私人原因。",
+              "en": "Different progress does not mean worse or require private explanations."
+            }
+          ],
+          "explanation": {
+            "zh": "任何組合都不會給出人格類型、健康分數或最佳結局排名。",
+            "en": "No combination assigns a personality type, health score or best-ending ranking."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "喜歡探索路線，是否代表不能照顧別人或創作？",
+            "en": "Does preferring exploration mean care or creation is unavailable?"
+          },
+          "options": [
+            {
+              "zh": "是，路線決定永久身份。",
+              "en": "Yes; the path fixes identity permanently."
+            },
+            {
+              "zh": "不是，這是故事偏好，可以借用其他工具。",
+              "en": "No; it is a story preference, and other tools remain available."
+            },
+            {
+              "zh": "要先證明心情最好才可選路線。",
+              "en": "One must prove the best mood before choosing a path."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "故事選擇不限制整個人的能力或未來。",
+              "en": "Story choices do not limit a whole person's abilities or future."
+            },
+            {
+              "zh": "不同方向可以互相學習，不必排成高低。",
+              "en": "Different directions can learn from one another without ranking."
+            },
+            {
+              "zh": "伙伴成長不靠心理健康分數，感受高低不決定資格。",
+              "en": "Companion growth does not use mental-health scores, and mood does not determine eligibility."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "今天哪個故事工具讓你想多了解？",
+          "en": "Which story tool would you explore further today?"
+        },
+        "options": [
+          {
+            "zh": "有界線的關心",
+            "en": "Care with boundaries"
+          },
+          {
+            "zh": "有根據的探索",
+            "en": "Evidence-aware exploration"
+          },
+          {
+            "zh": "可以修改的創作",
+            "en": "Revisable creation"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫照顧、探索、創作三個虛構路標。",
+          "en": "Draw fictional care, explore and create signposts."
+        },
+        {
+          "zh": "為兩條路線各寫一個可用工具。",
+          "en": "Write a usable tool for two paths."
+        },
+        {
+          "zh": "畫一條互相借用工具的線，不替路線評等級。",
+          "en": "Draw a connection for sharing tools without grading the paths."
+        }
+      ],
+      "home": {
+        "zh": "討論為甚麼不同溫暖結局不必選出冠軍，故事偏好也不需要變成人格標籤。",
+        "en": "Discuss why different warm endings need no winner and story preferences need not become personality labels."
+      }
+    },
+    {
+      "day": 279,
+      "unit": 7,
+      "title": {
+        "zh": "同行可以分享方法，不必交出分數",
+        "en": "Share a method without giving up privacy"
+      },
+      "story": {
+        "zh": "旅程快到尾聲，凱晴想找同伴一起練習。她以為只有交換私人心情答案，才算真正互相了解。糯米和陽陽給她另一個入口：先分享一個共同興趣，或用虛構故事練習一句澄清問題。她可以選擇是否參與同伴配對，也可以不分享群體統計；兩種選擇不需要綁在一起。即使頁面出現統計，也要看清楚資料範圍，不能拿來判斷自己是否正常，或猜出哪個同學的感受。今天只設計紙上同行邀請，不加入配對、不更改分享設定，也不發送訊息。好的同行可以尊重拒絕、不同步伐和個人空間。",
+        "en": "Near the journey's end, Hoi wanted someone to practise with and assumed that exchanging private feeling answers was necessary for genuine connection. Mochi and Sunny offered another entry: a shared interest or a clarification question practised through a fictional story. Buddy participation and sharing for group statistics could be chosen separately. Any statistic would need its scope checked rather than being used to judge normality or guess a classmate's feelings. Today's exercise designed a paper invitation only; it joined no matching service, changed no sharing setting and sent no messages. Supportive companionship could respect refusal, different paces and personal space without exchanging private scores."
+      },
+      "concept": {
+        "zh": "同行以自願和共同活動開始；私人答案與統計分享不應成為交朋友的條件。",
+        "en": "Companionship can begin with voluntary shared activities. Private answers and statistical sharing should not be conditions for friendship."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把同行方式配到它保留的界線。",
+            "en": "Match each way of connecting to the boundary it keeps."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "一起討論虛構人物的選擇。",
+                "en": "Discuss a fictional character's choices together."
+              },
+              "right": {
+                "zh": "不用分享個人心情答案",
+                "en": "No personal feeling answers required"
+              }
+            },
+            {
+              "left": {
+                "zh": "對方不想參與，仍尊重他。",
+                "en": "Respect someone who does not want to join."
+              },
+              "right": {
+                "zh": "參與是自願",
+                "en": "Participation is voluntary"
+              }
+            },
+            {
+              "left": {
+                "zh": "看統計先讀資料範圍。",
+                "en": "Read the scope before interpreting statistics."
+              },
+              "right": {
+                "zh": "數字不是個人正常與否的判斷",
+                "en": "Numbers do not judge personal normality"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "不嘗試從群體資料推測個別同學；沒有足夠資料時，不需要編造比較數字。",
+            "en": "Do not infer classmates' answers from group data or invent comparison figures when data are insufficient."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句紙上邀請較尊重選擇？",
+            "en": "Which paper invitation respects choice?"
+          },
+          "options": [
+            {
+              "zh": "你要先交出心情分數才可以一起玩。",
+              "en": "Give me your mood score before we can play."
+            },
+            {
+              "zh": "不加入就不是朋友。",
+              "en": "If you do not join, you are not a friend."
+            },
+            {
+              "zh": "想不想一起試這個虛構故事？不想也沒問題。",
+              "en": "Would you like to try this fictional story together? It is fine not to."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "私人資料不應是共同活動的入場條件。",
+              "en": "Private data should not be an entry requirement for shared activity."
+            },
+            {
+              "zh": "友誼不應用威脅取消拒絕的空間。",
+              "en": "Friendship should not remove the option to decline through threats."
+            },
+            {
+              "zh": "邀請清楚，也容許拒絕而不附帶懲罰。",
+              "en": "The invitation is clear and allows refusal without punishment."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你想為同行保留哪個原則？",
+          "en": "Which principle would you keep for companionship?"
+        },
+        "options": [
+          {
+            "zh": "共同興趣而非分數",
+            "en": "Shared interests, not scores"
+          },
+          {
+            "zh": "可以拒絕或暫停",
+            "en": "Freedom to decline or pause"
+          },
+          {
+            "zh": "尊重不公開的部分",
+            "en": "Respect for what stays private"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構人物寫一張共同活動邀請。",
+          "en": "Write a shared-activity invitation for fictional characters."
+        },
+        {
+          "zh": "加入可拒絕、不需要私人分數的說明。",
+          "en": "State that declining is allowed and private scores are unnecessary."
+        },
+        {
+          "zh": "只保留在紙上，不發送或更改帳戶設定。",
+          "en": "Keep it on paper without sending or changing account settings."
+        }
+      ],
+      "home": {
+        "zh": "討論在不交換私人答案的情況下，仍有哪些可以一起學習和玩樂的方法。",
+        "en": "Discuss ways to learn and have fun together without exchanging private answers."
+      }
+    },
+    {
+      "day": 280,
+      "unit": 7,
+      "title": {
+        "zh": "帶著伙伴，走向還未寫好的下一頁",
+        "en": "With your companions, onto an unwritten page"
+      },
+      "story": {
+        "zh": "糯米把背包放在故事路口，陽陽帶來一張還未寫字的地圖。他們沒有問「你現在是否永遠快樂」，而是問「有哪個工具想帶走，哪個問題仍想慢慢了解？」照顧、探索和創作的路都可以有溫暖故事，也可以保留不同步伐。這一課是課程地圖的最後一頁，不代表你已完成前面所有課節，或已解決所有生活困難；仍可以重溫、休息和尋求可信成人支持。伙伴主線的結局依參與與故事選擇逐步開放，不由本課答案或心情分數決定。今天只替虛構旅人整理工具、界線和下一小步，把未知留成空間，而不是缺點。",
+        "en": "Mochi placed a backpack at a story crossroads, and Sunny brought an unwritten map. They did not ask whether the traveller was now permanently happy. They asked which tool to carry and which question could remain open. Care, exploration and creation could each offer a warm story at different paces. This is the course map's last page, not proof that earlier lessons are complete or life difficulties solved; revisiting, resting and trusted adult support remain possible. Companion story endings open through participation and story choices, not this lesson's answers or mood scores. Today organises tools, boundaries and a small next step for a fictional traveller, treating uncertainty as space."
+      },
+      "concept": {
+        "zh": "課程可以有最後一頁，成長不用有固定終點；參與、私人界線和求助選擇都保留。",
+        "en": "A course can have a last page without giving growth a fixed endpoint. Participation, privacy and support choices remain."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "替旅人辨認三種不同的記錄。",
+            "en": "Distinguish three different records for the traveller."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "帳戶顯示已完成的課節數。",
+                "en": "The account shows completed lessons."
+              },
+              "right": {
+                "zh": "參與紀錄，不是健康證明",
+                "en": "Participation record, not proof of health"
+              }
+            },
+            {
+              "left": {
+                "zh": "伙伴主線中已選的故事方向。",
+                "en": "Choices made in the companion storyline."
+              },
+              "right": {
+                "zh": "故事選擇，不是人格等級",
+                "en": "Story choice, not a personality grade"
+              }
+            },
+            {
+              "left": {
+                "zh": "仍想了解的生活問題。",
+                "en": "A life question still worth exploring."
+              },
+              "right": {
+                "zh": "可繼續探索的空間",
+                "en": "Room for continued exploration"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "看見最後一頁不會替其他課節打勾，也不要求公開私人答案。",
+            "en": "Opening the last page does not check off other lessons or require private disclosure."
+          }
+        },
+        {
+          "type": "pick",
+          "question": {
+            "zh": "替虛構旅人選兩張下一頁卡；沒有高低結局，不改主線。",
+            "en": "Choose two next-page cards for a fictional traveller; there is no ranked ending and no storyline change."
+          },
+          "choose": 2,
+          "options": [
+            {
+              "zh": "帶走一個可用的方法",
+              "en": "Carry a usable method"
+            },
+            {
+              "zh": "保留一個仍未知的問題",
+              "en": "Keep an open question"
+            },
+            {
+              "zh": "記住一個可求助的方向",
+              "en": "Remember a route to support"
+            },
+            {
+              "zh": "留一個休息和重溫的位置",
+              "en": "Leave room to rest and revisit"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "方法可以因情境改變，不必永遠使用同一個。",
+              "en": "A method can change with circumstances instead of being permanent."
+            },
+            {
+              "zh": "未知不會取消已學到的線索，也不必急著填滿。",
+              "en": "Unknowns do not erase learning and need not be filled immediately."
+            },
+            {
+              "zh": "不需要等課程完成或感受變好才可以求助。",
+              "en": "Support need not wait for course completion or better feelings."
+            },
+            {
+              "zh": "休息不會刪除已完成課節，也不是讓伙伴失望。",
+              "en": "Rest does not delete completed lessons or disappoint the companions."
+            }
+          ],
+          "explanation": {
+            "zh": "這只是紙上延續方案。實際課節進度只按已完成課節記錄，伙伴成長不以健康分數評定。",
+            "en": "This is a paper continuation plan. Actual progress records completed lessons, and companion growth is not judged by health scores."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你想替虛構旅人留下哪句結尾？",
+          "en": "Which closing line would you leave for the fictional traveller?"
+        },
+        "options": [
+          {
+            "zh": "我可以帶著問號繼續",
+            "en": "I can continue with questions"
+          },
+          {
+            "zh": "我可以休息，也可以回來",
+            "en": "I can rest and return"
+          },
+          {
+            "zh": "我不用一個人處理所有事",
+            "en": "I do not have to handle everything alone"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一張虛構旅人的下一頁，不使用私人筆記。",
+          "en": "Draw the fictional traveller's next page without private notes."
+        },
+        {
+          "zh": "放上一個工具、一個界線和一個可選小步驟。",
+          "en": "Add a tool, a boundary and an optional small step."
+        },
+        {
+          "zh": "選擇保留、重溫或休息；不把本課當成所有課節已完成。",
+          "en": "Choose to keep, revisit or rest; do not treat this lesson as completion of all others."
+        }
+      ],
+      "home": {
+        "zh": "一起為虛構旅人祝福下一頁，談支持與選擇，不評誰成長最多或最健康。",
+        "en": "Wish the fictional traveller well on the next page, discussing support and choice without ranking growth or health."
+      }
+    }
+  ]
+}

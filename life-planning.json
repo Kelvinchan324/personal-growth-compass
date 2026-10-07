@@ -1,0 +1,887 @@
+{
+  "version": 1,
+  "activities": [
+    {
+      "id": "life-values",
+      "unit": 1,
+      "kind": "planning",
+      "theme": "life-planning",
+      "title": {
+        "zh": "我重視的生活",
+        "en": "A life that matters to me"
+      },
+      "intro": {
+        "zh": "留意興趣和價值觀，探索你想怎樣生活。",
+        "en": "Notice your interests and values, and explore how you want to live."
+      },
+      "reading": {
+        "zh": "情境閱讀：你有一個空閒下午，可以探索興趣、陪伴家人或休息。生涯規劃不只是揀工作，也包括你想怎樣生活。先留意感受，再看看自己當下重視甚麼。",
+        "en": "Situation: You have a free afternoon to explore an interest, spend time with family or rest. Life planning is about how you want to live, not only choosing a job. Notice your feelings and what matters to you now."
+      },
+      "questions": [
+        {
+          "text": {
+            "zh": "這個下午，你較想優先照顧哪一方面？",
+            "en": "What would you prioritise this afternoon?"
+          },
+          "options": [
+            {
+              "zh": "試一個有興趣的小活動",
+              "en": "Try a small activity that interests me"
+            },
+            {
+              "zh": "與重要的人相處",
+              "en": "Spend time with someone important"
+            },
+            {
+              "zh": "留時間休息和整理自己",
+              "en": "Rest and have time to myself"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "探索可以幫你認識興趣；先找費用和時間都合適的小嘗試。",
+              "en": "Exploring can help you learn about an interest. Start with something manageable in time and cost."
+            },
+            {
+              "zh": "關係可能是你重視的一部分；也問問對方是否有空和想怎樣相處。",
+              "en": "Relationships may matter to you. Check whether the other person is available and what you both would enjoy."
+            },
+            {
+              "zh": "休息也可以是有意識的選擇；想想甚麼活動真的讓你恢復精神。",
+              "en": "Rest can be an intentional choice. Consider what actually helps you recharge."
+            }
+          ]
+        },
+        {
+          "text": {
+            "zh": "朋友的目標很清晰，但你未知道將來想做甚麼。你想從哪一步開始？",
+            "en": "A friend has a clear goal, but you are unsure about your future. Where would you start?"
+          },
+          "options": [
+            {
+              "zh": "記錄一星期中有興趣的時刻",
+              "en": "Notice moments of interest for a week"
+            },
+            {
+              "zh": "與老師談談可探索的方向",
+              "en": "Ask a teacher about things to explore"
+            },
+            {
+              "zh": "先選一個短期目標",
+              "en": "Choose a short-term goal first"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "先收集具體經驗，不用立即把興趣變成職業。",
+              "en": "Gather specific experiences without turning every interest into a career immediately."
+            },
+            {
+              "zh": "準備一個問題，例如『有哪些我未接觸過的活動？』，令對話更具體。",
+              "en": "Prepare a question such as 'What activities have I not tried?' to make the conversation useful."
+            },
+            {
+              "zh": "短期目標可讓你開始行動；不代表你已決定一生的方向。",
+              "en": "A short-term goal gives you a starting point, not a lifelong commitment."
+            }
+          ]
+        },
+        {
+          "text": {
+            "zh": "你喜歡的活動，跟你目前擅長的科目不同。你會如何探索？",
+            "en": "An activity you enjoy differs from the subjects you currently do well in. How might you explore?"
+          },
+          "options": [
+            {
+              "zh": "做一個小作品，看看喜歡哪個部分",
+              "en": "Make a small project and notice what I enjoy"
+            },
+            {
+              "zh": "問熟悉我的人，請他舉具體例子",
+              "en": "Ask someone who knows me for specific examples"
+            },
+            {
+              "zh": "同時保留興趣和原有優勢",
+              "en": "Keep exploring both interests and strengths"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "留意過程而不只成果：你喜歡設計、研究，還是與人合作？",
+              "en": "Notice the process, not just the outcome: do you enjoy designing, researching or working with others?"
+            },
+            {
+              "zh": "別人的觀察可以補充資料，但不需要由他們替你定義自己。",
+              "en": "Others' observations can add information without letting them define who you are."
+            },
+            {
+              "zh": "兩者不一定要立即二選一；安排小份量的嘗試，再回顧。",
+              "en": "You do not have to choose one immediately. Try manageable steps and review."
+            }
+          ]
+        }
+      ],
+      "action": {
+        "zh": "本週記下一件令你投入的事、一個你重視的原因，以及下一個小嘗試。",
+        "en": "This week, note one engaging activity, why it matters to you and one small thing to try next."
+      }
+    },
+    {
+      "id": "life-time",
+      "unit": 2,
+      "kind": "planning",
+      "theme": "life-planning",
+      "title": {
+        "zh": "我的時間選擇",
+        "en": "My time choices"
+      },
+      "intro": {
+        "zh": "練習在功課、社團、朋友和休息之間作選擇。",
+        "en": "Practise choices between schoolwork, clubs, friends and rest."
+      },
+      "reading": {
+        "zh": "情境閱讀：下星期有測驗、社團活動和朋友聚會。可用的時間有限；每答應一件事，都可能減少另一件事的時間。先分清必須做、想做和可以商量的安排。",
+        "en": "Situation: Next week includes a test, a club activity and meeting friends. Time is limited; saying yes to one thing can leave less time for another. Separate commitments, things you want to do and arrangements you can negotiate."
+      },
+      "questions": [
+        {
+          "text": {
+            "zh": "社團邀請你負責新工作，但本週已很忙。你會怎樣回覆？",
+            "en": "Your club offers you a new responsibility during a busy week. How would you respond?"
+          },
+          "options": [
+            {
+              "zh": "先問清楚工作量再決定",
+              "en": "Ask about the workload before deciding"
+            },
+            {
+              "zh": "提出只做其中一小部分",
+              "en": "Offer to do a smaller part"
+            },
+            {
+              "zh": "今次婉拒，之後再參與",
+              "en": "Decline this time and explore a later opportunity"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "了解時數、期限和支援，才知道承諾是否可行。",
+              "en": "Check the hours, deadline and support before deciding what is manageable."
+            },
+            {
+              "zh": "說清楚你能做到的範圍，避免別人以為你會負責全部。",
+              "en": "Be clear about what you can do so others do not assume you will handle everything."
+            },
+            {
+              "zh": "不參與一次不代表沒有責任感；可以尊重地解釋目前的安排。",
+              "en": "Declining one opportunity does not mean you are irresponsible. Explain your current commitments respectfully."
+            }
+          ]
+        },
+        {
+          "text": {
+            "zh": "你有45分鐘空檔，但待辦事項很多。你想如何安排？",
+            "en": "You have 45 free minutes and several things to do. How would you use them?"
+          },
+          "options": [
+            {
+              "zh": "先做最接近期限的一小步",
+              "en": "Take a small step on the nearest deadline"
+            },
+            {
+              "zh": "先休息一下，再做一件事",
+              "en": "Take a short break, then work on one task"
+            },
+            {
+              "zh": "整理清單，向人商量優先次序",
+              "en": "Make a list and discuss priorities"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "先確認真正的截止時間，再把工作拆至能開始的大小。",
+              "en": "Confirm the actual deadline and break the task into a step you can start."
+            },
+            {
+              "zh": "可先決定何時再開始，讓休息和行動都有位置。",
+              "en": "Choose when to restart so there is room for both rest and action."
+            },
+            {
+              "zh": "整理有助看清負荷；記得保留時間實行，而不是一直重寫清單。",
+              "en": "A list can clarify the workload. Leave time to act rather than continually rewriting it."
+            }
+          ]
+        },
+        {
+          "text": {
+            "zh": "朋友臨時改了聚會時間，撞上你的溫習安排。你想怎樣處理？",
+            "en": "A friend changes a meeting time and it clashes with your study plan. What could you do?"
+          },
+          "options": [
+            {
+              "zh": "提出另一個大家可行的時間",
+              "en": "Suggest another workable time"
+            },
+            {
+              "zh": "評估能否調動一小段溫習時間",
+              "en": "Check whether a small part of study time can move"
+            },
+            {
+              "zh": "今次不去，另約短時間見面",
+              "en": "Skip this meeting and arrange a shorter one later"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "表達自己有安排，同時聆聽對方的限制。",
+              "en": "Explain your commitments while listening to the other person's constraints."
+            },
+            {
+              "zh": "彈性調整前，確認沒有把必要工作或休息全部擠走。",
+              "en": "Before adjusting, check that essential work and rest still have space."
+            },
+            {
+              "zh": "保留關係不一定要答應每次邀請；清楚回覆比突然失聯更容易理解。",
+              "en": "Maintaining a friendship does not require accepting every invitation. A clear reply is easier to understand than disappearing."
+            }
+          ]
+        }
+      ],
+      "action": {
+        "zh": "為明天排一件必要工作、一段休息和一件想做的事；明晚回顧是否可行。",
+        "en": "Plan one essential task, one break and one activity you want to do tomorrow. Review it tomorrow evening."
+      }
+    },
+    {
+      "id": "life-subjects",
+      "unit": 3,
+      "kind": "planning",
+      "theme": "life-planning",
+      "title": {
+        "zh": "選科與興趣實驗室",
+        "en": "Subjects and interests lab"
+      },
+      "intro": {
+        "zh": "透過小體驗和具體資料探索選科，不用人格標籤限制自己。",
+        "en": "Explore subjects through small experiences and concrete information, without limiting yourself with personality labels."
+      },
+      "reading": {
+        "zh": "情境閱讀：學校讓你了解不同選修方向。朋友、成績、興趣和家人意見都可能影響選擇。這些題目不會替你選科；先找出需要了解的資料，再做小型體驗。實際要求請向學校核實。",
+        "en": "Situation: Your school introduces elective options. Friends, grades, interests and family opinions may all influence you. These questions will not select subjects for you. Identify missing information and try small experiences. Check actual requirements with your school."
+      },
+      "questions": [
+        {
+          "text": {
+            "zh": "你喜歡創作，但朋友都想選另一個方向。你想先做甚麼？",
+            "en": "You enjoy creative work, but your friends prefer another direction. What would you do first?"
+          },
+          "options": [
+            {
+              "zh": "參加體驗課，看看日常學習內容",
+              "en": "Try a taster lesson to see the everyday work"
+            },
+            {
+              "zh": "比較兩個方向的內容與要求",
+              "en": "Compare the content and requirements of both"
+            },
+            {
+              "zh": "請老師協助整理我的興趣與顧慮",
+              "en": "Ask a teacher to help clarify my interests and concerns"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "除了課程名稱，也留意作業、練習方式和你對過程的感受。",
+              "en": "Look beyond the course title to its tasks, practice and how the process feels to you."
+            },
+            {
+              "zh": "用相同項目比較；不要只按朋友人數或單次成績決定。",
+              "en": "Use the same criteria for both; avoid deciding only by friend numbers or one result."
+            },
+            {
+              "zh": "帶同具體例子，讓建議建基於你的經驗，而不是標籤。",
+              "en": "Bring specific examples so the discussion uses your experiences rather than labels."
+            }
+          ]
+        },
+        {
+          "text": {
+            "zh": "某一科成績未如理想，但你仍然有興趣。你可以怎樣收集資料？",
+            "en": "Your result in a subject is disappointing, but you still enjoy it. How could you learn more?"
+          },
+          "options": [
+            {
+              "zh": "問老師哪些技巧可以先練習",
+              "en": "Ask which skills to practise first"
+            },
+            {
+              "zh": "試一個小任務，再看自己的進展",
+              "en": "Try a small task and review progress"
+            },
+            {
+              "zh": "了解相關但不同的學習方向",
+              "en": "Explore related but different subjects"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "具體回饋有助分辨是概念、方法還是練習機會需要調整。",
+              "en": "Specific feedback can clarify whether concepts, methods or practice opportunities need attention."
+            },
+            {
+              "zh": "記錄使用的方法和得到的支援，不只比較分數。",
+              "en": "Record your approach and the support you used, not only the score."
+            },
+            {
+              "zh": "探索相近方向不是放棄；也不需要因一個結果就排除原本的興趣。",
+              "en": "Exploring related options is not giving up, and one result need not rule out an interest."
+            }
+          ]
+        },
+        {
+          "text": {
+            "zh": "你看到網上測驗說某種性格『最適合』某個職業。你會如何使用結果？",
+            "en": "An online quiz says a personality type is 'best suited' to a career. How would you use this?"
+          },
+          "options": [
+            {
+              "zh": "把它當作一個待驗證的探索點子",
+              "en": "Treat it as an idea to explore, not a decision"
+            },
+            {
+              "zh": "找出該職業平日做甚麼",
+              "en": "Find out what the job involves day to day"
+            },
+            {
+              "zh": "跟生涯老師討論其他可能",
+              "en": "Discuss other possibilities with a careers teacher"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "偏好標籤不能決定能力或未來；用實際經驗了解工作。",
+              "en": "Preference labels cannot determine ability or your future. Explore the actual work through experience."
+            },
+            {
+              "zh": "工作名稱可能吸引，但日常任務、環境和要求同樣重要。",
+              "en": "A title may sound appealing, but everyday tasks, settings and requirements matter too."
+            },
+            {
+              "zh": "保留多個方向，並問清楚測驗能說明和不能說明甚麼。",
+              "en": "Keep several options open and ask what the quiz can and cannot tell you."
+            }
+          ]
+        }
+      ],
+      "action": {
+        "zh": "選兩個想了解的學習方向，各寫一個問題；找一次體驗或一次與老師的對話。",
+        "en": "Choose two learning directions and one question about each. Arrange a taster activity or a conversation with a teacher."
+      }
+    },
+    {
+      "id": "life-voices",
+      "unit": 4,
+      "kind": "planning",
+      "theme": "life-planning",
+      "title": {
+        "zh": "我的方向，大家的聲音",
+        "en": "My direction, different voices"
+      },
+      "intro": {
+        "zh": "練習與家人、朋友及從業員討論不同的未來方向。",
+        "en": "Practise discussing future directions with family, friends and people at work."
+      },
+      "reading": {
+        "zh": "情境閱讀：你和家人對將來的想法不完全相同。對話的目的不一定是立即說服對方，而是了解彼此重視的事、現實限制和可探索的選項。",
+        "en": "Situation: You and your family have different ideas about your future. A conversation need not persuade everyone immediately; it can help you understand values, practical constraints and possibilities."
+      },
+      "questions": [
+        {
+          "text": {
+            "zh": "家人希望你走熟悉的路，但你想試別的方向。你想如何開始對話？",
+            "en": "Your family prefers a familiar path while you want to explore another. How could you start?"
+          },
+          "options": [
+            {
+              "zh": "先問他們最擔心甚麼",
+              "en": "Ask what concerns them most"
+            },
+            {
+              "zh": "分享一次具體體驗和我的感受",
+              "en": "Describe an experience and how I felt"
+            },
+            {
+              "zh": "邀請老師協助一起討論",
+              "en": "Ask a teacher to help with the discussion"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "對方可能在意費用、穩定或安全；先了解，才知道需要查甚麼資料。",
+              "en": "They may be concerned about cost, stability or safety. Understanding that helps identify what to research."
+            },
+            {
+              "zh": "用具體經驗說明興趣，比只說『我就是喜歡』更容易讓人理解。",
+              "en": "A specific experience can explain your interest more clearly than simply saying you like it."
+            },
+            {
+              "zh": "可以先徵求大家同意，訂下讓各人說完的討論方式。",
+              "en": "Ask for agreement first and make space for each person to finish speaking."
+            }
+          ]
+        },
+        {
+          "text": {
+            "zh": "朋友說『我們一定要選同一條路』。你想怎樣回應？",
+            "en": "A friend says, 'We must choose the same path.' How might you respond?"
+          },
+          "options": [
+            {
+              "zh": "說明我重視友誼，也需要自己探索",
+              "en": "Say I value the friendship and need to explore"
+            },
+            {
+              "zh": "約定不同方向也保持聯絡",
+              "en": "Plan ways to keep in touch on different paths"
+            },
+            {
+              "zh": "一起列出各自重視的事",
+              "en": "List what matters to each of us"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "可以同時尊重關係和自己的方向，兩者不一定衝突。",
+              "en": "You can value a relationship and your own direction at the same time."
+            },
+            {
+              "zh": "把聯絡方式變成可行的小約定，不必承諾永遠不變。",
+              "en": "Make manageable plans to stay connected rather than promising nothing will ever change."
+            },
+            {
+              "zh": "可能會發現共同點，也會看見不同需要；不用勉強得到相同答案。",
+              "en": "You may find common ground and different needs. Matching answers is not necessary."
+            }
+          ]
+        },
+        {
+          "text": {
+            "zh": "參觀工作場所時，你有機會問一位從業員一個問題。你會問甚麼？",
+            "en": "On a workplace visit, you can ask a worker a question. What would you ask?"
+          },
+          "options": [
+            {
+              "zh": "你平日最常做哪些工作？",
+              "en": "What tasks do you do most often?"
+            },
+            {
+              "zh": "你遇過哪些困難，怎樣找支援？",
+              "en": "What difficulties have you faced, and what support helped?"
+            },
+            {
+              "zh": "學生可以先試甚麼小活動？",
+              "en": "What small activity could a student try first?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這能幫你認識日常工作，而不只看最精彩的部分。",
+              "en": "This helps reveal everyday work, not only its most exciting moments."
+            },
+            {
+              "zh": "真實經驗可以補充職業介紹；一個人的故事不代表整個行業。",
+              "en": "Real experiences add context, but one person's story does not represent an entire industry."
+            },
+            {
+              "zh": "可把訪問變成下一個探索行動，並確認活動適合年齡和安全需要。",
+              "en": "Turn the conversation into a next step and check that it suits your age and safety needs."
+            }
+          ]
+        }
+      ],
+      "action": {
+        "zh": "準備一句『我重視⋯，我想了解⋯』，向一位可信任的人提出一個生涯問題。",
+        "en": "Prepare 'I value… and I want to learn about…' and ask a trusted person one question about future pathways."
+      }
+    },
+    {
+      "id": "life-resources",
+      "unit": 5,
+      "kind": "planning",
+      "theme": "life-planning",
+      "title": {
+        "zh": "有限資源，小小計劃",
+        "en": "Small plans, limited resources"
+      },
+      "intro": {
+        "zh": "用虛構預算練習規劃，兼顧費用、時間和參與需要。",
+        "en": "Plan with a fictional budget, considering costs, time and participation needs."
+      },
+      "reading": {
+        "zh": "情境閱讀：小組有一筆虛構的HK$200活動預算，想在校內辦分享活動。這是規劃練習，不需要透露家庭收入或花真錢。金錢、時間、交通、無障礙需要和可得到的支援，都會影響計劃。",
+        "en": "Situation: Your group has a fictional HK$200 budget for a school sharing activity. This is a planning exercise: no family income disclosure or real spending is needed. Money, time, travel, accessibility and available support all affect a plan."
+      },
+      "questions": [
+        {
+          "text": {
+            "zh": "材料要HK$120，印刷要HK$60，預算HK$200。餘下HK$20，你們想怎樣安排？",
+            "en": "Materials cost HK$120 and printing HK$60 from a HK$200 budget. How might you use the remaining HK$20?"
+          },
+          "options": [
+            {
+              "zh": "先保留作未預計的開支",
+              "en": "Keep it for unexpected costs"
+            },
+            {
+              "zh": "比較免費電子海報，增加可用餘額",
+              "en": "Consider free digital posters to increase the balance"
+            },
+            {
+              "zh": "問能否借用部分材料",
+              "en": "Ask whether some materials can be borrowed"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "餘額是HK$20；先問有沒有運送或替換材料等未計入的成本。",
+              "en": "The balance is HK$20. Check for missing costs such as delivery or replacement materials."
+            },
+            {
+              "zh": "也要確認參加者能否方便看到電子資訊，不能只看價錢。",
+              "en": "Also check whether participants can access digital information; price is not the only consideration."
+            },
+            {
+              "zh": "先確認借用規則、保養和歸還安排，再修訂預算。",
+              "en": "Confirm borrowing rules, care and return arrangements before revising the budget."
+            }
+          ]
+        },
+        {
+          "text": {
+            "zh": "一位同學不能負擔付費體驗活動。小組可以怎樣調整？",
+            "en": "A classmate cannot afford a paid taster activity. How could the group adapt?"
+          },
+          "options": [
+            {
+              "zh": "一起找校內或免費的替代活動",
+              "en": "Find a school-based or free alternative"
+            },
+            {
+              "zh": "私下向老師詢問可用支援",
+              "en": "Privately ask a teacher about available support"
+            },
+            {
+              "zh": "商量改成每人都可參與的小體驗",
+              "en": "Plan a smaller activity everyone can join"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "不用要求同學公開家庭情況；讓替代方案也能達到探索目的。",
+              "en": "Do not ask them to disclose family circumstances. Find an alternative that still supports exploration."
+            },
+            {
+              "zh": "先尊重同學的意願；支援是否存在和適用，需要向學校核實。",
+              "en": "Respect the classmate's wishes first. Check with the school whether support exists and applies."
+            },
+            {
+              "zh": "把參與需要放進計劃，不把費用當作投入程度的證明。",
+              "en": "Build participation needs into the plan rather than treating spending as proof of commitment."
+            }
+          ]
+        },
+        {
+          "text": {
+            "zh": "你想參加一次工作坊，但交通時間長，也可能需要特別安排。你會先查甚麼？",
+            "en": "You want to attend a workshop with a long journey and possible access needs. What would you check first?"
+          },
+          "options": [
+            {
+              "zh": "查完整行程、時間和費用",
+              "en": "Check the full journey, time and cost"
+            },
+            {
+              "zh": "問主辦方有沒有合適的參與安排",
+              "en": "Ask the organiser about participation arrangements"
+            },
+            {
+              "zh": "比較校內、鄰近或網上替代方式",
+              "en": "Compare school-based, nearby or online options"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "把來回路程及休息一併考慮，不只看活動本身的時間。",
+              "en": "Include return travel and rest, not just the workshop duration."
+            },
+            {
+              "zh": "問清楚場地和活動是否配合需要，避免單靠宣傳圖片猜測。",
+              "en": "Check whether the venue and activity meet your needs rather than guessing from promotional images."
+            },
+            {
+              "zh": "不同方式都有取捨；選能支持你學習、又實際可行的安排。",
+              "en": "Each format has trade-offs. Choose an arrangement that supports learning and is practical for you."
+            }
+          ]
+        }
+      ],
+      "action": {
+        "zh": "用虛構的HK$200預算，列出一個活動的費用、時間和支援需要；再找一個低成本替代方案。",
+        "en": "Using a fictional HK$200 budget, list an activity's costs, time and support needs, then find a lower-cost alternative."
+      }
+    },
+    {
+      "id": "life-pathways",
+      "unit": 6,
+      "kind": "planning",
+      "theme": "life-planning",
+      "title": {
+        "zh": "未來路線試行站",
+        "en": "Future pathways studio"
+      },
+      "intro": {
+        "zh": "比較不同學習路線，設計一個兩星期的小探索。",
+        "en": "Compare learning pathways and design a small two-week exploration."
+      },
+      "reading": {
+        "zh": "情境閱讀：你想了解升學、職業專才教育、學徒訓練或其他學習與工作方向。不同路線不是人的高低排名。先了解實際內容及要求，再用一個短期實驗收集經驗；入學及資格資料須向學校或提供者核實。",
+        "en": "Situation: You want to explore further study, vocational education, apprenticeships or other learning and work pathways. Routes are not rankings of a person's worth. Check their content and requirements, then use a short experiment to gather experience. Verify admissions and qualifications with your school or the provider."
+      },
+      "questions": [
+        {
+          "text": {
+            "zh": "你對兩個方向都有興趣，但不能立即選定。你想怎樣比較？",
+            "en": "Two directions interest you and you cannot decide yet. How might you compare them?"
+          },
+          "options": [
+            {
+              "zh": "用相同項目比較學習內容、要求和支援",
+              "en": "Compare learning content, requirements and support using the same criteria"
+            },
+            {
+              "zh": "各找一個小型體驗",
+              "en": "Try a small experience in each direction"
+            },
+            {
+              "zh": "訪問不同路線的過來人",
+              "en": "Speak to people from different routes"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "把不知道的地方列出來，避免把猜測當成事實。",
+              "en": "List what you do not yet know rather than treating assumptions as facts."
+            },
+            {
+              "zh": "體驗可以提供線索，但一次活動不能代表整個課程或職業。",
+              "en": "A taster can give clues, but one activity does not represent a whole course or career."
+            },
+            {
+              "zh": "問相同問題，並記住各人的資源和處境可能不同。",
+              "en": "Ask comparable questions and remember that people's resources and circumstances differ."
+            }
+          ]
+        },
+        {
+          "text": {
+            "zh": "你想用兩星期探索一項新技能。你會怎樣開始？",
+            "en": "You want to explore a new skill over two weeks. How would you begin?"
+          },
+          "options": [
+            {
+              "zh": "定一個很小的作品和回顧日期",
+              "en": "Choose a tiny project and a review date"
+            },
+            {
+              "zh": "先找一次示範，再親自試一部分",
+              "en": "Watch a demonstration, then try one part"
+            },
+            {
+              "zh": "找同伴一起，但各自定小目標",
+              "en": "Explore with a buddy, with separate small goals"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "小作品讓你觀察過程；到期可決定繼續、調整或暫停。",
+              "en": "A small project lets you observe the process. At review time, continue, adapt or pause."
+            },
+            {
+              "zh": "從觀看轉到小嘗試，才較能了解自己需要甚麼支援。",
+              "en": "Moving from watching to trying can help you identify the support you need."
+            },
+            {
+              "zh": "共同探索可以互相支持，不需要用同一速度或成果比較。",
+              "en": "Exploring together can provide support without requiring identical pace or outcomes."
+            }
+          ]
+        },
+        {
+          "text": {
+            "zh": "一個你想參加的計劃暫時不符合申請條件。你會先做甚麼？",
+            "en": "You do not currently meet the conditions for a programme you want to try. What next?"
+          },
+          "options": [
+            {
+              "zh": "向提供者確認要求和可行的準備步驟",
+              "en": "Confirm requirements and possible preparation steps"
+            },
+            {
+              "zh": "探索相關的入門活動",
+              "en": "Explore a related introductory activity"
+            },
+            {
+              "zh": "與老師比較其他可行路線",
+              "en": "Compare other feasible routes with a teacher"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "以官方回覆為準；不要依賴本平台或朋友猜測資格。",
+              "en": "Use the provider's official information, not guesses from this platform or friends."
+            },
+            {
+              "zh": "相關活動能提供經驗，但不應假定會自動取得原計劃的資格。",
+              "en": "Related activities can provide experience but do not automatically qualify you for the original programme."
+            },
+            {
+              "zh": "保留原本興趣之餘，也可以調整時間表或探索新方向。",
+              "en": "You can keep the interest while adjusting your timeline or exploring another route."
+            }
+          ]
+        }
+      ],
+      "action": {
+        "zh": "訂一個兩星期的小探索：想了解甚麼、先試哪一步、找誰幫忙，以及何時回顧。",
+        "en": "Plan a two-week exploration: what to learn, a first step, someone who can help and a review date."
+      }
+    },
+    {
+      "id": "life-revision",
+      "unit": 7,
+      "kind": "planning",
+      "theme": "life-planning",
+      "title": {
+        "zh": "計劃可以改，成長會繼續",
+        "en": "Plans can change"
+      },
+      "intro": {
+        "zh": "回顧具體經驗，在興趣或環境改變時修訂計劃。",
+        "en": "Review specific experiences and revise plans when interests or circumstances change."
+      },
+      "reading": {
+        "zh": "情境閱讀：你試過一個原本很期待的活動，卻發現部分內容不適合自己。生涯規劃可以反覆修訂；改變方向不是抹去之前學到的東西。回顧時看具體經驗，而不是只給自己成功或失敗的標籤。",
+        "en": "Situation: You tried an activity you had looked forward to, but some parts did not suit you. Life plans can be revised; changing direction does not erase what you learned. Review specific experiences rather than labelling yourself a success or failure."
+      },
+      "questions": [
+        {
+          "text": {
+            "zh": "試過活動後，你發現興趣比預期少。你想怎樣回顧？",
+            "en": "After trying an activity, you are less interested than expected. How could you reflect?"
+          },
+          "options": [
+            {
+              "zh": "分清喜歡和不喜歡的部分",
+              "en": "Separate the parts I liked and disliked"
+            },
+            {
+              "zh": "問自己是否需要不同方法或支援",
+              "en": "Ask whether a different approach or support would help"
+            },
+            {
+              "zh": "先暫停，試另一個小方向",
+              "en": "Pause and try a different small activity"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "可能是不喜歡環境或某項工作，而不是整個領域；先收集細節。",
+              "en": "You may dislike a setting or task rather than the whole field. Gather details first."
+            },
+            {
+              "zh": "先分辨未熟習帶來的困難，和真正不想繼續的原因。",
+              "en": "Distinguish unfamiliarity from reasons you genuinely do not want to continue."
+            },
+            {
+              "zh": "記下已學到甚麼，讓之前的經驗成為下一次探索的資料。",
+              "en": "Record what you learned so the experience can inform your next exploration."
+            }
+          ]
+        },
+        {
+          "text": {
+            "zh": "你的目標未達到，但已完成部分步驟。你會怎樣修訂？",
+            "en": "You have not reached a goal but have completed some steps. How might you revise it?"
+          },
+          "options": [
+            {
+              "zh": "縮小目標，訂下一個回顧時間",
+              "en": "Reduce the goal and set another review date"
+            },
+            {
+              "zh": "保留目標，但尋找不同支援",
+              "en": "Keep the goal and seek different support"
+            },
+            {
+              "zh": "重新檢視目標是否仍然重要",
+              "en": "Check whether the goal still matters to me"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "把新目標寫得具體，並保留休息和其他生活需要。",
+              "en": "Make the revised goal specific and leave room for rest and other needs."
+            },
+            {
+              "zh": "說明卡在哪一步，有助別人提供具體協助。",
+              "en": "Explain exactly where you are stuck so others can offer specific help."
+            },
+            {
+              "zh": "目標可以隨經驗改變；也可以先跟可信任的人討論再決定。",
+              "en": "Goals can change with experience. You may discuss the choice with someone you trust before deciding."
+            }
+          ]
+        },
+        {
+          "text": {
+            "zh": "朋友似乎走得更快。你想用甚麼方式看看自己的成長？",
+            "en": "A friend seems to be progressing faster. How would you look at your own growth?"
+          },
+          "options": [
+            {
+              "zh": "與自己較早的作品或方法比較",
+              "en": "Compare with my own earlier work or approach"
+            },
+            {
+              "zh": "記下學到的東西和想問的新問題",
+              "en": "Record what I learned and my new questions"
+            },
+            {
+              "zh": "回顧我有否照顧生活和關係",
+              "en": "Review how I cared for daily life and relationships"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "找一個具體改變，例如更敢提問或更會安排步驟。",
+              "en": "Look for a specific change, such as asking questions or organising steps more confidently."
+            },
+            {
+              "zh": "知道自己還想了解甚麼，也是一種探索成果。",
+              "en": "Knowing what you want to learn next is also an outcome of exploration."
+            },
+            {
+              "zh": "成長可以包括學習以外的需要，不必只用速度或成績衡量。",
+              "en": "Growth can include needs beyond study; it need not be measured only by speed or grades."
+            }
+          ]
+        }
+      ],
+      "action": {
+        "zh": "完成三句：我想保留⋯；我想調整⋯；兩星期後我會回顧⋯。",
+        "en": "Complete three sentences: I want to keep…; I want to adjust…; In two weeks I will review…."
+      }
+    }
+  ]
+}

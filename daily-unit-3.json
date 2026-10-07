@@ -1,0 +1,5267 @@
+{
+  "unit": 3,
+  "lessons": [
+    {
+      "day": 81,
+      "unit": 3,
+      "title": {
+        "zh": "把「叻」變成看得見的行動",
+        "en": "Turn “good at it” into visible actions"
+      },
+      "story": {
+        "zh": "做小組海報時，文不是畫得最漂亮的人。他留意到三位同學的想法互相重複，便畫了一個簡單表格，把工作整理好。最後大家說他「很有用」，文卻覺得這不算優點。陽陽指出：整理資訊、看見重複和協助分工，都是具體行動。",
+        "en": "During a poster project, Man is not the strongest artist. He notices that three classmates’ ideas overlap, draws a simple table and organises the work. Others say he helped, but Man dismisses it as “not a strength.” Sunny points to concrete actions: organising information, spotting duplication and helping people divide tasks."
+      },
+      "concept": {
+        "zh": "優勢可以從具體行為看見，不只來自分數或天份。一次表現是線索，不是永久標籤；同一優勢也可能需要練習和合適環境。",
+        "en": "Strengths can show up in specific behaviours, not just grades or talent. One example is a clue, not a permanent label. A strength may still need practice and a suitable setting."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句欣賞最具體？",
+            "en": "Which appreciation is most specific?"
+          },
+          "options": [
+            {
+              "zh": "你天生比所有人厲害",
+              "en": "You are naturally better than everyone"
+            },
+            {
+              "zh": "你把重複的工作整理出來，幫大家省了時間",
+              "en": "You spotted duplicated work and helped everyone save time"
+            },
+            {
+              "zh": "你以後一定要做經理",
+              "en": "You must become a manager one day"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "比較和天生標籤沒有指出可再運用的行動。",
+              "en": "Comparison and fixed talent labels do not identify a reusable action."
+            },
+            {
+              "zh": "它指出行動和影響，文下次可以選擇再次運用。",
+              "en": "This names an action and its impact, which Man can choose to use again."
+            },
+            {
+              "zh": "一項行動不能替人決定職業；可以先探索不同用途。",
+              "en": "One action cannot decide a career. Explore different uses first."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "把一次經驗變成優勢線索。",
+            "en": "Turn one experience into a strength clue."
+          },
+          "items": [
+            {
+              "zh": "回想一件有參與的小事",
+              "en": "Recall a small event you participated in"
+            },
+            {
+              "zh": "描述自己做了甚麼",
+              "en": "Describe what you actually did"
+            },
+            {
+              "zh": "看看有何影響及下次何時可用",
+              "en": "Notice its impact and where it might help next"
+            }
+          ],
+          "explanation": {
+            "zh": "由證據出發，比先找一個好聽的標籤更容易認識自己。",
+            "en": "Starting with evidence can reveal more than beginning with an impressive label."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "哪種小行動值得我繼續觀察？",
+          "en": "Which small action would I like to notice again?"
+        },
+        "options": [
+          {
+            "zh": "整理或留意細節",
+            "en": "Organising or noticing details"
+          },
+          {
+            "zh": "聆聽或鼓勵別人",
+            "en": "Listening or encouraging"
+          },
+          {
+            "zh": "嘗試或提出新問題",
+            "en": "Trying things or asking new questions"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "找一件你今天有參與的小事。",
+          "en": "Find one small thing you participated in today."
+        },
+        {
+          "zh": "只寫或想一句「我做了＿＿」。",
+          "en": "Write or think only: “I did __.”"
+        },
+        {
+          "zh": "加上它帶來的影響，不必比別人出色。",
+          "en": "Add its effect; it need not be better than anyone else’s."
+        }
+      ],
+      "home": {
+        "zh": "你看見我做過哪個具體的小行動？不用評級。",
+        "en": "What specific small action have you noticed me taking? No rating needed."
+      }
+    },
+    {
+      "day": 82,
+      "unit": 3,
+      "title": {
+        "zh": "興趣試食盤：不用即刻定終身",
+        "en": "An interest tasting plate: no lifelong decision"
+      },
+      "story": {
+        "zh": "學校有攝影、科學和戲劇體驗。琳對三樣都有興趣，怕選錯就浪費時間。糯米提議把它當試食：先試一節，留意喜歡的是拍攝、觀察光線，還是和隊友一起做事。喜歡某活動的一部分，不代表必須把它變成職業。",
+        "en": "Lam is curious about photography, science and drama tasters at school. She fears a wrong choice will waste time. Mochi suggests treating them like a tasting plate: try one session and notice whether she enjoys taking pictures, observing light or working with others. Enjoying one part of an activity does not mean it must become a career."
+      },
+      "concept": {
+        "zh": "探索的目的是收集「我喜歡甚麼活動和條件」的證據。興趣會變，未知道也正常。先做低成本、可逆的小嘗試，再考慮下一步。",
+        "en": "Exploration gathers evidence about activities and conditions you enjoy. Interests can change, and uncertainty is normal. Begin with a low-cost, reversible trial before choosing a next step."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪個問題最能幫琳從體驗了解自己？",
+            "en": "Which question helps Lam learn from a taster?"
+          },
+          "options": [
+            {
+              "zh": "我是否已找到唯一正確職業？",
+              "en": "Have I found my only correct career?"
+            },
+            {
+              "zh": "哪個部分令我想再試？甚麼條件有幫助？",
+              "en": "Which part made me want another try, and what conditions helped?"
+            },
+            {
+              "zh": "其他人是否比我快？",
+              "en": "Was everyone else faster than me?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "一次體驗不需要回答終身問題，先觀察小線索。",
+              "en": "One taster need not answer a lifelong question. Look for small clues first."
+            },
+            {
+              "zh": "它把活動和環境分開，能幫你安排下一次實驗。",
+              "en": "This separates the activity from its setting and helps plan another trial."
+            },
+            {
+              "zh": "速度可能反映經驗，不一定反映興趣或潛力。",
+              "en": "Speed may reflect experience, not necessarily interest or potential."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "安排一次小型興趣實驗。",
+            "en": "Plan a small interest experiment."
+          },
+          "items": [
+            {
+              "zh": "選一個免費或負擔得起的短體驗",
+              "en": "Choose a free or affordable short taster"
+            },
+            {
+              "zh": "留意喜歡、不喜歡和未清楚的部分",
+              "en": "Notice enjoyable, unenjoyable and uncertain parts"
+            },
+            {
+              "zh": "決定再試、換方法或暫放下",
+              "en": "Decide to repeat, change the approach or pause"
+            }
+          ],
+          "explanation": {
+            "zh": "三種決定都可以有用。探索不是承諾，也不用把測驗結果當職業分配。",
+            "en": "All three decisions can be useful. Exploration is not a commitment, and a quiz does not allocate careers."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想在體驗中觀察甚麼？",
+          "en": "What would I like to observe in a taster?"
+        },
+        "options": [
+          {
+            "zh": "我最投入的活動部分",
+            "en": "The activity part that engages me"
+          },
+          {
+            "zh": "獨自或合作的不同感覺",
+            "en": "How solo and shared work differ"
+          },
+          {
+            "zh": "困難是新手階段還是不感興趣",
+            "en": "Whether difficulty reflects inexperience or lack of interest"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選一個安全、短小的新活動。",
+          "en": "Choose a safe, brief new activity."
+        },
+        {
+          "zh": "預先定一個可負擔的時間和費用範圍。",
+          "en": "Set an affordable time and cost limit beforehand."
+        },
+        {
+          "zh": "體驗後列一項喜歡和一項疑問。",
+          "en": "Afterwards, name one enjoyable part and one question."
+        }
+      ],
+      "home": {
+        "zh": "如果不用立刻做得好，你想先試甚麼？",
+        "en": "If you did not have to be good immediately, what would you try?"
+      }
+    },
+    {
+      "day": 83,
+      "unit": 3,
+      "title": {
+        "zh": "優勢搬家：換個地方也能用",
+        "en": "Strengths on the move"
+      },
+      "story": {
+        "zh": "在家煮飯時，寧習慣先排好材料，才開始下一步。她卻覺得自己在學校沒有甚麼優勢。糯米問：「準備材料的方法，可不可以帶到科學實驗？」寧發現，先檢查工具和次序，也可能令小組更順利。她不需要把自己定義成某一類人，只要試着把一個有用行動搬到新情境。",
+        "en": "When cooking at home, Ning lays out ingredients before beginning. Yet she feels she has no strengths at school. Mochi asks whether that preparation could help in a science experiment. Ning notices that checking tools and steps might support her group. She does not need a personality label—just a chance to move a useful action into a new setting."
+      },
+      "concept": {
+        "zh": "同一個行動可以有不同用途。從「我曾怎樣做」出發，再問「在哪裏也可能有幫助」，比把人固定成一種類型更有彈性。新的場合仍可能需要學習。",
+        "en": "An action can have several uses. Start with “What did I do?” and ask “Where else might that help?” This is more flexible than assigning a fixed type. A new setting may still require learning."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "寧如何最實際地驗證這個想法？",
+            "en": "How could Ning practically test this idea?"
+          },
+          "options": [
+            {
+              "zh": "宣布自己一定最適合所有科學工作",
+              "en": "Declare herself suited to every science role"
+            },
+            {
+              "zh": "下次實驗前試列工具清單，再觀察是否有幫助",
+              "en": "Try a tool checklist before the next experiment and observe its effect"
+            },
+            {
+              "zh": "既然在家做過，就不用聽安全說明",
+              "en": "Skip safety instructions because she has prepared things at home"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "一次生活行動不能推論所有領域的適合程度。先做小測試。",
+              "en": "One everyday action cannot establish suitability across a whole field. Try a small test first."
+            },
+            {
+              "zh": "這把優勢線索變成可觀察的行動，而不是只給自己稱號。",
+              "en": "This turns a strength clue into an observable action rather than a title."
+            },
+            {
+              "zh": "方法可轉移，但新環境的規則和安全要求仍要學習。",
+              "en": "An approach may transfer, but new rules and safety requirements still need learning."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把已做過的行動，配到一個可再嘗試的場合。",
+            "en": "Match an action with another setting where it could be tried."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "煮飯前先整理材料",
+                "en": "Organising ingredients before cooking"
+              },
+              "right": {
+                "zh": "實驗前檢查工具清單",
+                "en": "Checking the tool list before an experiment"
+              }
+            },
+            {
+              "left": {
+                "zh": "發現遊戲規則不清楚時提問",
+                "en": "Asking when game rules are unclear"
+              },
+              "right": {
+                "zh": "分組前確認任務要求",
+                "en": "Clarifying task requirements before group work"
+              }
+            },
+            {
+              "left": {
+                "zh": "朋友說話時先聽完再回應",
+                "en": "Letting a friend finish before responding"
+              },
+              "right": {
+                "zh": "小組討論時重述不同意見",
+                "en": "Reflecting different views in a group discussion"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "這些只是可能的轉用方式，不表示你只可做這些角色。也可提出自己的配對並說明理由。",
+            "en": "These are possible transfers, not restrictions on your role. You can suggest other connections and explain your reasoning."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想把哪個行動帶到新場合？",
+          "en": "Which action would I like to try in a new setting?"
+        },
+        "options": [
+          {
+            "zh": "預先整理和準備",
+            "en": "Organising and preparing"
+          },
+          {
+            "zh": "發問並確認不清楚的事",
+            "en": "Asking and clarifying"
+          },
+          {
+            "zh": "聆聽並連結不同想法",
+            "en": "Listening and connecting ideas"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選一個你曾用過的具體行動。",
+          "en": "Choose a specific action you have used before."
+        },
+        {
+          "zh": "找另一個安全、低壓力的場合試用。",
+          "en": "Find another safe, low-pressure setting to try it."
+        },
+        {
+          "zh": "比較需要保留或調整甚麼，不用證明自己天生擅長。",
+          "en": "Notice what to keep or adjust; there is no need to prove innate talent."
+        }
+      ],
+      "home": {
+        "zh": "你有沒有一個在生活中學到、後來在別處用到的方法？",
+        "en": "Have you learned something in everyday life that helped elsewhere?"
+      }
+    },
+    {
+      "day": 84,
+      "unit": 3,
+      "title": {
+        "zh": "回饋翻譯員：把評語變成資訊",
+        "en": "Feedback translator: turn comments into information"
+      },
+      "story": {
+        "zh": "昕收到海報回饋：「內容不清楚。」她立即想到「我不適合設計」。糯米問，評語指的是標題太小、次序混亂，還是資料不足？昕向老師確認後發現，主要問題是訪客不知道先看哪一欄。她試加上三個編號，而不是把整份作品和自己的能力全部否定。",
+        "en": "Yan receives the comment “The content is unclear” on a poster and concludes she is not suited to design. Mochi asks what unclear means: small headings, confusing sequence or missing information? Yan checks with the teacher and learns that visitors do not know which section to read first. She adds three numbers rather than dismissing the entire work or her own ability."
+      },
+      "concept": {
+        "zh": "有用的回饋描述作品或行動，並幫你找到可修改的位置。模糊評語可以追問；不尊重的人身攻擊不需要被當成真相或成長必需品。",
+        "en": "Useful feedback describes work or actions and helps locate a possible revision. Ask for clarification when comments are vague. Disrespectful personal attacks need not be accepted as truth or as necessary for growth."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "昕可以怎樣問得更具體？",
+            "en": "How could Yan ask for more specific information?"
+          },
+          "options": [
+            {
+              "zh": "你是說我很沒用嗎？",
+              "en": "Do you mean I am useless?"
+            },
+            {
+              "zh": "哪一部分令你不知道先看甚麼？可以指一個例子嗎？",
+              "en": "Which part makes the reading order unclear? Could you point to an example?"
+            },
+            {
+              "zh": "我不會看任何評語",
+              "en": "I will never read any feedback"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這把作品問題變成人身判斷，未能確認修改位置。",
+              "en": "This turns a work issue into a personal verdict without locating a revision."
+            },
+            {
+              "zh": "具體例子可以變成小測試，再看效果如何。",
+              "en": "A specific example can become a small experiment whose effect you can observe."
+            },
+            {
+              "zh": "你可選擇何時看，也可拒絕攻擊；有具體內容的回饋仍可能有用。",
+              "en": "You can choose when to read and reject attacks; specific feedback can still be useful."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "替三種評語找一個合宜回應。",
+            "en": "Match each kind of comment with a suitable response."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "字太小，我站遠一點看不到",
+                "en": "The text is too small to read from farther away"
+              },
+              "right": {
+                "zh": "試放大字體，再請人查看",
+                "en": "Try larger text and ask someone to check"
+              }
+            },
+            {
+              "left": {
+                "zh": "就是很奇怪",
+                "en": "It is just weird"
+              },
+              "right": {
+                "zh": "請對方提供一個具體例子",
+                "en": "Ask for a specific example"
+              }
+            },
+            {
+              "left": {
+                "zh": "你這個人根本沒有用",
+                "en": "You are a useless person"
+              },
+              "right": {
+                "zh": "辨認人身攻擊，必要時找支持",
+                "en": "Recognise a personal attack and seek support if needed"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "聽回饋不等於接受所有評價。你可以檢查內容、來源和安全，再決定怎樣使用。",
+            "en": "Listening does not require accepting every judgement. Consider the content, source and safety before deciding how to use it."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想怎樣處理下一次回饋？",
+          "en": "How would I like to approach feedback next time?"
+        },
+        "options": [
+          {
+            "zh": "先問清楚一個具體例子",
+            "en": "Ask for one specific example"
+          },
+          {
+            "zh": "把作品問題和自我價值分開",
+            "en": "Separate a work issue from my worth"
+          },
+          {
+            "zh": "選一小部分修改看看",
+            "en": "Revise one small part and observe"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "找一份低壓力的練習或虛構海報。",
+          "en": "Choose a low-pressure exercise or fictional poster."
+        },
+        {
+          "zh": "把一個模糊評語改成可觀察的問題。",
+          "en": "Turn one vague comment into an observable question."
+        },
+        {
+          "zh": "提出一個小修改，不要求一次全部完美。",
+          "en": "Suggest one small revision without demanding perfection."
+        }
+      ],
+      "home": {
+        "zh": "甚麼形式的回饋，讓你比較知道下一步怎樣做？",
+        "en": "What kind of feedback helps you identify a next step?"
+      }
+    },
+    {
+      "day": 85,
+      "unit": 3,
+      "title": {
+        "zh": "價值選擇室：我為甚麼想參加？",
+        "en": "The values room: why do I want to join?"
+      },
+      "story": {
+        "zh": "學校同時開辦合唱和機械人短期活動，珮兩樣都好奇。朋友多數選合唱，她卻很想知道機械人怎樣感應環境。她擔心選不同活動就會失去朋友。陽陽陪她把考慮寫成幾張卡：好奇、相處、時間、費用和嘗試新事物。這不是算出唯一答案，而是看見自己現在較在乎甚麼。",
+        "en": "The school offers short choir and robotics activities at the same time. Pui is curious about both. Most friends choose choir, but she wants to understand how robots sense their surroundings and fears losing friends by choosing differently. Sunny helps make cards for curiosity, company, time, cost and trying something new. They are not calculating one correct answer, but noticing what matters to Pui now."
+      },
+      "concept": {
+        "zh": "價值是選擇時在乎的方向，不是誰比較高尚的排名。不同時間可以有不同優先次序。先查清楚實際安排，再用一個小嘗試收集經驗；測驗不能替你決定選科或職業。",
+        "en": "Values are directions that matter in a choice, not a ranking of moral worth. Priorities may change over time. Check practical details and gather experience through a small trial; a quiz cannot decide your subjects or career."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "珮選擇先試機械人活動，可能在重視甚麼？",
+            "en": "If Pui tries robotics first, what might she be prioritising?"
+          },
+          "options": [
+            {
+              "zh": "探索自己好奇的原理，同時另約朋友相處",
+              "en": "Exploring a curiosity while arranging other time with friends"
+            },
+            {
+              "zh": "證明選合唱的人都不夠聰明",
+              "en": "Proving choir students are less intelligent"
+            },
+            {
+              "zh": "確定自己只能從事機械人工程",
+              "en": "Deciding robotics engineering is her only possible career"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這可以是一個當下的優先選擇，不代表不重視友誼。",
+              "en": "This can be a current priority without meaning friendship does not matter."
+            },
+            {
+              "zh": "活動不同不代表人的能力高低，避免用選擇比較人的價值。",
+              "en": "Different activities do not rank people’s ability or worth."
+            },
+            {
+              "zh": "一次活動只是探索線索，不是終身職業承諾。",
+              "en": "One activity is exploration, not a lifelong career commitment."
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "如果珮先選合唱，怎樣仍能主動了解自己？",
+            "en": "If Pui chooses choir first, how can she still actively learn about herself?"
+          },
+          "options": [
+            {
+              "zh": "觀察喜歡的是音樂、合作還是和朋友相處，再保留其他探索機會",
+              "en": "Notice whether she enjoys music, teamwork or company, and keep other exploration opportunities"
+            },
+            {
+              "zh": "只因朋友說好就不能再改想法",
+              "en": "Never reconsider because friends liked it"
+            },
+            {
+              "zh": "把這次選擇當成必須永遠跟隨朋友",
+              "en": "Treat this choice as a duty to follow friends forever"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "同一選擇可以回應多種價值。記下活動中的具體感受，比替自己下定論更有用。",
+              "en": "A choice can serve several values. Notice concrete experiences rather than making a permanent judgement."
+            },
+            {
+              "zh": "別人的經驗是資訊，不是命令；你可以形成自己的看法。",
+              "en": "Others’ experiences are information, not instructions. You can form your own view."
+            },
+            {
+              "zh": "一次決定不會取消下一次自主選擇的權利。",
+              "en": "One decision does not remove your right to choose independently next time."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "在一個小選擇中，我想先看看甚麼？",
+          "en": "What would I like to examine in a small choice?"
+        },
+        "options": [
+          {
+            "zh": "我真正好奇的部分",
+            "en": "What genuinely interests me"
+          },
+          {
+            "zh": "相處和合作的需要",
+            "en": "My wish for company and teamwork"
+          },
+          {
+            "zh": "時間、資源和可行性",
+            "en": "Time, resources and feasibility"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用兩個虛構活動作比較。",
+          "en": "Compare two fictional activities."
+        },
+        {
+          "zh": "選兩項你會考慮的因素，不用向別人交代私人情況。",
+          "en": "Choose two factors you would consider without explaining private circumstances."
+        },
+        {
+          "zh": "找一項仍需向學校確認的資訊。",
+          "en": "Identify one detail to check with the school."
+        }
+      ],
+      "home": {
+        "zh": "選擇不同活動，是否仍可以保留友誼和其他興趣？",
+        "en": "Can different activity choices coexist with friendship and other interests?"
+      }
+    },
+    {
+      "day": 86,
+      "unit": 3,
+      "title": {
+        "zh": "把功勞看得更完整",
+        "en": "Seeing the whole support picture"
+      },
+      "story": {
+        "zh": "梓軒完成了一個很漂亮的模型，大家都說他有天分。他知道自己花了幾晚測試，也借用了學校工具，朋友還示範了如何接駁零件。他原本想把這些幫助藏起來，怕別人覺得成功不算自己的。陽陽建議畫一張成果地圖：自己的行動、別人的支援、可用資源。梓軒發現，承認協助並不抹去努力；這張地圖反而讓他知道下次要安排練習時間，也要提早借工具。",
+        "en": "Chi Hin finishes an impressive model and classmates call him talented. He knows he spent evenings testing it, borrowed school tools and learned a connection technique from a friend. He considers hiding the help because he worries the success would no longer count as his. Sunny suggests a result map: personal actions, support from others and available resources. Chi Hin finds that acknowledging support does not erase effort. It also makes the next project clearer: plan practice time and arrange the tools early."
+      },
+      "concept": {
+        "zh": "成果通常包含行動、支援、資源和時機。看見這些條件，能更公平地理解自己與別人，而不是只用「天才」或「不夠努力」解釋。",
+        "en": "Results usually involve actions, support, resources and timing. Seeing those conditions is fairer than explaining everything as talent or insufficient effort."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句介紹較完整？",
+            "en": "Which description gives a fuller picture?"
+          },
+          "options": [
+            {
+              "zh": "我測試了三次，也用了朋友教的方法。",
+              "en": "I tested three versions and used a method a friend showed me."
+            },
+            {
+              "zh": "有人幫過我，所以我完全沒有貢獻。",
+              "en": "Someone helped, so I contributed nothing."
+            },
+            {
+              "zh": "沒有成功的人一定不夠努力。",
+              "en": "Anyone who did not succeed must not have tried."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這同時承認自己的行動和別人的貢獻。",
+              "en": "This recognises both personal action and another person’s contribution."
+            },
+            {
+              "zh": "獲得支援不會取消你實際做過的事。",
+              "en": "Receiving support does not cancel the work you did."
+            },
+            {
+              "zh": "工具、時間、機會和限制不同，不能只憑成果判斷努力。",
+              "en": "Tools, time, opportunity and constraints vary; results alone do not reveal effort."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把成果地圖的線索分類。",
+            "en": "Sort the clues on the result map."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "試了三種接駁方法",
+                "en": "Tested three connection methods"
+              },
+              "right": {
+                "zh": "自己的具體行動",
+                "en": "A personal action"
+              }
+            },
+            {
+              "left": {
+                "zh": "朋友示範技巧",
+                "en": "A friend demonstrated a technique"
+              },
+              "right": {
+                "zh": "他人的支援",
+                "en": "Support from another person"
+              }
+            },
+            {
+              "left": {
+                "zh": "借到學校工具",
+                "en": "Borrowed school tools"
+              },
+              "right": {
+                "zh": "可用資源",
+                "en": "An available resource"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "分類不是分配誰比較重要，而是辨認下次可以重用或需要安排的條件。",
+            "en": "The categories do not rank importance; they show what can be reused or arranged next time."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "回顧成果時，我想多看見甚麼？",
+          "en": "What would I like to notice when reviewing a result?"
+        },
+        "options": [
+          {
+            "zh": "自己實際採取的步驟",
+            "en": "The steps I actually took"
+          },
+          {
+            "zh": "曾接受的協助",
+            "en": "The support I received"
+          },
+          {
+            "zh": "時間與工具等條件",
+            "en": "Conditions such as time and tools"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選一件小作品或用故事中的模型。",
+          "en": "Choose a small piece of work or use the story’s model."
+        },
+        {
+          "zh": "列出一項行動、一項支援和一項資源；不知道可留空。",
+          "en": "Name an action, support and resource; leave unknowns blank."
+        },
+        {
+          "zh": "選一項下次想重用或提早安排的條件。",
+          "en": "Choose one condition to reuse or arrange earlier next time."
+        }
+      ],
+      "home": {
+        "zh": "謝謝別人的協助時，怎樣也保留對自己努力的肯定？",
+        "en": "How can we thank someone while still recognising our own work?"
+      }
+    },
+    {
+      "day": 87,
+      "unit": 3,
+      "title": {
+        "zh": "欣賞要有畫面",
+        "en": "Appreciation with a clear example"
+      },
+      "story": {
+        "zh": "小組收拾活動場地後，嘉怡想寫一句欣賞給平時不太說話的同學。她先寫「你真係好乖」，卻發現這句沒有說明發生甚麼。她改成：「你把散落的卡片按顏色分類，令我們很快找到缺少的一張。」糯米在旁畫了三格：看見的行動、帶來的幫助、真誠的謝意。同學說他只是喜歡整理，未必每次都想負責收拾。嘉怡明白，欣賞一個行動，不等於替對方永久安排一個角色。",
+        "en": "After a group activity, Ka Yi wants to appreciate a quiet classmate. Her first note says, “You are so good,” but it does not describe what happened. She changes it to: “You sorted the scattered cards by colour, which helped us find the missing one quickly.” Mochi draws three boxes: observed action, its helpful effect and genuine thanks. The classmate says he enjoys organising but does not want to tidy up every time. Ka Yi learns that appreciating an action does not assign someone a permanent role."
+      },
+      "concept": {
+        "zh": "具體欣賞描述行動和影響，不替人定性，也不要求對方以後一直做到。自己不想公開被讚，也可以表達。",
+        "en": "Specific appreciation describes action and impact without defining someone or demanding it forever. It is also okay to prefer private recognition."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句欣賞最具體而不綁住角色？",
+            "en": "Which appreciation is specific without fixing a role?"
+          },
+          "options": [
+            {
+              "zh": "你係收拾型人格，以後都你做。",
+              "en": "You have a tidying personality; always do it."
+            },
+            {
+              "zh": "今天你幫忙分類，讓我們容易找到卡片，謝謝。",
+              "en": "Your sorting today helped us find the cards. Thank you."
+            },
+            {
+              "zh": "你比其他人好得多。",
+              "en": "You are much better than everyone else."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "這把一次行動變成永久身份和責任。",
+              "en": "This turns one action into a permanent identity and duty."
+            },
+            {
+              "zh": "有實際畫面和影響，也沒有比較或強加以後的工作。",
+              "en": "This names an action and effect without comparison or future obligation."
+            },
+            {
+              "zh": "比較可能令欣賞變成排名，也沒有說出具體貢獻。",
+              "en": "Comparison turns appreciation into ranking and misses the contribution."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "整理一段有畫面的欣賞。",
+            "en": "Build appreciation around a clear example."
+          },
+          "items": [
+            {
+              "zh": "說明自己看見的具體行動",
+              "en": "Name the specific action observed"
+            },
+            {
+              "zh": "描述它在這次帶來的幫助",
+              "en": "Describe its helpful effect this time"
+            },
+            {
+              "zh": "表達謝意，不附加永久責任",
+              "en": "Offer thanks without a permanent duty"
+            }
+          ],
+          "explanation": {
+            "zh": "不必公開朗讀，也不必強迫收下讚美；可以用故事人物作練習。",
+            "en": "There is no need to read it publicly or require someone to accept praise; practise with a fictional character."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我較想練習哪種欣賞？",
+          "en": "Which appreciation would I like to practise?"
+        },
+        "options": [
+          {
+            "zh": "看見不顯眼的貢獻",
+            "en": "Noticing less visible contributions"
+          },
+          {
+            "zh": "用具體例子欣賞自己",
+            "en": "Recognising my own concrete actions"
+          },
+          {
+            "zh": "不比較高低地謝謝別人",
+            "en": "Thanking others without ranking"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "從本週故事找一個細小行動。",
+          "en": "Find one small action in a story from this week."
+        },
+        {
+          "zh": "用「當你……，幫助了……」寫一句話。",
+          "en": "Write one sentence: “When you…, it helped…”"
+        },
+        {
+          "zh": "檢查有沒有「永遠」「一定」或與別人比較，改成這次的例子。",
+          "en": "Check for “always”, “must” or comparisons and return to this particular example."
+        }
+      ],
+      "home": {
+        "zh": "你喜歡別人私下還是公開欣賞你？也可以不回答。",
+        "en": "Do you prefer private or public appreciation? You may also pass."
+      }
+    },
+    {
+      "day": 88,
+      "unit": 3,
+      "title": {
+        "zh": "「不是我的風格」之後",
+        "en": "Beyond “not my style”"
+      },
+      "story": {
+        "zh": "老師讓同學用短文、圖像或口頭說明介紹一本書。樂文平時喜歡畫圖，便說自己「一定不適合用說話」。糯米提議把偏好和限制分開：喜歡圖像是現在的線索，不是不能試別的方法。樂文可以先畫三格，再用每格一句話介紹給空椅子聽。他也可以保留圖像形式，因為任務容許選擇。重點不是證明某種風格最好，而是觀察不同支援如何改變體驗。",
+        "en": "The teacher offers written, visual or spoken ways to introduce a book. Lok Man usually enjoys drawing and says speaking is definitely not for him. Mochi separates preference from limitation: enjoying images is a current clue, not a ban on other methods. Lok Man could draw three panels and describe each with one sentence to an empty chair. He could also keep the visual format because the task allows a choice. The aim is not to prove one style superior but to notice how support changes an experience."
+      },
+      "concept": {
+        "zh": "偏好可以幫助起步，但不應變成固定能力標籤。不同任務、練習和支援，可能讓同一個人有不同表現。",
+        "en": "Preferences can help you start without becoming fixed ability labels. Tasks, practice and support can change how the same person performs."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "樂文可以選哪個小試驗？",
+            "en": "Which small trial could Lok Man choose?"
+          },
+          "options": [
+            {
+              "zh": "保留圖像，加入一句簡短說明",
+              "en": "Keep the pictures and add one spoken sentence"
+            },
+            {
+              "zh": "先用圖像完成，再另選一天試口頭版本",
+              "en": "Finish visually and try a spoken version another day"
+            },
+            {
+              "zh": "先看兩種示例，再選今天的形式",
+              "en": "Look at two examples before choosing today’s format"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "用熟悉形式作支架，試的範圍小，也可以停止。",
+              "en": "A familiar format provides support for a small, optional trial."
+            },
+            {
+              "zh": "完成任務和探索新方式可以分開，不必一次做完。",
+              "en": "Finishing the task and exploring a new method can happen separately."
+            },
+            {
+              "zh": "先取得具體例子能幫助選擇，不需用測驗類型決定。",
+              "en": "Examples can inform the choice without using a quiz type to decide."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把說法配到較準確的理解。",
+            "en": "Match each statement to a more accurate interpretation."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "這次有圖卡比較容易開始",
+                "en": "Picture cards made starting easier this time"
+              },
+              "right": {
+                "zh": "特定情境中的支援線索",
+                "en": "A support clue in a particular situation"
+              }
+            },
+            {
+              "left": {
+                "zh": "我永遠不能說清楚",
+                "en": "I can never explain things aloud"
+              },
+              "right": {
+                "zh": "超出目前證據的固定判斷",
+                "en": "A fixed judgement beyond the evidence"
+              }
+            },
+            {
+              "left": {
+                "zh": "下次可試一段短錄音但不分享",
+                "en": "Next time I could try a short recording without sharing it"
+              },
+              "right": {
+                "zh": "可選、可修改的小試驗",
+                "en": "An optional, revisable trial"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "本活動不用實際錄音或上載檔案；如果想練，對空椅子說一句也可以。",
+            "en": "No recording or upload is required; speaking one sentence to an empty chair is enough if you wish to try."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想留意哪種起步支援？",
+          "en": "Which starting support would I like to notice?"
+        },
+        "options": [
+          {
+            "zh": "先看例子",
+            "en": "Seeing an example first"
+          },
+          {
+            "zh": "結合熟悉和新方式",
+            "en": "Combining familiar and new methods"
+          },
+          {
+            "zh": "把試驗縮小",
+            "en": "Making the trial smaller"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選故事中的一本書，用三個符號表示內容。",
+          "en": "Use three symbols to represent a book in the story."
+        },
+        {
+          "zh": "為其中一個符號想一句說明，可只在心裡練。",
+          "en": "Think of one sentence for a symbol; silent practice is allowed."
+        },
+        {
+          "zh": "比較有甚麼支援變得有用，不評定自己是哪一類人。",
+          "en": "Notice useful support rather than assigning yourself a type."
+        }
+      ],
+      "home": {
+        "zh": "我們有沒有把「現在喜歡」誤當成「永遠只能」？",
+        "en": "Do we sometimes confuse “I like this now” with “this is all I can ever do”?"
+      }
+    },
+    {
+      "day": 89,
+      "unit": 3,
+      "title": {
+        "zh": "新手的問題也有價值",
+        "en": "A beginner’s question can help"
+      },
+      "story": {
+        "zh": "芷欣第一次參與模型小隊，大家說「照舊方法接線」時，她不知道舊方法是甚麼。她怕提問會拖慢進度。糯米鼓勵她先指出具體缺口：「可以給我看接線圖和今天的步驟嗎？」一位較有經驗的同學發現，小隊其實一直靠口頭記憶，沒有清楚文件。大家一起補了一張示意卡，再由老師確認。芷欣仍是新手，但她的問題讓團隊看見了未說明的部分；懂得提問也是可以練習的行動。",
+        "en": "Tsz Yan joins a model-building team for the first time. When others say to connect things the usual way, she does not know what usual means. She worries a question will slow them down. Mochi suggests naming the gap: “Could I see the connection diagram and today’s steps?” An experienced teammate notices that the group has relied on memory without clear documentation. They make an explanation card and ask the teacher to check it. Tsz Yan remains a beginner, but her question makes an unstated step visible."
+      },
+      "concept": {
+        "zh": "不熟悉不等於沒有貢獻。具體提問能幫助團隊說清隱藏步驟；實際技術操作仍要由合適的人指導和確認。",
+        "en": "Being unfamiliar does not mean having nothing to contribute. Specific questions can reveal hidden steps; actual technical work still needs appropriate guidance."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "芷欣不明白指示時，可以怎樣提問？",
+            "en": "How could Tsz Yan ask about unclear instructions?"
+          },
+          "options": [
+            {
+              "zh": "可以示範一次，並指出要注意的地方嗎？",
+              "en": "Could you demonstrate once and point out the cautions?"
+            },
+            {
+              "zh": "我知道第一步，但第二步要看哪張圖？",
+              "en": "I understand step one; which diagram explains step two?"
+            },
+            {
+              "zh": "這個詞是甚麼意思？有沒有例子？",
+              "en": "What does this term mean? Is there an example?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "示範和注意事項讓學習更具體，不必假裝已懂。",
+              "en": "A demonstration and cautions make learning concrete without pretending to know."
+            },
+            {
+              "zh": "說明已知與未知部分，讓協助更聚焦。",
+              "en": "Naming what is known and unknown makes help more focused."
+            },
+            {
+              "zh": "釐清用語可讓新舊成員使用同一意思。",
+              "en": "Clarifying a term helps new and experienced members share the same meaning."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "配對問題與它補上的資訊。",
+            "en": "Match each question to the information it seeks."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "這個詞代表甚麼？",
+                "en": "What does this term mean?"
+              },
+              "right": {
+                "zh": "用語意思",
+                "en": "Meaning of a term"
+              }
+            },
+            {
+              "left": {
+                "zh": "可以示範下一步嗎？",
+                "en": "Could you demonstrate the next step?"
+              },
+              "right": {
+                "zh": "具體操作步驟",
+                "en": "A concrete step"
+              }
+            },
+            {
+              "left": {
+                "zh": "哪部分需要老師先確認？",
+                "en": "Which part needs teacher confirmation first?"
+              },
+              "right": {
+                "zh": "協助與確認範圍",
+                "en": "The scope of guidance and checking"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "這課不要求學生自行接線或操作工具；可以只用示意圖討論提問方式。",
+            "en": "This lesson does not ask students to wire or operate tools; use an imaginary diagram to practise questions."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "當新手時，我想練習哪種貢獻？",
+          "en": "What contribution would I like to practise as a beginner?"
+        },
+        "options": [
+          {
+            "zh": "指出一個不清楚的步驟",
+            "en": "Identifying an unclear step"
+          },
+          {
+            "zh": "整理大家共同使用的詞",
+            "en": "Clarifying shared terms"
+          },
+          {
+            "zh": "問清需要的指導",
+            "en": "Asking about needed guidance"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選一個虛構任務，寫一句模糊指示。",
+          "en": "Write one vague instruction for an imaginary task."
+        },
+        {
+          "zh": "把它改成一條具體問題。",
+          "en": "Turn it into a specific question."
+        },
+        {
+          "zh": "想想答案能否也幫助下一位新手。",
+          "en": "Consider whether the answer could help the next beginner too."
+        }
+      ],
+      "home": {
+        "zh": "家裡有哪些「大家應該懂」的步驟，其實值得說明？",
+        "en": "Which supposedly obvious steps at home might be worth explaining?"
+      }
+    },
+    {
+      "day": 90,
+      "unit": 3,
+      "title": {
+        "zh": "優點也需要調校音量",
+        "en": "Strengths need a volume dial"
+      },
+      "story": {
+        "zh": "樂怡很留心細節，製作班刊時發現了幾個錯字。快到交稿時間，她仍想調整每個小圖案，隊友卻等著輸出。糯米沒有叫她放棄細心，而是畫了一個音量旋鈕：這次哪些細節會影響閱讀，哪些只是個人偏好？樂怡先改錯字和模糊標題，把裝飾想法記到下次清單。她的細心仍然有用，只是需要配合團隊的時間和目的。",
+        "en": "Lok Yi notices details and catches several typos in the class magazine. Near submission, she still wants to adjust every small decoration while teammates wait to export it. Mochi does not ask her to abandon care; instead, a volume dial asks which details affect reading and which are preferences. Lok Yi corrects typos and unclear headings, then saves decorative ideas for another issue. Her attention to detail remains useful when its intensity fits the team’s purpose and time."
+      },
+      "concept": {
+        "zh": "一個有用的行動在不同情境需要不同份量。調整細心、速度或主動程度，不代表否定自己的優勢。",
+        "en": "A useful behaviour may need different amounts in different contexts. Adjusting care, speed or initiative does not mean rejecting a strength."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "交稿前只剩少量時間，樂怡可先問甚麼？",
+            "en": "With little time before submission, what could Lok Yi ask first?"
+          },
+          "options": [
+            {
+              "zh": "哪些問題會影響讀者理解？",
+              "en": "Which issues affect readers’ understanding?"
+            },
+            {
+              "zh": "哪些修改需要隊友確認才不影響輸出？",
+              "en": "Which changes need team confirmation before export?"
+            },
+            {
+              "zh": "哪些裝飾可留待下次？",
+              "en": "Which decorations could wait for another issue?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "把細心對準核心目的，讓有限時間更有方向。",
+              "en": "This directs care towards the core purpose."
+            },
+            {
+              "zh": "留意修改對他人工作的影響，是合作的一部分。",
+              "en": "Considering effects on others’ work is part of cooperation."
+            },
+            {
+              "zh": "暫放想法不等於它沒有價值，而是安排時機。",
+              "en": "Saving an idea for later concerns timing, not its worth."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把修改放到合適位置。",
+            "en": "Place each change in a suitable category."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "標題看不清",
+                "en": "An unreadable heading"
+              },
+              "right": {
+                "zh": "影響基本閱讀",
+                "en": "A basic readability issue"
+              }
+            },
+            {
+              "left": {
+                "zh": "想換自己較喜歡的花紋",
+                "en": "Wanting a personally preferred pattern"
+              },
+              "right": {
+                "zh": "可商量的裝飾偏好",
+                "en": "A negotiable decoration preference"
+              }
+            },
+            {
+              "left": {
+                "zh": "改版會令隊友重做輸出",
+                "en": "A layout change requires someone to export again"
+              },
+              "right": {
+                "zh": "需要協調的工作影響",
+                "en": "An effect needing coordination"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "準則由任務決定，不是所有細節都不重要；可先和團隊說清優先次序。",
+            "en": "The task sets the criteria; details are not all unimportant. Agree priorities with the team."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想練習怎樣調校有用的行動？",
+          "en": "How would I like to adjust a useful behaviour?"
+        },
+        "options": [
+          {
+            "zh": "看看任務目的",
+            "en": "Check the purpose"
+          },
+          {
+            "zh": "留意別人的工作",
+            "en": "Notice others’ work"
+          },
+          {
+            "zh": "為次要想法另找時機",
+            "en": "Find another time for secondary ideas"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用故事選一個值得保留的細心行動。",
+          "en": "Choose one careful action worth keeping in the story."
+        },
+        {
+          "zh": "選一個可減少或延後的部分。",
+          "en": "Choose a part to reduce or delay."
+        },
+        {
+          "zh": "用一句話說明調整理由，不貼完美主義等標籤。",
+          "en": "Explain the adjustment without assigning a personality label."
+        }
+      ],
+      "home": {
+        "zh": "什麼時候「做得更仔細」有幫助，什麼時候需要先完成核心部分？",
+        "en": "When does extra care help, and when should the core task come first?"
+      }
+    },
+    {
+      "day": 91,
+      "unit": 3,
+      "title": {
+        "zh": "喜歡一件事，不一定要拿獎",
+        "en": "Enjoyment without a prize"
+      },
+      "story": {
+        "zh": "梓晴喜歡在草稿紙畫小動物，但同學問她為甚麼不參賽，她忽然覺得沒有獎就不算擅長。陽陽翻開她的紙本，發現有些畫讓她試新線條，有些只是逗自己笑。她可以選擇學更多技巧，也可以保留不被評分的畫畫時間。參賽與否有不同目的和準備要求，不需要由別人的問題替她決定。喜歡的事有時是探索、休息或表達，不一定是履歷項目。",
+        "en": "Tsz Ching enjoys drawing animals on scrap paper. When a classmate asks why she never enters competitions, she starts thinking enjoyment only counts with a prize. Sunny looks at her pages: some test new lines and others simply make her laugh. She can choose to learn more techniques or keep drawing time that is not judged. A competition has its own purpose and preparation; a classmate’s question need not decide for her. An interest may offer exploration, rest or expression rather than a résumé entry."
+      },
+      "concept": {
+        "zh": "興趣可以有多種用途：學習、創作、相處或純粹享受。要不要展示或參賽，是可思考的選擇，不是價值證明。",
+        "en": "An interest can support learning, creating, connection or enjoyment. Displaying or competing is a choice, not proof of worth."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "梓晴可以怎樣選下一步？",
+            "en": "How could Tsz Ching choose a next step?"
+          },
+          "options": [
+            {
+              "zh": "保留只為自己畫畫的時間",
+              "en": "Keep some drawing time just for herself"
+            },
+            {
+              "zh": "選一項技巧慢慢學，不急著參賽",
+              "en": "Learn one technique without rushing into competition"
+            },
+            {
+              "zh": "先了解比賽要求，再決定是否想參與",
+              "en": "Learn the competition requirements before deciding"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "不公開的創作仍然是真實興趣，不需要證明給別人看。",
+              "en": "Private creation can be a genuine interest without proving it to others."
+            },
+            {
+              "zh": "學習方向可以自己選，沒有獎項也可累積經驗。",
+              "en": "A self-chosen learning direction can build experience without awards."
+            },
+            {
+              "zh": "了解條件有助選擇，也可以了解後決定不參加。",
+              "en": "Knowing the conditions helps a choice, including choosing not to enter."
+            }
+          ]
+        },
+        {
+          "type": "pick",
+          "question": {
+            "zh": "替梓晴選兩張想保留的興趣用途卡。",
+            "en": "Choose two purposes Tsz Ching might keep for her interest."
+          },
+          "choose": 2,
+          "options": [
+            {
+              "zh": "試新方法",
+              "en": "Try new methods"
+            },
+            {
+              "zh": "享受畫畫過程",
+              "en": "Enjoy the drawing process"
+            },
+            {
+              "zh": "和朋友交流想法",
+              "en": "Exchange ideas with friends"
+            },
+            {
+              "zh": "有選擇地分享作品",
+              "en": "Share selected work"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "探索可以包含未完成或不滿意的作品。",
+              "en": "Exploration can include unfinished or unsatisfying work."
+            },
+            {
+              "zh": "過程的樂趣不用轉換成分數才算數。",
+              "en": "Enjoyment need not become a score to count."
+            },
+            {
+              "zh": "交流可以有界線，不必接受所有評語。",
+              "en": "Exchange can have boundaries; every comment need not be accepted."
+            },
+            {
+              "zh": "分享範圍由她選，不需要公開私人作品。",
+              "en": "She chooses the audience; private work need not be posted."
+            }
+          ],
+          "explanation": {
+            "zh": "不同用途沒有高低排名，也可以隨時間改變。沒有選中的卡不會消失。",
+            "en": "These purposes are not ranked and can change over time. Unchosen cards remain available."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想為興趣保留甚麼空間？",
+          "en": "What space would I like for an interest?"
+        },
+        "options": [
+          {
+            "zh": "不被評分的嘗試",
+            "en": "Unscored attempts"
+          },
+          {
+            "zh": "自己選學習方向",
+            "en": "A self-chosen learning direction"
+          },
+          {
+            "zh": "自行決定分享範圍",
+            "en": "Choice about sharing"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用虛構人物選一項興趣，不必展示自己的作品。",
+          "en": "Choose an interest for a fictional character; no personal work needs showing."
+        },
+        {
+          "zh": "列兩個除了拿獎之外的用途。",
+          "en": "List two purposes besides winning."
+        },
+        {
+          "zh": "設計一個可不公開的小嘗試。",
+          "en": "Design a small trial that can stay private."
+        }
+      ],
+      "home": {
+        "zh": "家庭怎樣支持一個興趣，而不立即問它能拿甚麼成績？",
+        "en": "How can family support an interest without immediately asking what results it earns?"
+      }
+    },
+    {
+      "day": 92,
+      "unit": 3,
+      "title": {
+        "zh": "說服力也需要留位置",
+        "en": "Persuasion needs room for others"
+      },
+      "story": {
+        "zh": "班會要選擇閱讀角的主題。思穎很會說故事，她介紹海洋主題時，大家都很投入。另一位同學剛想介紹太空主題，下課鐘卻快響了。思穎本來想趁氣氛好立即投票，後來發現自己的長處也佔去了別人說明的時間。她可以保留熱情，同時提議兩個方案都有相同介紹時間，再讓同學問問題。Mochi提醒她，善用說服力不只是令人同意自己；讓別人看清選擇，也是一種影響力。即使最後海洋沒有勝出，她仍能欣賞自己講解清楚、願意調整的具體行動。",
+        "en": "The class is choosing a reading-corner theme. Sze Wing tells stories well, and everyone enjoys her ocean proposal. Another classmate is about to explain a space theme when the bell approaches. Sze Wing first wants an immediate vote while enthusiasm is high, then notices that her strength has also used time someone else needs. She can keep her enthusiasm while proposing equal presentation time and questions for both ideas. Mochi points out that influence is not only getting agreement; helping others see their options is also valuable. Even if the ocean theme loses, clear explanation and a fair adjustment are actions worth appreciating."
+      },
+      "concept": {
+        "zh": "長處的價值也取決於怎樣使用。有效影響與公平參與可以一起追求，而不是把善於表達等同必須帶領所有人。",
+        "en": "A strength’s value depends partly on how it is used. Effective influence can coexist with fair participation; speaking well does not mean always leading."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "思穎可以怎樣保留熱情，也照顧討論空間？",
+            "en": "How could Sze Wing keep enthusiasm and make discussion space?"
+          },
+          "options": [
+            {
+              "zh": "主動把餘下時間留給另一方案",
+              "en": "Offer the remaining time to the other proposal"
+            },
+            {
+              "zh": "提議改天用相同時間介紹後才投票",
+              "en": "Suggest equal presentations another day before voting"
+            },
+            {
+              "zh": "把自己的補充寫成簡短資料，先聽對方",
+              "en": "Write a brief supplement and listen first"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "主動留空間是有意識地運用長處，不是失去能力。",
+              "en": "Making room deliberately uses a strength rather than losing it."
+            },
+            {
+              "zh": "公平流程可能需要延後決定，先確認實際期限。",
+              "en": "A fair process may need more time; check the real deadline."
+            },
+            {
+              "zh": "換一種表達方式，能減少佔用共同時間。",
+              "en": "Changing the format can reduce the shared time used."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把能力與負責任的用法連起來。",
+            "en": "Connect each ability with a responsible use."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "講解吸引",
+                "en": "Engaging explanation"
+              },
+              "right": {
+                "zh": "清楚分開事實與想像",
+                "en": "Distinguish facts from imagination"
+              }
+            },
+            {
+              "left": {
+                "zh": "反應很快",
+                "en": "Quick responses"
+              },
+              "right": {
+                "zh": "先讓其他人說完",
+                "en": "Let others finish first"
+              }
+            },
+            {
+              "left": {
+                "zh": "很有號召力",
+                "en": "Strong influence"
+              },
+              "right": {
+                "zh": "容許別人不同意",
+                "en": "Allow disagreement"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "這些是可以練習的行動，不是固定人格分類；安靜參與也有價值。",
+            "en": "These are practisable actions, not fixed personality categories; quiet participation also matters."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想怎樣讓一項長處更照顧別人？",
+          "en": "How could I use a strength with more consideration?"
+        },
+        "options": [
+          {
+            "zh": "留出表達空間",
+            "en": "Make room for others"
+          },
+          {
+            "zh": "說清限制與未知",
+            "en": "Explain limits and unknowns"
+          },
+          {
+            "zh": "接受不同選擇",
+            "en": "Accept different choices"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替故事圈出一項能力及一個可能的影響。",
+          "en": "Identify one ability and one possible effect in the story."
+        },
+        {
+          "zh": "寫一個保留能力又更公平的做法。",
+          "en": "Write an adjustment that keeps the ability and improves fairness."
+        },
+        {
+          "zh": "用具體行動欣賞思穎，不用「天生領袖」標籤。",
+          "en": "Appreciate Sze Wing’s actions without a “born leader” label."
+        }
+      ],
+      "home": {
+        "zh": "我們曾看過哪些讓別人也有機會發揮的長處用法？",
+        "en": "What uses of a strength have helped others contribute too?"
+      }
+    },
+    {
+      "day": 93,
+      "unit": 3,
+      "title": {
+        "zh": "看不見的工作，也值得被看見",
+        "en": "Notice work behind the scenes"
+      },
+      "story": {
+        "zh": "小組模型在展覽得到稱讚，大家都記住介紹作品的同學。梓朗沒有上台，但他曾整理零件、測試鬆動位置，並把收拾流程寫給下一組。他有點失落，又怕提出來像搶功勞。Mochi請小組回看工作記錄，而不是比較誰最重要。大家列出設計、測試、介紹和整理各自如何幫助作品完成，並詢問組員想不想被具名。梓朗可以清楚描述自己的投入，也能感謝別人的部分。欣賞不必只有一個主角，更不應要求他以後永遠負責幕後工作。",
+        "en": "The team’s model receives praise at an exhibition, and people remember the student who presented it. Tsz Long did not speak on stage, but sorted parts, tested loose joints and wrote a cleanup guide for the next group. He feels overlooked and worries that speaking up will look like claiming all the credit. Mochi invites the team to review its work record rather than rank who matters most. Design, testing, presentation and organisation each helped, and teammates can choose whether to be named. Tsz Long may describe his contribution and appreciate others without being assigned backstage work forever."
+      },
+      "concept": {
+        "zh": "欣賞可以按具體貢獻分配，而不是按誰最顯眼。承認自己的投入與看見別人並不衝突，也不會把角色固定。",
+        "en": "Appreciation can follow concrete contributions rather than visibility. Recognising your work and others’ work can coexist without fixing future roles."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "梓朗可以怎樣表達自己的投入？",
+            "en": "How could Tsz Long describe his contribution?"
+          },
+          "options": [
+            {
+              "zh": "說明自己測試了甚麼及有何幫助",
+              "en": "Explain what he tested and how it helped"
+            },
+            {
+              "zh": "提議一起列出各人的工作",
+              "en": "Suggest a shared record of contributions"
+            },
+            {
+              "zh": "私下請組長下次也介紹幕後部分",
+              "en": "Ask the coordinator privately to include behind-the-scenes work"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "具體描述不是聲稱所有功勞都屬於自己。",
+              "en": "A specific description does not claim all the credit."
+            },
+            {
+              "zh": "共同記錄應讓人修正遺漏，不用比高低。",
+              "en": "A shared record should allow corrections without rankings."
+            },
+            {
+              "zh": "私下溝通是選擇之一，也可向老師尋求公平安排。",
+              "en": "A private request is one option; a teacher can help with fair arrangements."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把工作連到它提供的幫助。",
+            "en": "Connect each contribution to its benefit."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "測試零件是否鬆動",
+                "en": "Test for loose parts"
+              },
+              "right": {
+                "zh": "提早發現要修正的地方",
+                "en": "Find needed revisions early"
+              }
+            },
+            {
+              "left": {
+                "zh": "整理標示和收拾方法",
+                "en": "Organise labels and cleanup steps"
+              },
+              "right": {
+                "zh": "讓下一組容易接手",
+                "en": "Make handover easier"
+              }
+            },
+            {
+              "left": {
+                "zh": "向訪客解釋作品",
+                "en": "Explain the model to visitors"
+              },
+              "right": {
+                "zh": "讓別人理解設計想法",
+                "en": "Help others understand the design"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "這些貢獻沒有先後高低。具名或展示紀錄前先取得同意，不必公開私人對話或相片。",
+            "en": "These contributions are not ranked. Get permission before naming people or showing records; private messages and photos are unnecessary."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想更留意哪種常被忽略的投入？",
+          "en": "Which less-visible contribution would I notice more?"
+        },
+        "options": [
+          {
+            "zh": "預先準備與測試",
+            "en": "Preparation and testing"
+          },
+          {
+            "zh": "照顧交接與整理",
+            "en": "Handover and organisation"
+          },
+          {
+            "zh": "讓別人容易理解",
+            "en": "Making things understandable"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構小組列三項不同貢獻。",
+          "en": "List three different contributions in the fictional team."
+        },
+        {
+          "zh": "每項加一句它怎樣幫助大家。",
+          "en": "Explain how each helped the group."
+        },
+        {
+          "zh": "寫一句欣賞，不加上「以後都由你做」。",
+          "en": "Write appreciation without adding “you must always do this”."
+        }
+      ],
+      "home": {
+        "zh": "今天有哪些不顯眼但有幫助的工作，可以被具體地感謝？",
+        "en": "What helpful but less-visible work could receive specific thanks today?"
+      }
+    },
+    {
+      "day": 94,
+      "unit": 3,
+      "title": {
+        "zh": "換一個位置，發現另一種貢獻",
+        "en": "A different position reveals another contribution"
+      },
+      "story": {
+        "zh": "悅彤在小組口頭討論時很少插話，便覺得自己沒有想法。設計遊戲棋盤那天，老師先讓每個人安靜畫草圖，再輪流介紹。悅彤畫出一個讓規則更清楚的路線，其他人才發現她一直有仔細觀察。Sunny提醒她，這不是證明她只能用畫圖學習，而是今天的安排讓一項想法有機會出現。她也可以練習口頭補充一句，或請同伴讀出圖上的說明。長處可以在不同條件中被看見，角色可以輪換；安靜不等於沒有能力，這次成功也不把她固定成設計師。",
+        "en": "Yuet Tung rarely interrupts during group discussion and assumes she has no ideas. When designing a board game, the teacher first gives everyone quiet sketching time and then a turn to explain. Yuet Tung draws a route that makes the rules clearer, revealing careful observations that had not been heard. Sunny points out that this does not prove she can learn only through pictures; today’s conditions gave an idea room to appear. She could also practise one spoken addition or have a teammate read a caption. Strengths can become visible under different conditions without quietness meaning inability or one success assigning a career."
+      },
+      "concept": {
+        "zh": "表現與參與條件有關。試不同方法是尋找支持，不是把自己歸入固定學習類型或職業。",
+        "en": "Performance is connected to participation conditions. Trying formats seeks support rather than a fixed learning type or career."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "下一次小組可以怎樣延續這個發現？",
+            "en": "How could the group build on this discovery next time?"
+          },
+          "options": [
+            {
+              "zh": "先讓每個人用自己選的方式準備",
+              "en": "Let everyone prepare in a chosen format"
+            },
+            {
+              "zh": "安排輪流分享，容許略過後再回來",
+              "en": "Take turns, allowing a pass and return"
+            },
+            {
+              "zh": "輪換介紹與整理角色",
+              "en": "Rotate explaining and organising roles"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "選擇格式可降低障礙，不代表每人只有一種有效方法。",
+              "en": "Format choice can lower barriers without implying only one method per person."
+            },
+            {
+              "zh": "可預期的輪次讓人有準備空間，但不強迫即場披露。",
+              "en": "Predictable turns offer preparation without forced immediate disclosure."
+            },
+            {
+              "zh": "角色輪換可探索更多能力，不把一次表現變成永久分工。",
+              "en": "Rotation explores abilities rather than making one performance a permanent assignment."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把故事線索與較謹慎的理解配對。",
+            "en": "Match each clue with a careful interpretation."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "討論時很少插話",
+                "en": "Rarely interrupts discussions"
+              },
+              "right": {
+                "zh": "未必代表沒有想法",
+                "en": "Does not necessarily mean no ideas"
+              }
+            },
+            {
+              "left": {
+                "zh": "草圖令規則更清楚",
+                "en": "A sketch clarifies the rules"
+              },
+              "right": {
+                "zh": "這次方法提供了表達機會",
+                "en": "This format provided an opportunity"
+              }
+            },
+            {
+              "left": {
+                "zh": "願意下次補充一句",
+                "en": "Willing to add one sentence next time"
+              },
+              "right": {
+                "zh": "可逐步試其他表達方式",
+                "en": "Other formats can be tried gradually"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "不要用一次故事測定學生類型。可用具體作品和多次觀察了解需要。",
+            "en": "Do not determine a student type from one story. Concrete work and repeated observations can inform support."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "探索能力時，我想多試哪種改變？",
+          "en": "What change would I try when exploring abilities?"
+        },
+        "options": [
+          {
+            "zh": "準備方式",
+            "en": "Preparation format"
+          },
+          {
+            "zh": "分享次序",
+            "en": "Sharing sequence"
+          },
+          {
+            "zh": "合作角色",
+            "en": "Team role"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "把同一虛構棋盤規則用一句話和小圖各表達一次。",
+          "en": "Express one fictional board-game rule as a sentence and a sketch."
+        },
+        {
+          "zh": "比較各自傳達了甚麼，不評誰天生適合哪種方法。",
+          "en": "Compare what each conveys without assigning innate learning types."
+        },
+        {
+          "zh": "選一個下次可調整的參與條件。",
+          "en": "Choose one participation condition to adjust next time."
+        }
+      ],
+      "home": {
+        "zh": "我們可以怎樣改變分享方式，讓不同人的想法有機會出現？",
+        "en": "How can changing the sharing format give different people’s ideas room?"
+      }
+    },
+    {
+      "day": 95,
+      "unit": 3,
+      "title": {
+        "zh": "收到稱讚，可以先讓它停一停",
+        "en": "Let appreciation land for a moment"
+      },
+      "story": {
+        "zh": "老師說芊芊把活動說明寫得很清楚，她立即回答「不是，我很差的」，因為接受稱讚讓她有點不自在。Sunny沒有要求她突然變得自信，而是請她聽清老師指的是哪個行動：把複雜規則分成三步。芊芊可以只說謝謝，或問哪部分最有幫助，也可承認同伴提供過建議。她不必把一句稱讚升級成「我所有事情都做得好」，更不需要為了謙虛否定真實投入。接受具體欣賞，是收下一項資訊，不是簽下一張永遠表現出色的合約。",
+        "en": "A teacher says Chin Chin’s activity instructions are clear. She immediately replies that she is bad at it because receiving praise feels uncomfortable. Sunny does not demand sudden confidence, but invites her to notice the specific action praised: dividing complicated rules into three steps. Chin Chin may simply say thanks, ask which part helped, or acknowledge a teammate’s suggestions. She need not turn one comment into a claim that she is good at everything, nor deny genuine effort to seem modest. Receiving specific appreciation means taking in a piece of information, not signing a contract to perform perfectly forever."
+      },
+      "concept": {
+        "zh": "具體稱讚可成為認識行動的線索。可以接受、查問或慢慢消化，不用貶低自己，也不必承諾下次一定成功。",
+        "en": "Specific appreciation can reveal helpful actions. It may be accepted, clarified or considered slowly without self-deprecation or a promise of future success."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪一句是芊芊可以選的回應？",
+            "en": "Which reply could Chin Chin choose?"
+          },
+          "options": [
+            {
+              "zh": "謝謝，我試了把規則拆成三步",
+              "en": "Thank you; I tried dividing the rules into three steps"
+            },
+            {
+              "zh": "哪一段對你最有幫助？",
+              "en": "Which part helped most?"
+            },
+            {
+              "zh": "謝謝，同伴的提醒也幫了我",
+              "en": "Thank you; my teammate’s suggestions helped too"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "描述實際行動，不用把自己定義成永遠擅長的人。",
+              "en": "Describe the action without defining a permanently excellent person."
+            },
+            {
+              "zh": "問具體例子可令稱讚變成可理解的資訊。",
+              "en": "A concrete example makes appreciation informative."
+            },
+            {
+              "zh": "分享功勞不需要抹去自己的投入。",
+              "en": "Sharing credit need not erase your contribution."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把籠統稱讚變成行動線索。",
+            "en": "Turn broad praise into action clues."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "說明很清楚",
+                "en": "The explanation is clear"
+              },
+              "right": {
+                "zh": "把步驟分開並加例子",
+                "en": "Separated steps and added an example"
+              }
+            },
+            {
+              "left": {
+                "zh": "交接很順利",
+                "en": "The handover went smoothly"
+              },
+              "right": {
+                "zh": "列出位置和未完成部分",
+                "en": "Listed locations and unfinished parts"
+              }
+            },
+            {
+              "left": {
+                "zh": "討論有幫助",
+                "en": "The discussion helped"
+              },
+              "right": {
+                "zh": "先聽完再確認共同問題",
+                "en": "Listened before confirming the shared question"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "這些只是可追問的例子，不可憑稱讚猜出未看見的行動；真實情況要向對方確認。",
+            "en": "These are examples to ask about, not unseen actions to invent from praise; check the real situation with the speaker."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "收到稱讚時，我想先試甚麼？",
+          "en": "What would I try first when receiving appreciation?"
+        },
+        "options": [
+          {
+            "zh": "聽清具體行動",
+            "en": "Hear the specific action"
+          },
+          {
+            "zh": "用一句謝謝回應",
+            "en": "Respond with a simple thanks"
+          },
+          {
+            "zh": "容許自己慢慢消化",
+            "en": "Allow time to take it in"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構稱讚加一個已知的行動例子。",
+          "en": "Add a known action example to fictional praise."
+        },
+        {
+          "zh": "寫一句既不自貶也不誇大的回應。",
+          "en": "Write a response without self-deprecation or exaggeration."
+        },
+        {
+          "zh": "保留「下次仍可以需要幫忙」這句提醒。",
+          "en": "Keep the reminder that help may still be needed next time."
+        }
+      ],
+      "home": {
+        "zh": "我們的稱讚能否具體而不附帶「你以後一定要更好」的壓力？",
+        "en": "Can our appreciation stay specific without adding pressure to always do better?"
+      }
+    },
+    {
+      "day": 96,
+      "unit": 3,
+      "title": {
+        "zh": "發現錯誤，也是一種貢獻",
+        "en": "Spotting an error is a contribution too"
+      },
+      "story": {
+        "zh": "科學小組把測量結果抄到海報後，文軒發現自己把一個數字寫錯了。他擔心說出來會令大家不再信任他，便想悄悄改掉而不解釋。Sunny問他：有沒有人已經用這個數字計算下一步？文軒於是告訴組員是哪一格、原本記錄在哪裡，並一起查看受影響的部分。承認錯誤不等於自己所有工作都不可靠，組員也不需要用嘲笑作懲罰。他們可加一個互相核對的小步，讓準確不只靠某個人永遠不出錯。",
+        "en": "After the science team copies measurements onto a poster, Man Hin notices he wrote one number incorrectly. He worries that admitting it will destroy trust and considers silently changing it. Sunny asks whether anyone has already used the number for another calculation. Man Hin tells the group which entry changed and where the original record is, then checks affected work together. Admitting one mistake does not mean every contribution is unreliable, and teammates need not punish it through ridicule. A small cross-check can make accuracy depend less on one person never making an error."
+      },
+      "concept": {
+        "zh": "負責任包括指出錯誤、確認影響和一起修正，不是保證永遠完美。可把誠實核對視為可練習的行動。",
+        "en": "Responsibility includes identifying errors, checking their effects and repairing them together, not guaranteeing perfection. Honest checking is a practisable action."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "文軒應先讓組員知道哪種資訊？",
+            "en": "What information could Man Hin first give the team?"
+          },
+          "options": [
+            {
+              "zh": "哪一格有誤及正確來源",
+              "en": "Which entry is wrong and its correct source"
+            },
+            {
+              "zh": "哪些後續部分可能用過那個數字",
+              "en": "Which later steps may have used the number"
+            },
+            {
+              "zh": "自己願意一起核對受影響內容",
+              "en": "That he is willing to check affected work together"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "具體位置和來源有助修正，比籠統自責更可用。",
+              "en": "A specific location and source support repair better than broad self-blame."
+            },
+            {
+              "zh": "看影響範圍，避免只改表面卻留下後續錯誤。",
+              "en": "Check the scope so later errors are not left behind."
+            },
+            {
+              "zh": "願意修補不代表要獨自承擔全部工作或羞辱。",
+              "en": "Willingness to repair does not require carrying all work or accepting humiliation."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "question": {
+            "zh": "把一個抄寫錯誤變成核對流程。",
+            "en": "Turn a copying error into a checking process."
+          },
+          "items": [
+            {
+              "zh": "核實原始記錄並指出錯誤",
+              "en": "Check the original record and identify the error"
+            },
+            {
+              "zh": "告知可能受影響的組員與部分",
+              "en": "Tell teammates which parts may be affected"
+            },
+            {
+              "zh": "一起修正並加入適當核對",
+              "en": "Repair together and add an appropriate check"
+            }
+          ],
+          "explanation": {
+            "zh": "使用虛構數字即可。涉及真實安全或重要數據時，應立即告知負責老師，不可只靠本遊戲處理。",
+            "en": "Use fictional numbers. Real safety or important-data issues need prompt notice to the responsible teacher, not this game alone."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "看待自己的錯誤時，我想多練習甚麼？",
+          "en": "What would I practise when viewing my mistakes?"
+        },
+        "options": [
+          {
+            "zh": "具體說明而非整體否定自己",
+            "en": "Be specific rather than dismiss myself entirely"
+          },
+          {
+            "zh": "看受影響的部分",
+            "en": "Check affected parts"
+          },
+          {
+            "zh": "找共同核對的方法",
+            "en": "Find a shared checking method"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一張虛構資料表，故意標一格待核對。",
+          "en": "Draw a fictional table and mark one entry for checking."
+        },
+        {
+          "zh": "寫一句能清楚提醒同伴的說法。",
+          "en": "Write a clear message to a teammate."
+        },
+        {
+          "zh": "加入一個核對步驟，而不是寫「以後不能錯」。",
+          "en": "Add a check rather than “never make mistakes again”."
+        }
+      ],
+      "home": {
+        "zh": "當家人願意說出小錯誤，我們怎樣回應才有助下一次誠實求助？",
+        "en": "How can responses to small admitted mistakes support honest help-seeking next time?"
+      }
+    },
+    {
+      "day": 97,
+      "unit": 3,
+      "title": {
+        "zh": "信心很大，還要看證據",
+        "en": "Confidence still needs evidence"
+      },
+      "story": {
+        "zh": "遊戲設計小組討論一條規則，家朗說得很肯定，大家便以為他已測試過。其實他只是記得另一個遊戲用過相似方法。悅彤聲音較小，卻帶來三次試玩中記下的卡住位置。Mochi不比較誰的聲量更有說服力，而是請每人分開「知道」「猜測」「試過」。家朗可以保留自己的想法，同時承認尚未試用；悅彤的記錄也只是這幾次的資料，不代表永遠正確。小組於是選一個可重做的小測試，用結果修訂，而不是把自信當成證明。",
+        "en": "The game-design group debates a rule. Ka Long sounds certain, so others assume he has tested it. He actually remembers a similar rule from another game. Yuet Tung speaks more quietly but brings notes from three trials about where players got stuck. Mochi does not compare volume or persuasiveness; each person separates what is known, guessed and tried. Ka Long can retain the idea while admitting it is untested. Yuet Tung’s notes cover only those trials and are not proof of universal correctness. The team chooses a repeatable small test and revises through evidence rather than confidence alone."
+      },
+      "concept": {
+        "zh": "說話有信心和證據充足是兩回事。承認不確定可以增加清晰度，不會抹去想法的價值。",
+        "en": "Confidence in speaking and strength of evidence are different. Admitting uncertainty can improve clarity without erasing an idea’s value."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "家朗可以怎樣重新介紹自己的想法？",
+            "en": "How could Ka Long reintroduce the idea?"
+          },
+          "options": [
+            {
+              "zh": "我在別的遊戲見過，但這裡還未試",
+              "en": "I saw it in another game, but have not tested it here"
+            },
+            {
+              "zh": "這是我的猜想，可以先做小測試",
+              "en": "This is a hypothesis we could test on a small scale"
+            },
+            {
+              "zh": "我想聽試玩記錄，看看要改甚麼",
+              "en": "I would like to hear the trial notes and consider changes"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "說清資訊來自哪裡，讓別人了解適用範圍。",
+              "en": "Naming the source helps others judge relevance."
+            },
+            {
+              "zh": "把猜想變成可測問題，比假裝確定更可行。",
+              "en": "Turning a guess into a testable question is more useful than pretending certainty."
+            },
+            {
+              "zh": "願意更新不等於沒有主見，而是讓主張回應資訊。",
+              "en": "Updating a view lets it respond to information rather than imply having no view."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "替三句話貼上資訊標籤。",
+            "en": "Label the information in three statements."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "另一個遊戲曾用過這規則",
+                "en": "Another game used this rule"
+              },
+              "right": {
+                "zh": "過往例子，不等於此處已驗證",
+                "en": "Past example, not validation here"
+              }
+            },
+            {
+              "left": {
+                "zh": "我猜新玩家會較容易明白",
+                "en": "I think beginners will understand more easily"
+              },
+              "right": {
+                "zh": "可查證的預測",
+                "en": "A prediction to check"
+              }
+            },
+            {
+              "left": {
+                "zh": "三次試玩中有兩次卡在同一格",
+                "en": "Two of three trials got stuck at the same square"
+              },
+              "right": {
+                "zh": "有限範圍的觀察",
+                "en": "An observation with limited scope"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "這些標籤用來整理資訊，不是把人分成可靠或不可靠的固定類型。",
+            "en": "These labels organise information, not classify people as permanently reliable or unreliable."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "介紹想法時，我想更清楚說甚麼？",
+          "en": "What would I state more clearly when offering an idea?"
+        },
+        "options": [
+          {
+            "zh": "哪些是知道的",
+            "en": "What is known"
+          },
+          {
+            "zh": "哪些仍是猜想",
+            "en": "What remains a guess"
+          },
+          {
+            "zh": "怎樣查證或修訂",
+            "en": "How it could be checked or revised"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構規則各寫一句知道、猜想和可測問題。",
+          "en": "Write one known point, guess and testable question about a fictional rule."
+        },
+        {
+          "zh": "用不同符號標示，不按聲量或人氣排序。",
+          "en": "Mark them with different symbols without ranking volume or popularity."
+        },
+        {
+          "zh": "加一句願意隨資訊更新的說法。",
+          "en": "Add a sentence leaving room to update with evidence."
+        }
+      ],
+      "home": {
+        "zh": "我們如何欣賞清楚說「還未驗證」，而不只獎勵聽起來很肯定？",
+        "en": "How can we appreciate clearly saying “not tested yet” rather than only rewarding certainty?"
+      }
+    },
+    {
+      "day": 98,
+      "unit": 3,
+      "title": {
+        "zh": "不同長處，一起完成一件事",
+        "en": "Different strengths make one shared thing"
+      },
+      "story": {
+        "zh": "小組想做一份給新同學的校園尋路卡。芊芊擅長留意轉角，柏言喜歡把文字縮短，家朗願意請人試讀。三人本來各自想做完整版本，後來發現可以把觀察、簡化和測試連起來。Mochi畫了一條接力線，讓每項貢獻看見前後需要。這不代表他們永遠只能做這個角色：每人可先示範自己的方法，再讓同伴試一次。最後的作品不能只看誰的名字最大，也不能把較安靜的工作忘記；合作是讓不同方法互相補充，而不是替每人貼永久標籤。",
+        "en": "The team creates a campus direction card for new students. Chin Chin notices corners, Pak Yin enjoys shortening text and Ka Long is willing to arrange a test-read. Each first wants to produce a whole version, then they see that observation, simplification and testing can connect. Mochi draws a relay line showing what each contribution needs before and after it. This does not assign permanent roles: each student may demonstrate a method and let a teammate try it. Credit should not depend on the largest name or overlook quiet work. Cooperation lets methods complement one another without permanent labels."
+      },
+      "concept": {
+        "zh": "長處可以互補也可以互相學習。分工要看當前任務和意願，並為輪換、支援和新嘗試留空間。",
+        "en": "Strengths can complement and be learned from. Roles should follow the current task and willingness while allowing rotation, support and new attempts."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "小組可以怎樣既用上長處，也避免固定角色？",
+            "en": "How could the group use strengths without fixing roles?"
+          },
+          "options": [
+            {
+              "zh": "先示範方法，再讓同伴試一小部分",
+              "en": "Demonstrate a method, then let a teammate try a small part"
+            },
+            {
+              "zh": "每次確認意願和需要的支援",
+              "en": "Check willingness and support needs each time"
+            },
+            {
+              "zh": "把任務分成可交接的小步",
+              "en": "Divide the task into transferable small steps"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "分享方法比說「只有你會」更能讓能力流動。",
+              "en": "Sharing a method spreads capability better than “only you can do it”."
+            },
+            {
+              "zh": "擅長不代表總想做或永遠有空。",
+              "en": "Being skilled does not mean always willing or available."
+            },
+            {
+              "zh": "小步清楚，輪換時較不會失去必要資訊。",
+              "en": "Clear small steps preserve information during rotation."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "連接尋路卡的三項貢獻。",
+            "en": "Connect three contributions to the direction card."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "記下容易錯過的轉角",
+                "en": "Note an easily missed corner"
+              },
+              "right": {
+                "zh": "提供實際路線線索",
+                "en": "Provide a practical route clue"
+              }
+            },
+            {
+              "left": {
+                "zh": "把長句改成清楚短句",
+                "en": "Turn long instructions into clear short sentences"
+              },
+              "right": {
+                "zh": "減少閱讀負擔",
+                "en": "Reduce reading burden"
+              }
+            },
+            {
+              "left": {
+                "zh": "讓不了解路線的人試讀",
+                "en": "Ask an unfamiliar reader to test the card"
+              },
+              "right": {
+                "zh": "找出仍不清楚的地方",
+                "en": "Find remaining unclear points"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "測試只用虛構地圖，毋須離校、分享位置或讓學生獨自探索不熟悉地方。",
+            "en": "Use a fictional map; no leaving school, location sharing or solo exploration of unfamiliar places is needed."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "合作時，我想怎樣讓能力互相流動？",
+          "en": "How could I help methods circulate in a team?"
+        },
+        "options": [
+          {
+            "zh": "說明自己的方法",
+            "en": "Explain my method"
+          },
+          {
+            "zh": "願意試一個新部分",
+            "en": "Try a new small part"
+          },
+          {
+            "zh": "欣賞不同環節",
+            "en": "Appreciate different stages"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一張有三個轉角的虛構地圖。",
+          "en": "Draw a fictional map with three turns."
+        },
+        {
+          "zh": "分成觀察、簡化和試讀三個小角色。",
+          "en": "Divide work into observation, simplification and test-reading."
+        },
+        {
+          "zh": "寫一個輪換方法，不替真人固定分工。",
+          "en": "Write a rotation plan without assigning real people permanently."
+        }
+      ],
+      "home": {
+        "zh": "家中有哪些方法可以示範給彼此，而不說某項工作永遠只屬於一個人？",
+        "en": "Which household methods could we teach one another rather than make one person permanently responsible?"
+      }
+    },
+    {
+      "day": 99,
+      "unit": 3,
+      "title": {
+        "zh": "把學過的方法帶到新任務",
+        "en": "Bring a practised method to a new task"
+      },
+      "story": {
+        "zh": "思穎以前為校園展覽做過清楚的材料清單。這次參加朗讀小組，她以為自己沒有相關經驗，因為材料和故事完全不同。Mochi請她找不是內容、而是方法的部分：列出需要、標示順序、確認遺漏。她可以用這些方法準備朗讀提示卡，仍然需要學習朗讀本身。可轉用的能力不是萬能通行證，也不代表兩項任務難度相同；它只是讓她有一個起點。她可說「我曾試過這種整理方法，看看這次要怎樣改」，而不是「我本來就全部會」。",
+        "en": "Sze Wing previously made a clear materials list for a school exhibition. In a reading group, she assumes that experience is irrelevant because objects and stories differ. Mochi asks her to look at the method rather than the content: listing needs, marking sequence and checking omissions. She can use these methods for reading cues while still learning reading itself. A transferable method is not a universal pass and does not make two tasks equally difficult; it offers a starting point. She can say she has tried this organising method and will see how it needs adapting rather than claim she already knows everything."
+      },
+      "concept": {
+        "zh": "可轉用的是某些方法，不是自動擁有新任務的全部能力。看見共同步驟，也承認仍需學習的部分。",
+        "en": "Some methods transfer, not every ability required by a new task. Notice shared steps while acknowledging what still needs learning."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "思穎可以怎樣描述自己的起點？",
+            "en": "How could Sze Wing describe her starting point?"
+          },
+          "options": [
+            {
+              "zh": "我會列出需要，朗讀技巧仍要練習",
+              "en": "I can list needs, while reading skills still need practice"
+            },
+            {
+              "zh": "整理順序的方法也許可用，先小試",
+              "en": "Sequencing may help here; I can try it on a small scale"
+            },
+            {
+              "zh": "想請同伴指出這個任務有甚麼不同",
+              "en": "I would like a teammate to explain what differs here"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "承認已有方法和新學習需要，可以同時成立。",
+              "en": "Existing methods and new learning needs can coexist."
+            },
+            {
+              "zh": "用也許和小試保留彈性，不假定必然有效。",
+              "en": "A tentative trial leaves room rather than assuming success."
+            },
+            {
+              "zh": "查問差異能避免把舊方法硬套進新情境。",
+              "en": "Asking about differences helps avoid forcing an old method into a new setting."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "為展覽經驗找一個可試的朗讀應用。",
+            "en": "Find possible reading uses for exhibition experience."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "列出所需材料",
+                "en": "List required materials"
+              },
+              "right": {
+                "zh": "列出朗讀要準備的文字與提示",
+                "en": "List the text and cues needed"
+              }
+            },
+            {
+              "left": {
+                "zh": "標示製作次序",
+                "en": "Mark a making sequence"
+              },
+              "right": {
+                "zh": "標出故事段落的先後",
+                "en": "Mark the order of story sections"
+              }
+            },
+            {
+              "left": {
+                "zh": "最後核對有否遺漏",
+                "en": "Check for omissions at the end"
+              },
+              "right": {
+                "zh": "核對是否漏掉介紹或結尾",
+                "en": "Check whether the introduction or ending is missing"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "配對只是方法例子，不是職業推薦或能力評級。不同情境仍需規則、支援和練習。",
+            "en": "These are examples of methods, not career recommendations or ability ratings. New contexts still need rules, support and practice."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "開始新任務時，我想帶走甚麼？",
+          "en": "What would I bring to a new task?"
+        },
+        "options": [
+          {
+            "zh": "一個曾用過的方法",
+            "en": "One method I have used"
+          },
+          {
+            "zh": "查問差異的好奇",
+            "en": "Curiosity about differences"
+          },
+          {
+            "zh": "承認還要學的空間",
+            "en": "Room to keep learning"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構人物畫舊任務和新任務。",
+          "en": "Draw an old and new task for a fictional person."
+        },
+        {
+          "zh": "用箭頭連一個可嘗試轉用的方法。",
+          "en": "Connect one method that could be tried across them."
+        },
+        {
+          "zh": "再寫一項仍須新學的內容。",
+          "en": "Write one part that still needs new learning."
+        }
+      ],
+      "home": {
+        "zh": "當孩子說自己沒有經驗，我們能否一起找方法上的起點，同時不誇大已會的事？",
+        "en": "When a child says they lack experience, can we find a starting method without exaggerating existing ability?"
+      }
+    },
+    {
+      "day": 100,
+      "unit": 3,
+      "title": {
+        "zh": "長處展覽：用行動說故事",
+        "en": "Strengths exhibition: tell stories through actions"
+      },
+      "story": {
+        "zh": "Mochi和Sunny準備一個沒有排名的小展覽。桌上有一張清楚的交接紙、一份改過錯誤的數據表和一段讓其他人也能發言的討論記錄。家朗想貼上「天才」「永遠可靠」「天生領袖」三個標籤，悅彤卻建議寫出真正看見的行動：整理資訊、誠實核對、留出空間。這樣既能欣賞，也不把人物鎖進永遠不能犯錯的角色。每件作品背後可能有同伴、時間和工具的支持，展覽也把這些放在旁邊。第一百天位於第三階段中途，並不是對學生能力作總結。",
+        "en": "Mochi and Sunny prepare an exhibition without rankings. It contains a clear handover note, a corrected data table and a discussion record showing room for others to speak. Ka Long proposes labels such as genius, always reliable and born leader. Yuet Tung suggests observable actions instead: organising information, checking honestly and making room. This appreciates contributions without trapping a person in a role that permits no mistakes. Teammates, time and tools may have supported each piece, so the exhibition includes those too. Day one hundred is midway through stage three, not a final judgement of a student’s ability."
+      },
+      "concept": {
+        "zh": "具體行動和支持條件比永久標籤更能說明長處。欣賞可以帶着證據，也留有繼續學習的空間。",
+        "en": "Actions and supporting conditions explain strengths better than permanent labels. Evidence-based appreciation can leave room for further learning."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "替展品配上可觀察的說明。",
+            "en": "Match each exhibit with an observable description."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "交接紙列清位置和未完成部分",
+                "en": "A handover note lists locations and unfinished work"
+              },
+              "right": {
+                "zh": "讓下一個人較容易接手",
+                "en": "Made handover easier"
+              }
+            },
+            {
+              "left": {
+                "zh": "發現數字錯誤後核對來源",
+                "en": "Checked the source after spotting a number error"
+              },
+              "right": {
+                "zh": "以誠實和核對修正資訊",
+                "en": "Repaired information through honest checking"
+              }
+            },
+            {
+              "left": {
+                "zh": "邀請未說話者選擇是否補充",
+                "en": "Invited quieter members to add something if they wished"
+              },
+              "right": {
+                "zh": "留出有選擇的參與空間",
+                "en": "Made optional participation space"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "例子不能證明一個人永遠如此，也不應由此替真人指派固定角色或職業。",
+            "en": "Examples do not prove permanent traits or justify fixed roles or careers for real people."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "家朗可以怎樣改寫展覽標籤？",
+            "en": "How could Ka Long rewrite an exhibition label?"
+          },
+          "options": [
+            {
+              "zh": "這次清楚列出交接資訊，幫大家少猜一步",
+              "en": "This clear handover note reduced guessing"
+            },
+            {
+              "zh": "在同伴提醒和核對表支持下完成修正",
+              "en": "The correction used a teammate’s reminder and checklist"
+            },
+            {
+              "zh": "這個方法有用，下次仍可調整或求助",
+              "en": "The method helped and may still be adapted or supported next time"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "具體指出幫助，比天生可靠更清楚。",
+              "en": "A specific benefit is clearer than an innate reliability label."
+            },
+            {
+              "zh": "承認支持不會扣走努力，能呈現更完整過程。",
+              "en": "Acknowledging support does not erase effort; it completes the picture."
+            },
+            {
+              "zh": "留出未來學習空間，避免稱讚變成壓力。",
+              "en": "Room for future learning keeps appreciation from becoming pressure."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "欣賞自己或別人時，我最想保留哪項？",
+          "en": "What would I retain when appreciating myself or someone else?"
+        },
+        "options": [
+          {
+            "zh": "行動證據",
+            "en": "Action evidence"
+          },
+          {
+            "zh": "支持條件",
+            "en": "Supporting conditions"
+          },
+          {
+            "zh": "可改變的空間",
+            "en": "Room to change"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一件虛構展品並寫一項具體行動。",
+          "en": "Draw a fictional exhibit and name one action."
+        },
+        {
+          "zh": "旁邊加一項工具、同伴或安排支持。",
+          "en": "Add a tool, teammate or arrangement that supported it."
+        },
+        {
+          "zh": "寫一個沒有永久標籤的欣賞句。",
+          "en": "Write appreciation without a permanent label."
+        }
+      ],
+      "home": {
+        "zh": "我們可以怎樣稱讚，既看見努力，也不要求對方以後永遠一樣出色？",
+        "en": "How can appreciation recognise effort without requiring permanent excellence?"
+      }
+    },
+    {
+      "day": 101,
+      "unit": 3,
+      "title": {
+        "zh": "意思先被聽見，不只看說得多流利",
+        "en": "Hear the meaning, not only fluency"
+      },
+      "story": {
+        "zh": "小組用兩種語言準備展板，柏言用英文說明時找不到一個詞，便停下來。他以為停頓會令想法沒有價值，但悅彤看着他的草圖，很快明白那個連接方法。Mochi請大家先分清想法是否清楚、語言是否還要練習，兩者不需要混成一個能力分數。柏言可以用自己較熟悉的語言、指圖或先寫關鍵詞，再請人協助確認翻譯。也要確認同伴真的明白，而不是假裝懂。語言練習有價值，但口音、找詞速度或一次停頓不能代表整個人的智慧。",
+        "en": "The group prepares a bilingual display. Pak Yin pauses while searching for an English word and assumes the pause makes his idea less valuable. Yuet Tung understands the proposed connection by looking at his sketch. Mochi separates clarity of the idea from language still being practised rather than combining both into one ability score. Pak Yin may use a more familiar language, point to a drawing or write keywords before checking a translation with support. Teammates should confirm understanding rather than pretend. Language practice matters, but an accent, word-finding speed or one pause cannot represent someone’s whole intelligence."
+      },
+      "concept": {
+        "zh": "表達方式影響想法是否容易被看見，但不等於想法本身的價值。可提供多種方式，也繼續練習語言。",
+        "en": "Expression affects how easily an idea is understood, not its entire value. Offer multiple formats while continuing language practice."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "同伴可以怎樣支持柏言而不代替他全部說完？",
+            "en": "How could a teammate support Pak Yin without taking over?"
+          },
+          "options": [
+            {
+              "zh": "請他指草圖，自己再用一句話核對",
+              "en": "Ask him to point to the sketch, then check understanding"
+            },
+            {
+              "zh": "讓他先用熟悉的語言或關鍵詞",
+              "en": "Let him start with a familiar language or keywords"
+            },
+            {
+              "zh": "問他是否想要找詞或翻譯協助",
+              "en": "Ask whether he wants word-finding or translation help"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "核對理解能保持他的想法為中心，而不是猜一個意思。",
+              "en": "Checking keeps his idea central rather than substituting a guess."
+            },
+            {
+              "zh": "多一個入口不等於放棄學習第二語言。",
+              "en": "Another entry point does not abandon learning another language."
+            },
+            {
+              "zh": "先問是否需要，避免用幫忙搶走表達機會。",
+              "en": "Ask before helping so support does not remove his chance to speak."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "替展板討論分清三項觀察。",
+            "en": "Separate three observations in the display discussion."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "一個英文詞暫時想不到",
+                "en": "Cannot recall an English word yet"
+              },
+              "right": {
+                "zh": "這一刻的語言需要",
+                "en": "A present language need"
+              }
+            },
+            {
+              "left": {
+                "zh": "草圖清楚展示連接方式",
+                "en": "The sketch clearly shows the connection"
+              },
+              "right": {
+                "zh": "可見的想法線索",
+                "en": "Visible evidence of the idea"
+              }
+            },
+            {
+              "left": {
+                "zh": "用自己的話核對理解",
+                "en": "Check understanding in your own words"
+              },
+              "right": {
+                "zh": "合作溝通方法",
+                "en": "A collaborative communication method"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "不按語言、口音或國籍把學生分類，也不要求公開真實語言背景。",
+            "en": "Do not classify students by language, accent or nationality; no disclosure of real language background is required."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "遇到表達卡住時，我想保留哪種選擇？",
+          "en": "What option would I keep when expression gets stuck?"
+        },
+        "options": [
+          {
+            "zh": "先用圖或關鍵詞",
+            "en": "Start with a sketch or keywords"
+          },
+          {
+            "zh": "請人核對是否明白",
+            "en": "Ask someone to check understanding"
+          },
+          {
+            "zh": "自己選擇需要的支持",
+            "en": "Choose the support wanted"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "用一個虛構連接裝置畫圖，寫三個關鍵詞。",
+          "en": "Sketch a fictional connection and add three keywords."
+        },
+        {
+          "zh": "嘗試用另一種方式說明，不比較誰更聰明。",
+          "en": "Try another explanation format without comparing intelligence."
+        },
+        {
+          "zh": "寫一句詢問是否需要協助的話。",
+          "en": "Write a question offering help without assuming it is wanted."
+        }
+      ],
+      "home": {
+        "zh": "我們如何耐心聽完找詞中的想法，而不只稱讚說得最快的人？",
+        "en": "How can we hear an idea through word-finding pauses rather than only praise the fastest speaker?"
+      }
+    },
+    {
+      "day": 102,
+      "unit": 3,
+      "title": {
+        "zh": "責任感有界線，不是永遠接下來",
+        "en": "Responsibility has limits, not endless extra tasks"
+      },
+      "story": {
+        "zh": "悅彤常被稱讚很可靠，於是每次組員忘記資料，她都默默補做。後來她連自己的部分也趕不及，卻怕拒絕會失去這個好評。Sunny把「可靠」改寫成幾個行動：交代能做的範圍、及早說明做不到、按約完成可行部分、需要時求助。可靠不必等於承擔所有人的工作。悅彤可以向老師或組員說明目前負荷，重新分配；也可以欣賞自己曾提供的幫助，而不讓稱讚變成不能休息的合約。",
+        "en": "Yuet Tung is often praised as reliable, so she quietly covers work whenever teammates forget materials. Eventually she cannot finish her own part but fears losing the praise if she declines. Sunny rewrites reliability as actions: state a feasible scope, explain difficulties early, complete agreed workable tasks and seek support. Reliability need not mean carrying everyone’s workload. Yuet Tung can explain the current load to teammates or a teacher and renegotiate. She may appreciate her earlier help without allowing praise to become a contract that forbids rest."
+      },
+      "concept": {
+        "zh": "長處需要可持續的條件。負責任也包括說清限制和及早協調，不是靠犧牲所有需要維持標籤。",
+        "en": "Strengths need sustainable conditions. Responsibility includes clear limits and early coordination rather than sacrificing every need to maintain a label."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "悅彤可以怎樣保留責任感，也說清限制？",
+            "en": "How could Yuet Tung act responsibly while stating limits?"
+          },
+          "options": [
+            {
+              "zh": "我今天只能完成原本那部分，新增工作要重新分配",
+              "en": "I can finish my agreed part today; extra work needs redistribution"
+            },
+            {
+              "zh": "這樣的工作量會令我趕不及，想先和老師商量",
+              "en": "This load will make me late; I would like to discuss it with the teacher"
+            },
+            {
+              "zh": "我可以示範方法，但不能代做整份",
+              "en": "I can demonstrate a method but cannot complete the whole piece"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "清楚範圍有助團隊規劃，不是突然放棄全部工作。",
+              "en": "A clear scope supports planning rather than abandoning all work."
+            },
+            {
+              "zh": "及早說明風險，比勉強答應後獨自承受更負責。",
+              "en": "Early warning supports responsibility more than silently carrying an impossible promise."
+            },
+            {
+              "zh": "分享方法是支持，不需用全部代做證明友善。",
+              "en": "Sharing a method supports others without doing everything to prove kindness."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把永久標籤改成可行行動。",
+            "en": "Replace permanent labels with feasible actions."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "你永遠不會令我們失望",
+                "en": "You never let us down"
+              },
+              "right": {
+                "zh": "你這次及早交代進度",
+                "en": "You explained progress early this time"
+              }
+            },
+            {
+              "left": {
+                "zh": "只有你能把所有事做好",
+                "en": "Only you can do everything properly"
+              },
+              "right": {
+                "zh": "你的方法可以示範給其他人",
+                "en": "Your method can be demonstrated to others"
+              }
+            },
+            {
+              "left": {
+                "zh": "你應該每次都幫忙",
+                "en": "You should help every time"
+              },
+              "right": {
+                "zh": "先問你有沒有時間和意願",
+                "en": "Ask about time and willingness first"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "行動描述能欣賞而不加上無限責任。也不要要求學生獨自處理不公平分工。",
+            "en": "Action descriptions appreciate without unlimited duties. Students need not resolve unfair allocation alone."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "被稱讚時，我想保留哪條界線？",
+          "en": "Which boundary would I keep when praised?"
+        },
+        "options": [
+          {
+            "zh": "幫忙需要時間和意願",
+            "en": "Helping needs time and willingness"
+          },
+          {
+            "zh": "可以說做不到的部分",
+            "en": "Limits can be stated"
+          },
+          {
+            "zh": "方法可分享，角色可輪換",
+            "en": "Methods can be shared and roles rotated"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構人物寫一項已答應和一項未答應的工作。",
+          "en": "Write an agreed and an unagreed task for a fictional person."
+        },
+        {
+          "zh": "草擬一句清楚而不自責的限制說法。",
+          "en": "Draft a clear limit without self-blame."
+        },
+        {
+          "zh": "寫一個可找老師協調的問題。",
+          "en": "Write a question for teacher-supported coordination."
+        }
+      ],
+      "home": {
+        "zh": "我們稱讚孩子負責任時，能否同時讓他知道可以休息、拒絕和求助？",
+        "en": "Can praise for responsibility also affirm rest, refusal and help-seeking?"
+      }
+    },
+    {
+      "day": 103,
+      "unit": 3,
+      "title": {
+        "zh": "好問題讓觀察更清楚",
+        "en": "A useful question makes an observation clearer"
+      },
+      "story": {
+        "zh": "自然觀察小組看見花盆旁有幾隻小蟲。樂瑤問牠們是不是每天下午都在，同學笑說她連名稱也不知道。糯米發現，問名稱和問出現時間是兩個不同方向，不必先知道所有答案才可以提出可查的問題。老師建議從安全距離觀察，不觸碰小蟲，也不把牠們帶走。樂瑤把「牠們很奇怪」改成「在不同時段能看到多少隻？」她也記下天氣和觀察位置可能不同。好奇不等於可以侵犯生命或別人的私隱；提出尊重界線的問題，本身也是一種學習貢獻。",
+        "en": "The nature group sees small insects near a flowerpot. Lok Yiu asks whether they appear every afternoon. Someone jokes that she does not even know their name. Mochi notices that asking for a name and asking about timing are different useful directions; a learner need not know everything before forming a checkable question. The teacher suggests observing from a safe distance, without touching or taking insects away. Lok Yiu changes “They are strange” into “How many can we see at different times?” She also notes that weather and viewing position might differ. Curiosity contributes to learning when it respects living things, privacy and the limits of an observation."
+      },
+      "concept": {
+        "zh": "好奇可以化成具體、可查和有界線的問題；不知道答案不等於沒有貢獻。",
+        "en": "Curiosity can become a specific, checkable question with boundaries. Not knowing the answer does not erase a contribution."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪個問題最直接延續樂瑤的觀察？",
+            "en": "Which question most directly extends Lok Yiu’s observation?"
+          },
+          "options": [
+            {
+              "zh": "在相同位置，不同時段可看到多少隻？",
+              "en": "From the same position, how many are visible at different times?"
+            },
+            {
+              "zh": "可以查哪本合適資料了解名稱？",
+              "en": "Which suitable source could help identify them?"
+            },
+            {
+              "zh": "誰完全不懂昆蟲，所以不應加入？",
+              "en": "Who knows nothing about insects and should be excluded?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "時間和數量較具體，仍要記錄觀察限制。",
+              "en": "Time and count are specific, while observation limits still need noting."
+            },
+            {
+              "zh": "這是另一個有效方向，可請老師協助選資料。",
+              "en": "This is another useful direction; a teacher can help select a source."
+            },
+            {
+              "zh": "把人排除不會增加觀察資料；問題可以聚焦事物而非羞辱人。",
+              "en": "Excluding someone adds no observation data; focus on the subject rather than humiliating a learner."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把提問方式與作用配對。",
+            "en": "Match a question move with its purpose."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "把「奇怪」換成可描述現象",
+                "en": "Replace “strange” with an observable description"
+              },
+              "right": {
+                "zh": "令問題更具體",
+                "en": "Make the question specific"
+              }
+            },
+            {
+              "left": {
+                "zh": "說明還不知道哪些條件",
+                "en": "Name conditions that remain unknown"
+              },
+              "right": {
+                "zh": "保留限制",
+                "en": "Keep the limits visible"
+              }
+            },
+            {
+              "left": {
+                "zh": "不翻看他人私人筆記來找答案",
+                "en": "Do not inspect someone’s private notes for answers"
+              },
+              "right": {
+                "zh": "尊重界線",
+                "en": "Respect boundaries"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "好問題不需要揭露真人資料，也不需要冒險實驗。",
+            "en": "A useful question needs neither personal disclosures nor risky experiments."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想練習哪種提問貢獻？",
+          "en": "Which questioning contribution would I practise?"
+        },
+        "options": [
+          {
+            "zh": "描述具體現象",
+            "en": "Describe something observable"
+          },
+          {
+            "zh": "說出尚未知道",
+            "en": "Name an unknown"
+          },
+          {
+            "zh": "先檢查界線",
+            "en": "Check boundaries first"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "選一張虛構花盆圖，寫一個觀察問題。",
+          "en": "Choose an imaginary flowerpot picture and write an observation question."
+        },
+        {
+          "zh": "圈出能觀察的詞，刪去對人的標籤。",
+          "en": "Circle observable words and remove labels about people."
+        },
+        {
+          "zh": "加一句「這次資料不能告訴我們……」。",
+          "en": "Add “These observations cannot tell us…”"
+        }
+      ],
+      "home": {
+        "zh": "我們可否欣賞孩子提出的問題，而不只稱讚答得快？",
+        "en": "Could we appreciate the child’s question, not only a quick answer?"
+      }
+    },
+    {
+      "day": 104,
+      "unit": 3,
+      "title": {
+        "zh": "看見成果，也說清楚誰做了甚麼",
+        "en": "See the result and name the contributions"
+      },
+      "story": {
+        "zh": "海報獲老師欣賞，小組代表說「是我做的」。他確實排了版，但文字是欣怡寫的，資料由俊文核對，另外有人收拾了工作桌。欣怡不想搶功，卻也不想自己的工作消失。陽陽建議大家做一張貢獻地圖：寫具體工作、由誰負責，以及得到甚麼協助，不比誰最重要。代表發現自己原本想表達負責完成，說法卻漏了其他人，便補充介紹。小組也先問每人願不願意在展示上出名字。欣賞自己的努力和承認別人的貢獻可以同時做到。",
+        "en": "The teacher praises a poster, and the group spokesperson says, “I made it.” He arranged the layout, but Yan Yi wrote the text, Chun Man checked the information and another member cleared the workspace. Yan Yi does not want a contest for credit, but does not want her work erased either. Sunny suggests a contribution map: specific tasks, responsibility and support, without ranking anyone’s worth. The spokesperson realises he meant that he helped finish it, yet left others out. He adds their contributions to the introduction. The group also asks before displaying anyone’s name. Owning one’s effort and recognising others can happen together."
+      },
+      "concept": {
+        "zh": "貢獻可具體描述，不必爭奪唯一功勞；公開姓名或照片仍需同意。",
+        "en": "Contributions can be described specifically without competing for sole credit. Public names or photographs still require consent."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句補充較能說清楚合作？",
+            "en": "Which addition makes the collaboration clearer?"
+          },
+          "options": [
+            {
+              "zh": "我排版，文字和核對由組員完成，我們互相協助",
+              "en": "I arranged the layout; teammates wrote and checked, and we helped each other"
+            },
+            {
+              "zh": "全部人都一樣，所以不用提任何工作",
+              "en": "Everyone was identical, so no tasks need mentioning"
+            },
+            {
+              "zh": "先問大家希望怎樣被介紹，再描述工作",
+              "en": "Ask how people want to be introduced, then describe the tasks"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "能看見不同工作，也不把功勞變成個人排名。",
+              "en": "Different work becomes visible without ranking people."
+            },
+            {
+              "zh": "平等尊重不要求抹去不同的實際貢獻。",
+              "en": "Equal respect does not require erasing distinct contributions."
+            },
+            {
+              "zh": "讓別人選擇公開方式，承認貢獻仍可不寫名字。",
+              "en": "Let people choose public acknowledgement; contributions can be recognised without names."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把空泛稱讚變成可見行動。",
+            "en": "Connect broad praise with visible actions."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "資料可靠",
+                "en": "Reliable information"
+              },
+              "right": {
+                "zh": "核對引用和數字",
+                "en": "Checked references and numbers"
+              }
+            },
+            {
+              "left": {
+                "zh": "版面易讀",
+                "en": "Readable layout"
+              },
+              "right": {
+                "zh": "調整標題和間距",
+                "en": "Adjusted headings and spacing"
+              }
+            },
+            {
+              "left": {
+                "zh": "合作有交代",
+                "en": "Accountable teamwork"
+              },
+              "right": {
+                "zh": "說清楚各部分由誰協助",
+                "en": "Explained who helped with each part"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "以上是故事例子，不代表某人只能做這一種角色。",
+            "en": "These are story examples, not permanent roles assigned to people."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "欣賞合作成果時，我想多看見甚麼？",
+          "en": "What would I notice in a shared achievement?"
+        },
+        "options": [
+          {
+            "zh": "幕後核對",
+            "en": "Checking behind the scenes"
+          },
+          {
+            "zh": "具體製作",
+            "en": "Specific making tasks"
+          },
+          {
+            "zh": "互相支持和交接",
+            "en": "Support and handovers"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "為虛構海報畫三個不同工作格。",
+          "en": "Draw three task boxes for a fictional poster."
+        },
+        {
+          "zh": "每格寫一項行動，不排名。",
+          "en": "Write an action in each box without ranking."
+        },
+        {
+          "zh": "寫一句不公開真人資料的團隊介紹。",
+          "en": "Write a team introduction without real personal information."
+        }
+      ],
+      "home": {
+        "zh": "稱讚成果時，可否也問誰提供了協助，而不因此減低孩子的努力？",
+        "en": "When praising a result, could we ask who helped without diminishing the child’s effort?"
+      }
+    },
+    {
+      "day": 105,
+      "unit": 3,
+      "title": {
+        "zh": "做得快不是唯一值得欣賞的地方",
+        "en": "Speed is not the only contribution worth noticing"
+      },
+      "story": {
+        "zh": "小組設計活動指示，柏熙很快完成六張卡，芷晴只做好兩張。大家準備稱讚最快的一位，卻發現柏熙漏了開始位置，芷晴的箭嘴讓新同學容易跟着做。糯米沒有把兩人分成粗心和細心的固定類型，而是說出這次看到的行動：柏熙快速提供草稿，芷晴檢查了使用次序。小組可以把草稿和檢查結合，也讓兩人下次換角色練習。慢不一定較好，快也不一定較差；重要的是這個任務需要甚麼，以及哪些具體做法令作品更有用。",
+        "en": "Pak Hei quickly drafts six instruction cards while Tsz Ching finishes two. The group prepares to praise the fastest person, then notices that Pak Hei omitted the starting point and Tsz Ching’s arrows help a new learner follow the steps. Mochi does not label them permanently careless and careful. He describes what happened this time: Pak Hei generated drafts quickly, while Tsz Ching checked the user sequence. The group can combine drafting and checking, then let both students try different roles next time. Slow is not automatically better, and fast is not automatically worse. The task’s needs and useful actions matter more than a single comparison of speed."
+      },
+      "concept": {
+        "zh": "按任務需要欣賞具體做法，而不是只比較速度；角色和方法都可以練習改變。",
+        "en": "Appreciate specific actions against the task’s needs rather than speed alone. Roles and methods can change with practice."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把這次看見的行動和作用配對。",
+            "en": "Match this attempt’s actions with their contribution."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "很快畫出六個初稿",
+                "en": "Quickly sketched six drafts"
+              },
+              "right": {
+                "zh": "提供可討論的起點",
+                "en": "Provided starting points for discussion"
+              }
+            },
+            {
+              "left": {
+                "zh": "補上起點和箭嘴",
+                "en": "Added a starting point and arrows"
+              },
+              "right": {
+                "zh": "使步驟較易跟隨",
+                "en": "Made the steps easier to follow"
+              }
+            },
+            {
+              "left": {
+                "zh": "下次交換草稿和檢查工作",
+                "en": "Swap drafting and checking next time"
+              },
+              "right": {
+                "zh": "讓角色有練習空間",
+                "en": "Leave room to practise different roles"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "配對描述這次行動，不把人永久分成快手或慢手。",
+            "en": "These links describe this attempt, not permanent fast or slow types."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句回饋最有用？",
+            "en": "Which feedback is most useful?"
+          },
+          "options": [
+            {
+              "zh": "你的箭嘴讓我知道先做哪一步",
+              "en": "Your arrows helped me know the first step"
+            },
+            {
+              "zh": "六個草稿給了我們選擇；現在一起檢查遺漏",
+              "en": "Six drafts gave us options; now let us check what is missing"
+            },
+            {
+              "zh": "你永遠比另一個人好",
+              "en": "You are always better than the other person"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "說明具體行動和效果，對方能知道如何再用。",
+              "en": "Naming action and effect helps the person understand what to reuse."
+            },
+            {
+              "zh": "承認產出，也提供下一步，不把檢查當羞辱。",
+              "en": "Recognise the output and a next step without making checking humiliating."
+            },
+            {
+              "zh": "永久比較沒有說明方法，也可能破壞合作。",
+              "en": "A permanent ranking explains no method and may undermine cooperation."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "看作品時，我想多注意哪項？",
+          "en": "What would I notice in a piece of work?"
+        },
+        "options": [
+          {
+            "zh": "是否容易使用",
+            "en": "Whether it is usable"
+          },
+          {
+            "zh": "提供了哪些新選擇",
+            "en": "What new options it offers"
+          },
+          {
+            "zh": "怎樣檢查和修訂",
+            "en": "How it is checked and revised"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一張缺少起點的虛構指示卡。",
+          "en": "Draw a fictional instruction card missing its starting point."
+        },
+        {
+          "zh": "只改一處讓它較易用。",
+          "en": "Change one feature to make it easier to use."
+        },
+        {
+          "zh": "寫一句行動加效果的欣賞，不提誰比誰好。",
+          "en": "Write action-and-effect appreciation without ranking people."
+        }
+      ],
+      "home": {
+        "zh": "欣賞孩子完成工作時，可否問哪個做法有幫助，而不只問用了多久？",
+        "en": "When appreciating finished work, could we ask what helped rather than only how long it took?"
+      }
+    },
+    {
+      "day": 106,
+      "unit": 3,
+      "title": {
+        "zh": "接受協助，不等於欠下無限承諾",
+        "en": "Receiving help does not create an unlimited debt"
+      },
+      "story": {
+        "zh": "詠欣借同學的筆記補回缺課內容，對方後來請她代做整份小組工作，說「我上次幫過你」。詠欣很感激，也覺得這個要求太大。糯米把感謝和承諾分開：她可以謝謝借筆記的幫忙，也可以說今天只能一起核對一題，不能接手全部。如果同學不高興，她不需要用更多工作買回和氣，也可請老師協助澄清分工。協助應有尊重和選擇，不是取得別人時間的永久通行證。詠欣自己日後幫人時，也想記得不要把善意變成追討清單。",
+        "en": "Wing Yan borrows a classmate’s notes after missing a lesson. Later the classmate asks her to do the whole group assignment, saying, “I helped you last time.” Wing Yan feels grateful but the request is too large. Mochi separates appreciation from commitment. She can thank the classmate and offer to check one question together if she wishes, without taking over everything. If the classmate is upset, more work is not the price of restoring peace; a teacher can help clarify roles. Help should preserve respect and choice, not grant permanent access to another person’s time. Wing Yan also wants her own future help to avoid becoming a list of debts."
+      },
+      "concept": {
+        "zh": "感謝可以真誠，界線也可以清楚；受助不取消拒絕過大或不合適要求的權利。",
+        "en": "Gratitude can be sincere and boundaries clear. Receiving help does not remove the right to decline excessive or unsuitable requests."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "詠欣可以怎樣同時表達感謝和界線？",
+            "en": "How could Wing Yan express thanks and a boundary?"
+          },
+          "options": [
+            {
+              "zh": "謝謝你的筆記；我不能代做整份，可以按原分工處理",
+              "en": "Thank you for the notes; I cannot do the whole assignment, so let us follow the agreed roles"
+            },
+            {
+              "zh": "只要有人幫過我，我以後都不能拒絕",
+              "en": "Once helped, I can never refuse"
+            },
+            {
+              "zh": "我想先請老師和我們確認分工",
+              "en": "I would like the teacher to help confirm our roles"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "承認真實幫助，不把感謝等同無限工作。",
+              "en": "Recognise the help without equating thanks with unlimited work."
+            },
+            {
+              "zh": "互相支持不應取消選擇或迫使承擔不合適工作。",
+              "en": "Mutual support should not remove choice or compel unsuitable work."
+            },
+            {
+              "zh": "可以求助，不必先證明自己已完全說服對方。",
+              "en": "Support can be requested without first proving you persuaded the classmate."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把幫助、感謝和壓力分開。",
+            "en": "Separate help, appreciation and pressure."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "借筆記讓同學補課",
+                "en": "Lend notes after a missed lesson"
+              },
+              "right": {
+                "zh": "一項具體協助",
+                "en": "A specific act of help"
+              }
+            },
+            {
+              "left": {
+                "zh": "謝謝，這幫我找回課堂重點",
+                "en": "Thank you; this helped me recover the lesson points"
+              },
+              "right": {
+                "zh": "描述幫助的感謝",
+                "en": "Appreciation naming the help"
+              }
+            },
+            {
+              "left": {
+                "zh": "我幫過你，所以你不能拒絕",
+                "en": "I helped you, so you cannot refuse"
+              },
+              "right": {
+                "zh": "需要界線的壓力",
+                "en": "Pressure requiring a boundary"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "不判斷誰是好人壞人，聚焦要求和行為是否尊重選擇。",
+            "en": "Do not classify people as good or bad; examine whether requests and actions respect choice."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "接受幫助時，我想記住甚麼？",
+          "en": "What would I remember when receiving help?"
+        },
+        "options": [
+          {
+            "zh": "可以真誠說謝謝",
+            "en": "I can give genuine thanks"
+          },
+          {
+            "zh": "可以拒絕不合適要求",
+            "en": "I can decline an unsuitable request"
+          },
+          {
+            "zh": "可以求助釐清分工",
+            "en": "I can seek help clarifying roles"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫一句虛構角色的具體感謝。",
+          "en": "Write specific thanks for a fictional character."
+        },
+        {
+          "zh": "加一句不攻擊對方的界線。",
+          "en": "Add a boundary without attacking the other person."
+        },
+        {
+          "zh": "想一種不以回報換取幫助的做法。",
+          "en": "Think of help that is not conditional on repayment."
+        }
+      ],
+      "home": {
+        "zh": "家人提供支持時，怎樣避免把感謝變成孩子不能說不的理由？",
+        "en": "When family offers support, how can gratitude avoid becoming a reason a child cannot say no?"
+      }
+    },
+    {
+      "day": 107,
+      "unit": 3,
+      "title": {
+        "zh": "細小而沒人看見的行動也可被描述",
+        "en": "Small unseen actions can still be described"
+      },
+      "story": {
+        "zh": "午息後，閱讀角整齊了，大家都稱讚新海報漂亮。樂文其實花了時間把借還標記對好，但沒有人提到。他既想被看見，又怕開口像炫耀。陽陽說，可以用事實表達貢獻，不必先把自己說得很偉大。樂文在小組回顧說「我核對了借還標記，現在比較容易找到空位；下次想試另一個角色」。別人可欣賞這件事，也不代表他今後永遠要整理。沒有得到即時稱讚，不會令行動消失，但希望被承認也是可以提出的需要。",
+        "en": "After lunch, the reading corner is tidy and everyone praises the new poster. Lok Man spent time checking borrowing and return markers, but nobody mentions it. He wants the work seen and fears sounding boastful. Sunny explains that a contribution can be stated as a fact without declaring greatness. In the group review, Lok Man says he checked the markers so empty places are easier to find, and would like a different role next time. Others can appreciate that action without assigning him tidying forever. Lack of immediate praise does not erase the work, and wanting acknowledgement is a need that can be expressed."
+      },
+      "concept": {
+        "zh": "描述行動和作用不是必然炫耀；承認貢獻也不代表把某人固定成服務角色。",
+        "en": "Naming an action and its effect is not automatically boasting. Acknowledgement need not fix someone in a service role."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "樂文想讓小組知道自己的工作，可怎樣說？",
+            "en": "How could Lok Man make his work visible to the group?"
+          },
+          "options": [
+            {
+              "zh": "我核對了標記，想知道這有沒有幫大家找書",
+              "en": "I checked the markers; did that help people find books?"
+            },
+            {
+              "zh": "只有我的工作重要，其他都沒用",
+              "en": "Only my work mattered; everything else was useless"
+            },
+            {
+              "zh": "我想下次換角色，也把整理方法交給下一位",
+              "en": "I would like a new role and can pass the method to the next person"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "說具體行動並問效果，不必爭奪唯一功勞。",
+              "en": "Describe the action and ask about its effect without seeking sole credit."
+            },
+            {
+              "zh": "看見自己不需要抹去別人的工作。",
+              "en": "Recognising yourself does not require erasing other work."
+            },
+            {
+              "zh": "貢獻可被記住，也可讓角色流動。",
+              "en": "A contribution can be remembered while roles change."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把小工作和它可能帶來的幫助配對。",
+            "en": "Match a small task with its possible benefit."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "核對借還標記",
+                "en": "Checked borrowing markers"
+              },
+              "right": {
+                "zh": "較易知道書的位置",
+                "en": "Made book locations easier to identify"
+              }
+            },
+            {
+              "left": {
+                "zh": "寫下整理方法",
+                "en": "Wrote the organising method"
+              },
+              "right": {
+                "zh": "方便下一位接手",
+                "en": "Helped the next person take over"
+              }
+            },
+            {
+              "left": {
+                "zh": "提出想換角色",
+                "en": "Asked to change roles"
+              },
+              "right": {
+                "zh": "表達新的練習需要",
+                "en": "Expressed a new learning need"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "作用是可檢查的可能，不是要求每個人都稱讚或欠人情。",
+            "en": "Benefits can be checked; they do not oblige praise or create a debt."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "我想怎樣描述自己的貢獻？",
+          "en": "How would I describe a contribution?"
+        },
+        "options": [
+          {
+            "zh": "說做了哪個動作",
+            "en": "Name the action"
+          },
+          {
+            "zh": "說觀察到甚麼作用",
+            "en": "Name the observed effect"
+          },
+          {
+            "zh": "說下一次想學甚麼",
+            "en": "Name something to learn next"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構閱讀角選一個不起眼的小工作。",
+          "en": "Choose a small unnoticed task in a fictional reading corner."
+        },
+        {
+          "zh": "寫行動和作用，不加入最高排名。",
+          "en": "Write action and effect without a top ranking."
+        },
+        {
+          "zh": "加一個可以交接或換角色的方法。",
+          "en": "Add a way to hand over or change roles."
+        }
+      ],
+      "home": {
+        "zh": "家庭中不顯眼的工作如何被看見，同時不把它永遠交給同一人？",
+        "en": "How can unseen family work be recognised without assigning it permanently to one person?"
+      }
+    },
+    {
+      "day": 108,
+      "unit": 3,
+      "title": {
+        "zh": "收到不完全屬於自己的稱讚",
+        "en": "When praise does not entirely belong to me"
+      },
+      "story": {
+        "zh": "老師看到小組模型的漂亮屋頂，稱讚梓華設計得好。梓華其實只是把屋頂裝上，形狀由思恩畫出。他很開心被看見，也怕更正後就沒有自己的功勞。糯米幫他說清楚兩部分：思恩設計形狀，自己測了接合位置，讓它裝得穩。這不必變成長篇道歉，也不用說自己甚麼都沒做。老師得到較準確的資訊，小組也知道可以互相承認。接受稱讚時仍可修正細節，欣賞自己和誠實介紹別人不需要二選一。",
+        "en": "The teacher praises Tsz Wa for designing the model’s attractive roof. He actually attached it; Sze Yan drew the shape. He enjoys being noticed and worries that correcting the praise will erase his contribution. Mochi helps separate the parts: Sze Yan designed the shape, while Tsz Wa tested the connection so it fitted securely. No lengthy apology or claim of doing nothing is needed. The teacher receives more accurate information, and the group sees that contributions can be acknowledged together. Receiving praise can include correcting details; appreciating oneself and honestly naming another person’s work are not competing choices."
+      },
+      "concept": {
+        "zh": "更正稱讚的細節，不等於拒絕自己的貢獻；用準確行動代替全有或全無。",
+        "en": "Correcting the details of praise does not reject one’s contribution. Name accurate actions rather than all-or-nothing credit."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "梓華可以怎樣回應老師？",
+            "en": "How could Tsz Wa respond to the teacher?"
+          },
+          "options": [
+            {
+              "zh": "謝謝，思恩畫形狀，我試接合位置，我們一起完成",
+              "en": "Thank you; Sze Yan drew the shape, I tested the connection, and we finished together"
+            },
+            {
+              "zh": "雖然不是我設計，也不用說清楚",
+              "en": "No need to clarify even though I did not design it"
+            },
+            {
+              "zh": "我沒有設計形狀，但有幫忙裝配和測試",
+              "en": "I did not design the shape but helped assemble and test it"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "感謝、校正和承認自己的工作可以同時出現。",
+              "en": "Thanks, correction and ownership of one’s work can coexist."
+            },
+            {
+              "zh": "不更正可能誤導別人和抹去組員工作，可簡短說明。",
+              "en": "Leaving it unclear may mislead and erase a teammate’s work; a short clarification helps."
+            },
+            {
+              "zh": "承認實際貢獻，不需把自己降為完全沒做事。",
+              "en": "Name the real contribution without reducing it to nothing."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把模型工作拆成具體行動。",
+            "en": "Separate the model work into specific actions."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "畫出屋頂形狀",
+                "en": "Drew the roof shape"
+              },
+              "right": {
+                "zh": "設計外形",
+                "en": "Shape design"
+              }
+            },
+            {
+              "left": {
+                "zh": "試接合位置",
+                "en": "Tested connection positions"
+              },
+              "right": {
+                "zh": "裝配測試",
+                "en": "Assembly testing"
+              }
+            },
+            {
+              "left": {
+                "zh": "向老師說清楚兩部分",
+                "en": "Explained both parts to the teacher"
+              },
+              "right": {
+                "zh": "準確介紹合作",
+                "en": "Accurate account of collaboration"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "只描述故事中的分工；真實展示姓名仍要尊重同意和學校安排。",
+            "en": "Describe the fictional roles only. Real names in displays still need consent and school arrangements."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "收到稱讚時，我想保留哪種態度？",
+          "en": "What would I keep in mind when praised?"
+        },
+        "options": [
+          {
+            "zh": "可以接受欣賞",
+            "en": "I can accept appreciation"
+          },
+          {
+            "zh": "可以準確補充",
+            "en": "I can add accurate details"
+          },
+          {
+            "zh": "不用抹去任何人的工作",
+            "en": "No one’s work needs erasing"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "寫一段把兩人工作混在一起的虛構稱讚。",
+          "en": "Write fictional praise that mixes two people’s tasks."
+        },
+        {
+          "zh": "用兩個行動詞補充得更準確。",
+          "en": "Clarify it using two action verbs."
+        },
+        {
+          "zh": "留一句真誠謝謝，不自我貶低。",
+          "en": "Keep a genuine thank-you without self-belittling."
+        }
+      ],
+      "home": {
+        "zh": "孩子補充別人的功勞時，我們可否也欣賞他的準確和合作，而不是只看誰最厲害？",
+        "en": "When a child credits someone else, could we appreciate accuracy and collaboration rather than only who seems best?"
+      }
+    },
+    {
+      "day": 109,
+      "unit": 3,
+      "title": {
+        "zh": "想知道哪裏有進步，就問哪個動作",
+        "en": "Ask about an action to learn what improved"
+      },
+      "story": {
+        "zh": "嘉穎練習講解紙遊戲後，問朋友「我好唔好？」朋友說「幾好」，她仍不知道下次保留甚麼。陽陽建議換一個問題：剛才哪一步最容易跟上？哪裏需要多一個例子？朋友說，開始時先指出終點很有幫助，但換卡那步太快。嘉穎不用把整個自己評成好或差，可以保留起點說明，再試把換卡動作分兩步。這次回饋來自一個人的一次體驗，不代表全部使用者；也不要求朋友列出私人感受或評她的能力。",
+        "en": "After explaining a paper game, Ka Ying asks a friend whether she was good. The answer, “quite good”, leaves her unsure what to keep. Sunny suggests asking which step was easiest to follow and where another example would help. The friend says naming the finish at the start helped, while the card-change step moved too quickly. Ka Ying need not classify her whole self as good or bad. She can keep the opening explanation and split the card change into two steps. This feedback is one person’s experience on one occasion, not every user’s view, and does not require private feelings or an ability rating."
+      },
+      "concept": {
+        "zh": "具體問題帶來可用回饋；把行動和效果說清楚，保留來源和情境限制。",
+        "en": "Specific questions produce usable feedback. Name action and effect while keeping the limits of source and setting visible."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪個問題較容易取得下一步線索？",
+            "en": "Which question is more likely to reveal a next step?"
+          },
+          "options": [
+            {
+              "zh": "哪一步需要另一個例子？",
+              "en": "Which step needs another example?"
+            },
+            {
+              "zh": "你覺得我是好人還是差的人？",
+              "en": "Am I a good or bad person?"
+            },
+            {
+              "zh": "開始先說終點，有沒有幫你理解？",
+              "en": "Did naming the finish first help you understand?"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "聚焦可修改位置，而不評整個人。",
+              "en": "Focus on a changeable point rather than the whole person."
+            },
+            {
+              "zh": "人格評價不會指出講解哪裏要調整。",
+              "en": "A character judgement does not identify what to adjust in the explanation."
+            },
+            {
+              "zh": "針對一個做法求證，也接受對方說沒有幫助。",
+              "en": "Check one method and allow the answer that it did not help."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把回饋轉成可嘗試的修訂。",
+            "en": "Turn feedback into a possible revision."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "先知道終點較易明白",
+                "en": "Knowing the finish first helped"
+              },
+              "right": {
+                "zh": "保留開始的目的說明",
+                "en": "Keep the opening purpose statement"
+              }
+            },
+            {
+              "left": {
+                "zh": "換卡那步太快",
+                "en": "The card-change step was too fast"
+              },
+              "right": {
+                "zh": "分成兩個示範動作",
+                "en": "Split it into two demonstration actions"
+              }
+            },
+            {
+              "left": {
+                "zh": "只問過一個人",
+                "en": "Only one person was asked"
+              },
+              "right": {
+                "zh": "不要推斷人人都一樣",
+                "en": "Do not assume everyone is the same"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "回饋是資料，不必照單全收；可根據任務與限制再比較。",
+            "en": "Feedback is information, not an instruction to accept everything; compare it with task needs and constraints."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "下次求回饋，我想問甚麼？",
+          "en": "What would I ask when seeking feedback?"
+        },
+        "options": [
+          {
+            "zh": "哪個動作有幫助",
+            "en": "Which action helped"
+          },
+          {
+            "zh": "哪個位置仍不清楚",
+            "en": "Which point remains unclear"
+          },
+          {
+            "zh": "回饋適用於甚麼情境",
+            "en": "Which setting the feedback applies to"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "為虛構講解寫一個太籠統的問題。",
+          "en": "Write an overly broad question about a fictional explanation."
+        },
+        {
+          "zh": "改成兩個關於具體步驟的問題。",
+          "en": "Turn it into two questions about specific steps."
+        },
+        {
+          "zh": "列一項可保留和一項可試改的做法。",
+          "en": "List one method to keep and one to revise."
+        }
+      ],
+      "home": {
+        "zh": "問孩子表現如何時，家人可否多問一個具體方法，而不只問做得好不好？",
+        "en": "When discussing performance, could family ask about a specific method rather than only whether it was good?"
+      }
+    },
+    {
+      "day": 110,
+      "unit": 3,
+      "title": {
+        "zh": "帶領小組，也可以是讓別人接得上",
+        "en": "Leading can mean helping others take part"
+      },
+      "story": {
+        "zh": "小組要整理四人的點子，主持人不斷提出新方案，大家反而不知道正在決定甚麼。平日少發言的詠晴把紙分成「已同意」「待查」「不同看法」三格，簡短讀出目前內容，並問有沒有漏掉誰的意思。討論終於容易接上。糯米說，這次有幫助的是整理、核對和留位置，不是因為詠晴屬於某種天生領袖。她也可選下次練習提出點子，別人可學整理。帶領不是永遠說最多，也不是獨自負責大家的感受和全部工作。",
+        "en": "The group is sorting four people’s ideas, but its facilitator keeps adding proposals and nobody knows what is being decided. Usually quiet Wing Ching divides a sheet into agreed points, questions to check and differing views. She briefly reads it back and asks whether anyone’s meaning is missing. Others can now rejoin the discussion. Mochi identifies the helpful actions: organising, checking and leaving space, not belonging to an inborn leader type. Wing Ching may try generating ideas next time, while others learn summarising. Leading does not always mean speaking most, nor becoming solely responsible for everyone’s feelings and every task."
+      },
+      "concept": {
+        "zh": "領導可表現在整理、查問和分享責任；描述可學習行動，不固定人設或讓一人包辦。",
+        "en": "Leadership can involve organising, checking and sharing responsibility. Describe learnable actions, not fixed types or one person doing everything."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把詠晴的做法和作用配對。",
+            "en": "Match Wing Ching’s actions with their effect."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "分出已同意和待查事項",
+                "en": "Separated agreements from open questions"
+              },
+              "right": {
+                "zh": "讓討論狀態清楚",
+                "en": "Made the discussion state clear"
+              }
+            },
+            {
+              "left": {
+                "zh": "問有沒有漏掉意思",
+                "en": "Asked whether meaning was missing"
+              },
+              "right": {
+                "zh": "容許他人更正",
+                "en": "Allowed others to correct it"
+              }
+            },
+            {
+              "left": {
+                "zh": "把下一步交給不同組員",
+                "en": "Shared next steps among members"
+              },
+              "right": {
+                "zh": "分擔責任",
+                "en": "Distributed responsibility"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "這些行動都可練習，不會由一次表現判定誰適合當領袖。",
+            "en": "These actions can be practised; one performance does not determine who is fit to lead."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句欣賞較準確？",
+            "en": "Which appreciation is more accurate?"
+          },
+          "options": [
+            {
+              "zh": "你把待查和已決定分開，讓我知道下一步",
+              "en": "Separating questions from decisions helped me see the next step"
+            },
+            {
+              "zh": "你天生就要永遠負責大家",
+              "en": "You were born to take care of everyone forever"
+            },
+            {
+              "zh": "你有問是否漏掉意思，讓我可以補充",
+              "en": "Asking what was missing let me add my point"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "行動加作用，別人也能學會使用。",
+              "en": "Action plus effect gives others a method to learn."
+            },
+            {
+              "zh": "稱讚不應變成永久負擔或人格定型。",
+              "en": "Praise should not become permanent burden or a personality label."
+            },
+            {
+              "zh": "欣賞留空間的做法，不只看發言量。",
+              "en": "Appreciate making space, not merely speaking volume."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "合作中，我想練習哪種帶領行動？",
+          "en": "Which facilitation action would I practise?"
+        },
+        "options": [
+          {
+            "zh": "整理目前狀態",
+            "en": "Summarise the current state"
+          },
+          {
+            "zh": "邀請更正",
+            "en": "Invite corrections"
+          },
+          {
+            "zh": "分享下一步責任",
+            "en": "Share next-step responsibility"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構小組畫三格討論紙。",
+          "en": "Draw a three-box discussion sheet for a fictional group."
+        },
+        {
+          "zh": "每格填一項，保留一個不同看法。",
+          "en": "Add an item in each, including a differing view."
+        },
+        {
+          "zh": "寫一句邀請補充而非要求贊同的話。",
+          "en": "Write an invitation to add something, not a demand for agreement."
+        }
+      ],
+      "home": {
+        "zh": "家人可否欣賞孩子整理和讓人參與的行動，而不只稱讚最敢說話的人？",
+        "en": "Could family appreciate organising and including others rather than only the boldest speaker?"
+      }
+    },
+    {
+      "day": 111,
+      "unit": 3,
+      "title": {
+        "zh": "學會一個方法，可以用不同材料再試",
+        "en": "A learned method can be tried with different materials"
+      },
+      "story": {
+        "zh": "小組用積木示範分類，俊怡很快看出共同特徵，卻說家裏沒有積木就不能再練。糯米請她先找方法本身：選一個清楚特徵，再查看是否每件都符合。材料可以是紙上畫的形狀，不一定要同一套玩具。俊怡用圓角和直角畫分類卡，發現一張圖有兩種特徵，需要重新說明規則。她學到轉用方法時也要看新材料的差異。這不是測智力或要求購買；看見可轉用的步驟，同時承認新例子的限制，能讓學習離開單一器材。",
+        "en": "The group sorts building blocks, and Chun Yi quickly spots shared features. She says she cannot practise at home without the same blocks. Mochi asks for the method itself: choose a clear feature, then check whether each item fits. The materials could be drawn shapes rather than identical toys. Chun Yi makes cards with curved and straight edges, then notices one drawing has both and needs a clearer rule. Transferring a method also means noticing differences in the new example. This is not an intelligence test or a purchase request; seeing portable steps and their limits lets learning move beyond one piece of equipment."
+      },
+      "concept": {
+        "zh": "把方法和器材分開；轉用時檢查新情境，不假設學會一次就能解決所有問題。",
+        "en": "Separate a method from its equipment. Check the new context rather than assume one success solves every problem."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "把分類方法帶到新材料。",
+            "en": "Transfer the sorting method to new materials."
+          },
+          "items": [
+            {
+              "zh": "說清原來用了哪個特徵",
+              "en": "Name the original feature used"
+            },
+            {
+              "zh": "選安全紙上材料，訂清新規則",
+              "en": "Choose safe paper materials and clarify the new rule"
+            },
+            {
+              "zh": "檢查不符合或有兩種特徵的例子",
+              "en": "Check exceptions or examples with two features"
+            }
+          ],
+          "explanation": {
+            "zh": "分類只用物件或圖形，不把同學按性格、健康或能力分組。",
+            "en": "Sort objects or shapes only, not classmates by personality, health or ability."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "一張圖同時有直角和圓角，俊怡可以怎樣？",
+            "en": "A drawing has both straight and curved parts. What could Chun Yi do?"
+          },
+          "options": [
+            {
+              "zh": "保留這個例子，重新說清分類規則",
+              "en": "Keep the example and clarify the sorting rule"
+            },
+            {
+              "zh": "規則不合就把畫的人說成很差",
+              "en": "Call the person who drew it bad because the rule does not fit"
+            },
+            {
+              "zh": "設一個可討論的混合類，說明原因",
+              "en": "Create a discussable mixed category and explain why"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "例外提供學習線索，不必藏起來。",
+              "en": "An exception offers a clue and need not be hidden."
+            },
+            {
+              "zh": "規則問題不等於人的價值問題。",
+              "en": "A rule problem is not a problem of personal worth."
+            },
+            {
+              "zh": "分類方式可修改，但要讓使用者知道意思。",
+              "en": "A classification can change if its meaning is clear to users."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "學會方法後，我想再查甚麼？",
+          "en": "What would I check after learning a method?"
+        },
+        "options": [
+          {
+            "zh": "哪些步驟可轉用",
+            "en": "Which steps transfer"
+          },
+          {
+            "zh": "新材料有何不同",
+            "en": "How the new materials differ"
+          },
+          {
+            "zh": "有哪些例外",
+            "en": "Which exceptions appear"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫四個虛構圖形，用一個特徵分類。",
+          "en": "Draw four fictional shapes and sort by one feature."
+        },
+        {
+          "zh": "加入一個需要重新想規則的例子。",
+          "en": "Add an example requiring a rule rethink."
+        },
+        {
+          "zh": "說明學到的步驟，不評自己的智力。",
+          "en": "Describe the learned steps without rating intelligence."
+        }
+      ],
+      "home": {
+        "zh": "沒有相同器材時，家人可否一起找方法本身，而不把購買視為學習唯一入口？",
+        "en": "Without identical equipment, could family look for the method instead of making a purchase the only entry to learning?"
+      }
+    },
+    {
+      "day": 112,
+      "unit": 3,
+      "title": {
+        "zh": "學新技能，可先要求一個示範",
+        "en": "For a new skill, ask for one demonstration"
+      },
+      "story": {
+        "zh": "學校的紙張裝訂站需要把孔位排整齊，慧晴第一次做，看到同學很快完成便說自己沒有天分。老師先用已備好的紙樣示範定位，沒有要求學生自行使用危險工具。糯米請慧晴只觀察示範的一個步驟，再用紙上畫點的方法重做位置。她發現自己之前不知道要先對齊邊緣。這個新線索不保證立即熟練，也不能決定她適合哪種工作；它只是把「不會」變成一個可學的具體部分。旁人的熟練可能有練習和支援背景，不需要拿來判定自己的價值。",
+        "en": "At a school paper-binding station, Wai Ching struggles to align marked holes and concludes she has no talent because classmates finish quickly. The teacher demonstrates positioning with prepared paper, without asking pupils to use dangerous tools. Mochi suggests observing one step and practising the position by drawing dots on paper. Wai Ching notices that she had not known to align the edges first. The clue does not guarantee immediate fluency or determine a suitable occupation; it turns “cannot do it” into a specific learnable part. Others’ fluency may reflect practice and support that are not visible, rather than a measure of her worth."
+      },
+      "concept": {
+        "zh": "把新技能拆成可示範和可安全練習的一步；熟練差異不等於天分或人的價值判決。",
+        "en": "Break a new skill into a demonstrable, safely practised step. Differences in fluency do not establish talent or personal worth."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把學習線索連到下一步。",
+            "en": "Connect learning clues with next steps."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "不知道先對齊哪條邊",
+                "en": "Does not know which edge to align first"
+              },
+              "right": {
+                "zh": "請一個定位示範",
+                "en": "Ask for a positioning demonstration"
+              }
+            },
+            {
+              "left": {
+                "zh": "一次看太多動作",
+                "en": "Sees too many actions at once"
+              },
+              "right": {
+                "zh": "只看一小步再試",
+                "en": "Watch one small step, then try"
+              }
+            },
+            {
+              "left": {
+                "zh": "涉及不獲准的工具",
+                "en": "A tool is not approved for student use"
+              },
+              "right": {
+                "zh": "交老師處理，改用紙上練習",
+                "en": "Leave it to the teacher and use a paper exercise"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "安全限制一直適用，不能為證明努力而繞過。",
+            "en": "Safety limits always apply and should not be bypassed to prove effort."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪個求助問題較具體？",
+            "en": "Which request for help is specific?"
+          },
+          "options": [
+            {
+              "zh": "可否示範先把哪兩條邊對齊？",
+              "en": "Could you show which two edges to align first?"
+            },
+            {
+              "zh": "你說我是不是完全沒天分？",
+              "en": "Tell me whether I have no talent at all"
+            },
+            {
+              "zh": "我想先看一次，再用畫點方式試位置",
+              "en": "I would like to watch once, then try the position by drawing dots"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "把未知放在動作上，較容易得到可用示範。",
+              "en": "Locate the unknown in an action to get a usable demonstration."
+            },
+            {
+              "zh": "標籤不能指出需要學哪一步。",
+              "en": "A label does not identify the step to learn."
+            },
+            {
+              "zh": "選安全小練習，不假稱看一次就已掌握。",
+              "en": "Choose a safe small practice without claiming one viewing means mastery."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "學新事物時，我想試哪種求助？",
+          "en": "What support would I try for something new?"
+        },
+        "options": [
+          {
+            "zh": "看一步示範",
+            "en": "Watch one demonstrated step"
+          },
+          {
+            "zh": "說出卡住位置",
+            "en": "Name the stuck point"
+          },
+          {
+            "zh": "用安全小版本練習",
+            "en": "Practise a safe small version"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "在紙上畫兩張需對齊的虛構紙樣。",
+          "en": "Draw two fictional paper shapes to align."
+        },
+        {
+          "zh": "用箭嘴標出一個示範步驟，不用工具打孔。",
+          "en": "Mark one step with arrows; do not punch holes with tools."
+        },
+        {
+          "zh": "寫一句問方法而不問天分的求助。",
+          "en": "Write a method question rather than a talent question."
+        }
+      ],
+      "home": {
+        "zh": "孩子說沒有天分時，家人可否先找一個能示範的小步，而不是立即同意或空泛保證？",
+        "en": "When a child says they lack talent, could family find one demonstrable step rather than agree or offer a vague guarantee?"
+      }
+    },
+    {
+      "day": 113,
+      "unit": 3,
+      "title": {
+        "zh": "好意也要看對方需要",
+        "en": "Helpful effort meets actual needs"
+      },
+      "story": {
+        "zh": "嘉澄花了很多時間，替小組每一頁筆記加上彩色圖案。她很用心，但負責影印的同伴說，黑白印出來後，有些字變得不清楚。嘉澄先有點失落，糯米提醒她，用心與效果是兩件可以同時討論的事。小組欣賞她整理頁面的耐性，也請她一起試一個沒有背景圖案的版本。她問同伴最需要保留甚麼，才知道清楚的標題比裝飾更重要。她沒有因此失去創意這個能力；這次只是要把能力配合使用者和工具。修改作品，可以是繼續幫忙，不代表之前的努力全部沒有價值。",
+        "en": "Ka made colourful decorations for every page of her group's notes. She had worked carefully, but the teammate doing photocopying noticed that some words became unclear in black and white. Ka felt disappointed. Mochi helped separate effort from effect: both could be discussed together. The group appreciated her patience in organising pages and invited her to test a version without background patterns. Asking what readers needed revealed that clear headings mattered more than decoration here. This did not mean she had lost her creativity. It meant adapting a skill to users and tools. Revising the work could continue her contribution without erasing earlier effort."
+      },
+      "concept": {
+        "zh": "欣賞具體努力，也觀察實際效果；優勢需要按情境調整，而不是永遠用同一方法。",
+        "en": "Appreciate specific effort and observe its effect. A strength can be adapted rather than used identically everywhere."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "怎樣給嘉澄有用又尊重的回應？",
+            "en": "Which response is useful and respectful?"
+          },
+          "options": [
+            {
+              "zh": "你整理得很仔細；我們試試拿走背景，看看影印後是否更清楚。",
+              "en": "You organised this carefully; let's test removing the background for clearer copies."
+            },
+            {
+              "zh": "有心就不用考慮讀者看不看得清。",
+              "en": "Good intentions mean readability does not matter."
+            },
+            {
+              "zh": "這次不清楚，證明你沒有創意。",
+              "en": "This unclear copy proves you are not creative."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "回應同時指出努力、具體問題和可試的改動。",
+              "en": "This recognises effort, identifies a specific problem and offers a test."
+            },
+            {
+              "zh": "好意很重要，作品仍需要配合實際使用需要。",
+              "en": "Good intentions matter, and the work still needs to meet actual needs."
+            },
+            {
+              "zh": "一次作品效果不能決定一個人的能力或身份。",
+              "en": "One outcome cannot define a person's ability or identity."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把小組的說話配到用途。",
+            "en": "Match each statement to its purpose."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "你把每頁標題整理好了。",
+                "en": "You organised the headings on every page."
+              },
+              "right": {
+                "zh": "具體欣賞",
+                "en": "Specific appreciation"
+              }
+            },
+            {
+              "left": {
+                "zh": "黑白影印後，這行字難看清。",
+                "en": "This line is hard to read after copying."
+              },
+              "right": {
+                "zh": "可檢查的效果",
+                "en": "Checkable effect"
+              }
+            },
+            {
+              "left": {
+                "zh": "先試一頁沒有背景的版本。",
+                "en": "Try one page without a background."
+              },
+              "right": {
+                "zh": "小範圍修改",
+                "en": "Small revision"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "把人和作品的某個效果分開，能讓回饋更容易用於下一步。",
+            "en": "Separating the person from a particular effect makes feedback more actionable."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你想練習哪一部分？",
+          "en": "Which part would you like to practise?"
+        },
+        "options": [
+          {
+            "zh": "問使用者需要",
+            "en": "Ask what users need"
+          },
+          {
+            "zh": "說出具體欣賞",
+            "en": "Give specific appreciation"
+          },
+          {
+            "zh": "用小版本測試修改",
+            "en": "Test a small revision"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一張虛構閱讀卡，不用準備實際印刷。",
+          "en": "Sketch a fictional reading card; no printing is needed."
+        },
+        {
+          "zh": "寫一項投入的努力，以及讀者需要的一項效果。",
+          "en": "Write one effort made and one effect the reader needs."
+        },
+        {
+          "zh": "提出一個可試的小改動，避免替作者貼標籤。",
+          "en": "Suggest one small test without labelling the author."
+        }
+      ],
+      "home": {
+        "zh": "找一個虛構作品，分別說出用心之處、使用需要和一個可修改的地方。",
+        "en": "For a fictional piece of work, name the effort, the user's need and one possible revision."
+      }
+    },
+    {
+      "day": 114,
+      "unit": 3,
+      "title": {
+        "zh": "兩份不同的回饋",
+        "en": "Two pieces of different feedback"
+      },
+      "story": {
+        "zh": "穎芝為小組寫了一份說明。一位同伴喜歡詳細例子，另一位說文字太長，穎芝於是以為其中一人一定不真誠。糯米請她問兩人各自在做甚麼：第一位是第一次接觸任務，需要例子；第二位已熟悉內容，只想快速找步驟。兩份回饋可能都描述了真實需要。穎芝嘗試把簡短步驟放在前面，例子放在後面，請他們各自找一次需要的資料。她沒有把兩個意見平均成沒有重點的折衷，也沒有用受歡迎程度決定誰正確。回饋是關於使用情境的線索，可以幫助她調整表達能力。",
+        "en": "Wing wrote instructions for a group task. One teammate liked the detailed examples; another said the text was too long. Wing assumed one of them must be insincere. Mochi asked what each person was doing. The first was new to the task and needed examples. The second already knew it and wanted quick steps. Both comments could describe real needs. Wing tried short steps at the front and examples afterwards, then asked each person to find the information they needed. She did not average the comments into a vague compromise or choose by popularity. Feedback offered context for adapting her communication skill."
+      },
+      "concept": {
+        "zh": "相反回饋可能來自不同用途；先問情境，再決定要修改甚麼。",
+        "en": "Opposing feedback may come from different uses. Ask about context before deciding what to revise."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "把回饋配到可以追問的情境。",
+            "en": "Match the feedback with a contextual question."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "例子很有用。",
+                "en": "The examples help."
+              },
+              "right": {
+                "zh": "你在哪一步需要例子？",
+                "en": "At which step do you need an example?"
+              }
+            },
+            {
+              "left": {
+                "zh": "很難快速找到步驟。",
+                "en": "It is hard to find the steps quickly."
+              },
+              "right": {
+                "zh": "你通常先找哪項資料？",
+                "en": "What information do you look for first?"
+              }
+            },
+            {
+              "left": {
+                "zh": "這版比較好。",
+                "en": "This version is better."
+              },
+              "right": {
+                "zh": "哪個地方較好，對甚麼任務有用？",
+                "en": "Which part is better, and for what task?"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "追問不是逼對方稱讚，而是把模糊評語轉成可理解的需要。",
+            "en": "Follow-up questions clarify needs rather than pressure people into praise."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "穎芝怎樣檢查修改是否有用？",
+            "en": "How could Wing check whether the revision helps?"
+          },
+          "options": [
+            {
+              "zh": "請兩人各找一次所需資料。",
+              "en": "Ask each person to locate the information they need."
+            },
+            {
+              "zh": "只問誰喜歡她更多。",
+              "en": "Ask who likes her more."
+            },
+            {
+              "zh": "一定只聽第一個意見。",
+              "en": "Always follow the first comment."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "小測試對照真實用途，比要求一致讚好更有線索。",
+              "en": "A small task-based test gives more clues than asking for unanimous praise."
+            },
+            {
+              "zh": "人際喜好不能代替文件是否好用的觀察。",
+              "en": "Personal popularity cannot replace observing usability."
+            },
+            {
+              "zh": "先後次序不代表意見對哪個用途較適合。",
+              "en": "Comment order does not show which use a suggestion serves."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "收到不同意見時，你想先問甚麼？",
+          "en": "What would you ask first about differing feedback?"
+        },
+        "options": [
+          {
+            "zh": "使用者在做甚麼",
+            "en": "What the reader is doing"
+          },
+          {
+            "zh": "哪一段需要修改",
+            "en": "Which part needs changing"
+          },
+          {
+            "zh": "用甚麼小測試比較",
+            "en": "What small test could compare versions"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "為虛構說明卡寫兩份不同的使用者回饋。",
+          "en": "Write two different reader comments on a fictional instruction card."
+        },
+        {
+          "zh": "替每份回饋加一個可能的使用情境。",
+          "en": "Add a possible use context for each comment."
+        },
+        {
+          "zh": "提出一個能檢查需要的小改動。",
+          "en": "Suggest one small revision that can be checked against a need."
+        }
+      ],
+      "home": {
+        "zh": "想像新手和熟手讀同一份說明：他們會需要完全相同的資料安排嗎？",
+        "en": "Imagine a beginner and an experienced reader using the same instructions. Would they need identical layouts?"
+      }
+    },
+    {
+      "day": 115,
+      "unit": 3,
+      "title": {
+        "zh": "沒有人看見的小標準",
+        "en": "A small standard when nobody is watching"
+      },
+      "story": {
+        "zh": "收拾小組材料時，樂希發現清單寫有六支筆，盒子裡其實只有五支。大家已離開，她可以直接打勾，讓工作看起來完成。糯米問她，這個勾號會給下一位使用者甚麼訊息。樂希把數量記成五支，標示一支待確認，並按老師安排交回材料，沒有擅自翻找別人的書包。這件事沒有掌聲，也未必能立即找到筆，但讓紀錄更可信。她可以欣賞自己這次核對和如實記錄的行動，而不因此宣稱自己永遠不會犯錯。可靠是一個可以練習的行動，不是必須一直完美的身份。",
+        "en": "While packing group materials, Lok noticed that the checklist listed six pens but the box contained five. Everyone had left, and she could tick the box to make the task look complete. Mochi asked what that tick would tell the next user. Lok recorded five pens, marked one for checking and returned the materials according to the teacher's arrangement without searching other people's bags. There was no applause or guarantee of finding the pen, but the record became more trustworthy. She could appreciate this act of checking and honest recording without claiming she would never make mistakes. Reliability was a practised action, not a perfect identity."
+      },
+      "concept": {
+        "zh": "值得欣賞的行動不一定有人看見；如實記錄和尊重界線也能幫助合作。",
+        "en": "Appreciable actions are not always visible to an audience. Accurate records and respected boundaries can support cooperation."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "哪句描述最接近具體行動？",
+            "en": "Match each statement to what it describes."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "她把看到的五支筆寫下來。",
+                "en": "She recorded the five pens she saw."
+              },
+              "right": {
+                "zh": "可觀察的如實記錄",
+                "en": "Observable accurate recording"
+              }
+            },
+            {
+              "left": {
+                "zh": "她永遠不會出錯。",
+                "en": "She will never make an error."
+              },
+              "right": {
+                "zh": "過度概括的保證",
+                "en": "Overgeneralised guarantee"
+              }
+            },
+            {
+              "left": {
+                "zh": "她沒有翻別人的書包。",
+                "en": "She did not search anyone's bag."
+              },
+              "right": {
+                "zh": "尊重物品與私人界線",
+                "en": "Respect for belongings and privacy"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "可以欣賞這一次的行動，不需要把人放進永遠完美的框框。",
+            "en": "Appreciate this action without putting the person in an always-perfect box."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "還有一支筆未確認，樂希應怎樣處理？",
+            "en": "How should Lok handle the missing pen?"
+          },
+          "options": [
+            {
+              "zh": "寫六支，免得有人問。",
+              "en": "Write six to avoid questions."
+            },
+            {
+              "zh": "標示待確認，按老師的交接安排處理。",
+              "en": "Mark it for checking and follow the teacher's handover arrangement."
+            },
+            {
+              "zh": "沒有證據也先指責一位同伴。",
+              "en": "Accuse a teammate without evidence."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "方便的數字會誤導下一位使用者。",
+              "en": "A convenient number would mislead the next user."
+            },
+            {
+              "zh": "分清已知與未知，留下可靠的下一步。",
+              "en": "Separate known from unknown and leave a reliable next step."
+            },
+            {
+              "zh": "數量不同不能證明誰拿走了物品。",
+              "en": "A different count does not prove who took an item."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你想練習欣賞哪種小行動？",
+          "en": "Which small action would you practise appreciating?"
+        },
+        "options": [
+          {
+            "zh": "如實寫出觀察",
+            "en": "Record an observation accurately"
+          },
+          {
+            "zh": "承認未確認的部分",
+            "en": "Acknowledge uncertainty"
+          },
+          {
+            "zh": "按安排交接",
+            "en": "Follow an agreed handover"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫一個有五件物品的虛構盒子，清單寫六件。",
+          "en": "Draw a fictional box of five items with a list saying six."
+        },
+        {
+          "zh": "寫一份不編造答案的核對記錄。",
+          "en": "Write a checking note without inventing an answer."
+        },
+        {
+          "zh": "用一句話欣賞具體行動，不評價整個人是否完美。",
+          "en": "Appreciate one action without judging the whole person as perfect."
+        }
+      ],
+      "home": {
+        "zh": "想一個不用獎品或掌聲也值得做的小核對行動，說明它幫助了誰。",
+        "en": "Name a small checking action worth doing without a prize or applause, and explain whom it helps."
+      }
+    },
+    {
+      "day": 116,
+      "unit": 3,
+      "title": {
+        "zh": "承認不知道，也是一種專業行動",
+        "en": "Admitting an unknown can be responsible"
+      },
+      "story": {
+        "zh": "梓軒平日熟悉小組的展示工具，大家把他當成專家。這次一個新功能的標示不同，他其實不確定，卻想直接說「一定可以」。陽陽請他想想，同伴會不會根據這句話作出安排。梓軒改說：「我熟悉舊版本，這一項還要核對。我可以先看老師提供的說明。」同伴沒有因此失去所有信任，反而知道哪些資料已確認、哪些仍未確認。故事只用紙上介面示意，不要求學生操作陌生設備。值得欣賞的是清楚說明知識範圍、找合適資料和避免亂猜，而不是扮成永遠知道答案的人。",
+        "en": "Tsz usually knew the group's display tool, so everyone treated him as an expert. A new feature had a different label, and he was uncertain but tempted to say it would definitely work. Sunny asked whether teammates might plan around that promise. Tsz instead explained that he knew the old version and still needed to check this feature in the teacher's instructions. The group could now distinguish confirmed information from uncertainty. Admitting a limit did not erase everything he knew. This story uses a paper interface, not unfamiliar equipment. The appreciable actions were stating the knowledge boundary, finding appropriate information and avoiding an unsupported guess."
+      },
+      "concept": {
+        "zh": "能力包括知道何時要核對；承認範圍比沒有根據的保證更可靠。",
+        "en": "Skill includes knowing when to check. Stating limits is more reliable than giving unsupported guarantees."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句說話最清楚地表達知識範圍？",
+            "en": "Which statement describes the knowledge boundary clearly?"
+          },
+          "options": [
+            {
+              "zh": "大家相信我，所以我不用核對。",
+              "en": "People trust me, so I do not need to check."
+            },
+            {
+              "zh": "不知道這一項，所以以前學的全沒用。",
+              "en": "Not knowing this feature makes all earlier learning useless."
+            },
+            {
+              "zh": "舊版本我用過，新標示需要先看說明。",
+              "en": "I used the old version; this new label needs checking."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "信任更需要準確說明，而不是取代查證。",
+              "en": "Trust calls for accuracy rather than replacing verification."
+            },
+            {
+              "zh": "一項未知不會取消已有經驗。",
+              "en": "One unknown does not cancel existing experience."
+            },
+            {
+              "zh": "這分開已知和未知，讓同伴可以合理安排。",
+              "en": "This separates known from unknown so others can plan realistically."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把行動配到它的貢獻。",
+            "en": "Match each action to its contribution."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "指出新功能尚未確認。",
+                "en": "Identify the feature as unconfirmed."
+              },
+              "right": {
+                "zh": "讓知識界線清楚",
+                "en": "Clarify a knowledge boundary"
+              }
+            },
+            {
+              "left": {
+                "zh": "查老師提供的說明。",
+                "en": "Check the teacher-provided instructions."
+              },
+              "right": {
+                "zh": "尋找合適資料",
+                "en": "Find appropriate information"
+              }
+            },
+            {
+              "left": {
+                "zh": "核對後更新小組紙上計劃。",
+                "en": "Update the paper plan after checking."
+              },
+              "right": {
+                "zh": "讓合作依據更準確",
+                "en": "Improve the basis for cooperation"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "核對是具體技能，不代表必須替所有人解決所有技術問題。",
+            "en": "Checking is a concrete skill, not a duty to solve every technical problem for everyone."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你想練習哪種可靠的說法？",
+          "en": "Which reliable statement would you practise?"
+        },
+        "options": [
+          {
+            "zh": "我知道這一部分",
+            "en": "I know this part"
+          },
+          {
+            "zh": "這一項還要確認",
+            "en": "This part needs checking"
+          },
+          {
+            "zh": "我可以向合適的人查詢",
+            "en": "I can ask an appropriate person"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫三個虛構介面按鈕，不操作真實設備。",
+          "en": "Draw three fictional interface buttons without operating real equipment."
+        },
+        {
+          "zh": "標示一項已知、一項未知和可查的說明來源。",
+          "en": "Mark one known item, one unknown and an instruction source."
+        },
+        {
+          "zh": "寫一句既不誇大也不貶低自己的說明。",
+          "en": "Write an explanation that neither exaggerates nor belittles your knowledge."
+        }
+      ],
+      "home": {
+        "zh": "討論為甚麼「這一項我要確認」可以是負責任的表現，而不只是「不會」。",
+        "en": "Discuss why I need to check this can be responsible action rather than simply not knowing."
+      }
+    },
+    {
+      "day": 117,
+      "unit": 3,
+      "title": {
+        "zh": "欣賞也可以選擇表達方式",
+        "en": "Appreciation can offer a choice of format"
+      },
+      "story": {
+        "zh": "欣穎默默幫小組核對了每張資料卡，組員想在全班面前大聲感謝她。她很高興被看見，卻不想站起來接受所有人的目光。糯米提醒組員，欣賞的內容和表達方式可以分開商量。他們先問她想公開致謝、收到一張簡短卡片，還是只在小組內提到。無論選哪種，感謝仍要說清楚她做過的具體行動，而不是把她描述成永遠應該幫忙的人。欣穎也不需要為了回報讚賞接下更多工作。尊重接收者的選擇，並不會令欣賞減少；它讓善意更貼近對方，而不是只滿足表達者的安排。",
+        "en": "Yan quietly checked every information card, and her teammates wanted to thank her loudly before the class. She appreciated being noticed but did not want to stand under everyone's gaze. Mochi helped separate the content of appreciation from its format. The group could ask whether she preferred public thanks, a short card or acknowledgement within the group. Any version should name her actual contribution rather than describe her as someone who should always help. She did not owe extra work in return for praise. Respecting the recipient's choice did not reduce appreciation; it helped kindness fit the person instead of only the speaker's plan."
+      },
+      "concept": {
+        "zh": "欣賞要具體，也要尊重接收方式；被感謝不會產生無限幫忙的責任。",
+        "en": "Make appreciation specific and respect how it is received. Being thanked does not create an unlimited duty to help."
+      },
+      "games": [
+        {
+          "type": "pick",
+          "question": {
+            "zh": "先取得人物同意，再選兩個合適的感謝版本來比較。",
+            "en": "After the character's permission, choose two possible appreciation formats to compare."
+          },
+          "choose": 2,
+          "options": [
+            {
+              "zh": "小組內一句具體感謝",
+              "en": "A specific thank-you within the group"
+            },
+            {
+              "zh": "不含私人內容的簡短紙卡",
+              "en": "A short paper card without private details"
+            },
+            {
+              "zh": "由本人選擇是否公開提及貢獻",
+              "en": "Let the person choose whether to acknowledge the contribution publicly"
+            },
+            {
+              "zh": "在小組成果上準確記錄工作分工",
+              "en": "Accurately record contributions in the group work"
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "小範圍也能清楚看見貢獻。",
+              "en": "A small audience can still recognise a contribution clearly."
+            },
+            {
+              "zh": "紙卡不需要寫入對方的私人經歷或感受。",
+              "en": "The card need not include private experiences or feelings."
+            },
+            {
+              "zh": "同意只限商量好的範圍，沒有同意就不公開。",
+              "en": "Permission covers only the agreed scope; no public mention without it."
+            },
+            {
+              "zh": "記錄需準確並遵守課堂安排，不代表要求對方接更多工作。",
+              "en": "Keep records accurate and follow classroom arrangements; this does not request more work."
+            }
+          ],
+          "explanation": {
+            "zh": "這只是虛構比較，不會發送卡片或公開真實姓名。",
+            "en": "This fictional comparison sends no cards and publishes no real names."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪句感謝不會加上無限責任？",
+            "en": "Which thank-you avoids adding unlimited responsibility?"
+          },
+          "options": [
+            {
+              "zh": "你這次核對每張卡，讓資料更清楚，謝謝。",
+              "en": "You checked each card this time and clarified the information; thank you."
+            },
+            {
+              "zh": "你最可靠，以後全部都交給你。",
+              "en": "You are the most reliable, so everything is yours from now on."
+            },
+            {
+              "zh": "既然大家讚你，你不可以拒絕加班。",
+              "en": "Because everyone praised you, you cannot refuse extra work."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "它指出這一次的行動和影響，沒有附帶新義務。",
+              "en": "It names this action and effect without adding obligations."
+            },
+            {
+              "zh": "讚賞不應變成把所有工作推給同一人的理由。",
+              "en": "Praise should not shift all work onto one person."
+            },
+            {
+              "zh": "接收感謝不等於答應額外工作。",
+              "en": "Receiving appreciation is not agreement to extra work."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你想練習哪種尊重的欣賞？",
+          "en": "Which respectful appreciation would you practise?"
+        },
+        "options": [
+          {
+            "zh": "先問表達方式",
+            "en": "Ask about format first"
+          },
+          {
+            "zh": "描述具體貢獻",
+            "en": "Describe a concrete contribution"
+          },
+          {
+            "zh": "不附帶額外要求",
+            "en": "Attach no extra request"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構人物寫一項具體貢獻。",
+          "en": "Write a concrete contribution for a fictional character."
+        },
+        {
+          "zh": "設計一句詢問感謝方式的問題。",
+          "en": "Create a question about the preferred thank-you format."
+        },
+        {
+          "zh": "寫一個不公開私事、不附帶新任務的版本。",
+          "en": "Write a version with no private disclosure or new task attached."
+        }
+      ],
+      "home": {
+        "zh": "討論同一句感謝如何用不同方式表達，並由接收者決定哪些方式合適。",
+        "en": "Discuss different ways to express the same appreciation, letting the recipient choose what fits."
+      }
+    },
+    {
+      "day": 118,
+      "unit": 3,
+      "title": {
+        "zh": "把優勢放進完整的過程",
+        "en": "See a strength inside the whole process"
+      },
+      "story": {
+        "zh": "嘉穎的作品獲得好評，她在回顧紙上寫「我有創意，所以成功」。糯米請她把過程展開：她先問清楚讀者需要，再畫草稿；同伴發現字太小，老師借了合適材料，她才修改成最後版本。創意確實有參與，但不是唯一原因。嘉穎把回顧改成三段：自己做了甚麼、別人和環境提供甚麼、下次可以再試甚麼。這不是削弱她的努力，而是讓故事更準確，也幫她知道需要哪些條件才能再次嘗試。即使下次結果不同，她仍可以保留已練習的方法，不把一次成功變成永遠必須成功的承諾。",
+        "en": "Ka's work received positive feedback, and she wrote that creativity had caused her success. Mochi invited her to unfold the process. She had clarified readers' needs, drawn a draft, received a teammate's comment about small lettering and borrowed suitable materials from the teacher before revising. Creativity contributed but was not the only cause. Ka rewrote her review in three parts: her actions, support from others and the setting, and what she could try again. This did not diminish effort; it made the account more accurate and showed conditions needed for another attempt. A different future outcome would not erase learned methods or turn one success into a permanent promise."
+      },
+      "concept": {
+        "zh": "優勢是過程中的行動，不是單一成功原因；把支持和條件一起看見。",
+        "en": "A strength is an action within a process, not its sole cause of success. Notice support and conditions too."
+      },
+      "games": [
+        {
+          "type": "order",
+          "question": {
+            "zh": "排列一個完整而不誇大的優勢回顧。",
+            "en": "Arrange a complete, non-exaggerated strength review."
+          },
+          "items": [
+            {
+              "zh": "指出自己做過的具體行動。",
+              "en": "Name specific actions taken."
+            },
+            {
+              "zh": "補上他人支持與情境條件。",
+              "en": "Include others' support and contextual conditions."
+            },
+            {
+              "zh": "選一個可再試的方法及需要的支持。",
+              "en": "Choose a method to try again and support needed."
+            }
+          ],
+          "explanation": {
+            "zh": "這不是分配功勞百分比，而是更清楚了解一次經驗如何形成。",
+            "en": "This is not a percentage allocation of credit; it clarifies how an experience happened."
+          }
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把線索配到回顧欄位。",
+            "en": "Match clues to review categories."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "我修改了字體大小。",
+                "en": "I revised the lettering size."
+              },
+              "right": {
+                "zh": "自己的行動",
+                "en": "Personal action"
+              }
+            },
+            {
+              "left": {
+                "zh": "同伴指出閱讀困難。",
+                "en": "A peer noticed a reading difficulty."
+              },
+              "right": {
+                "zh": "他人的支持",
+                "en": "Support from another person"
+              }
+            },
+            {
+              "left": {
+                "zh": "下次先用草稿檢查清晰度。",
+                "en": "Next time, test clarity with a draft first."
+              },
+              "right": {
+                "zh": "可延續的方法",
+                "en": "Method to carry forward"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "每個欄位都能提供線索，不需要把全部結果歸因於固定天分。",
+            "en": "Each category provides clues without attributing everything to fixed talent."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你想在優勢故事中補上哪一部分？",
+          "en": "What would you add to a strength story?"
+        },
+        "options": [
+          {
+            "zh": "具體行動",
+            "en": "Specific actions"
+          },
+          {
+            "zh": "支持和條件",
+            "en": "Support and conditions"
+          },
+          {
+            "zh": "可以再試的下一步",
+            "en": "A next step to try again"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構作品列三個過程片段。",
+          "en": "List three process moments for fictional work."
+        },
+        {
+          "zh": "分辨自己的行動、他人支持和可再試的方法。",
+          "en": "Distinguish personal action, support and a reusable method."
+        },
+        {
+          "zh": "寫一段不保證永遠成功的具體欣賞。",
+          "en": "Write specific appreciation without promising permanent success."
+        }
+      ],
+      "home": {
+        "zh": "討論成功故事中有哪些不容易被看見的支持，不把支持當成努力的相反。",
+        "en": "Discuss less visible support in a success story without treating support as the opposite of effort."
+      }
+    },
+    {
+      "day": 119,
+      "unit": 3,
+      "title": {
+        "zh": "熟練角色，也可以留出學習位置",
+        "en": "A familiar role can leave room to learn"
+      },
+      "story": {
+        "zh": "每次小組活動，大家都讓敏怡負責畫圖，因為她畫得清楚。她喜歡這項工作，這次卻也想試試整理訪問問題。組員擔心換角色會太慢，糯米建議分開必要成果和可試範圍：重要圖示仍按已確認安排完成，敏怡可以在小草稿中試寫兩條虛構問題，再和同伴互相檢查。她不必用放棄畫圖來證明自己能改變，也不必永遠留在最熟悉的位置。小組欣賞她已有的能力，同時讓她在有支持的範圍內探索。這個練習不會替學生安排真實工作，只討論如何避免把優勢變成不能離開的固定角色。",
+        "en": "The group always asked Man to draw because her diagrams were clear. She enjoyed drawing but also wanted to try organising interview questions. Teammates worried that changing roles would slow the work. Mochi separated required outputs from a small trial: essential diagrams would follow the agreed arrangement, while Man could draft two fictional questions and review them with a peer. She did not have to abandon drawing to prove she could change or remain forever in the most familiar role. The group could appreciate existing skill while supporting exploration. This exercise assigned no real work; it considered how a strength could avoid becoming a role someone could never leave."
+      },
+      "concept": {
+        "zh": "擅長一件事不代表只能做那件事；在清楚安排和支持下，可以保留小探索。",
+        "en": "Being skilled at one thing does not mean doing only that. Clear arrangements and support can make room for a small trial."
+      },
+      "games": [
+        {
+          "type": "choice",
+          "question": {
+            "zh": "怎樣同時照顧小組工作和敏怡的探索？",
+            "en": "How can the group support both its work and Man's exploration?"
+          },
+          "options": [
+            {
+              "zh": "擅長畫圖，所以永遠不准試其他角色。",
+              "en": "Being good at drawing means never trying another role."
+            },
+            {
+              "zh": "確認必要成果，再商量一個有支持的小嘗試。",
+              "en": "Confirm essential outputs, then agree a supported small trial."
+            },
+            {
+              "zh": "立即把所有工作丟給別人。",
+              "en": "Immediately leave all work to others."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "優勢不應成為限制學習的身份標籤。",
+              "en": "A strength should not become an identity that restricts learning."
+            },
+            {
+              "zh": "把範圍說清楚，能讓責任與新嘗試一起被考慮。",
+              "en": "Clarifying scope allows responsibilities and new attempts to be considered together."
+            },
+            {
+              "zh": "探索也要尊重已確認責任和同伴的同意。",
+              "en": "Exploration still respects agreed responsibilities and peers' consent."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "question": {
+            "zh": "把說法配到它表達的內容。",
+            "en": "Match each statement to what it expresses."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "這次她畫的標示很清楚。",
+                "en": "Her signs were clear this time."
+              },
+              "right": {
+                "zh": "具體已有貢獻",
+                "en": "A specific existing contribution"
+              }
+            },
+            {
+              "left": {
+                "zh": "她想試寫兩條問題。",
+                "en": "She wants to draft two questions."
+              },
+              "right": {
+                "zh": "新的小探索",
+                "en": "A new small exploration"
+              }
+            },
+            {
+              "left": {
+                "zh": "同伴可以一起核對草稿。",
+                "en": "A peer can review the draft with her."
+              },
+              "right": {
+                "zh": "可商量的支持",
+                "en": "Support to agree"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "欣賞和探索可以並存，不用把人分成只能做一種工作的類型。",
+            "en": "Appreciation and exploration can coexist without sorting people into one-task types."
+          }
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "在熟悉角色以外，你想替虛構人物保留甚麼？",
+          "en": "What would you preserve for a fictional character beyond a familiar role?"
+        },
+        "options": [
+          {
+            "zh": "一個小試驗",
+            "en": "A small trial"
+          },
+          {
+            "zh": "一位可商量的同伴",
+            "en": "A peer to discuss with"
+          },
+          {
+            "zh": "清楚的責任範圍",
+            "en": "Clear responsibility boundaries"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "替虛構小組列一項必要成果和一個可試角色。",
+          "en": "List one essential output and one trial role for a fictional group."
+        },
+        {
+          "zh": "設計一個不取代全部工作的短小練習。",
+          "en": "Design a small exercise that does not replace all the work."
+        },
+        {
+          "zh": "寫一句欣賞已有貢獻、也容許探索的說話。",
+          "en": "Write appreciation for an existing contribution that also allows exploration."
+        }
+      ],
+      "home": {
+        "zh": "討論怎樣說「你這次做得好」而不是「以後你只能做這個」。",
+        "en": "Discuss saying you did this well this time rather than this is all you can do."
+      }
+    },
+    {
+      "day": 120,
+      "unit": 3,
+      "title": {
+        "zh": "優勢展覽：展出行動，不貼標籤",
+        "en": "Strengths gallery: display actions, not labels"
+      },
+      "story": {
+        "zh": "糯米籌備一個紙上優勢展覽，最初想把人物分成「聰明」「善良」「領袖」三區。陽陽提議改成行動展品：有人把複雜要求問清楚，有人準確核對清單，有人讓安靜同伴選擇怎樣參與。每件展品附上情境、實際行動和需要的支持，不把人物永久放進某一區。同一個人可以有多件不同展品，也可以有仍在嘗試的草稿。今天的展覽只用虛構例子，不公開學生名字或私人反思；來到這一頁不代表之前所有課節已完成。欣賞可以具體而溫暖，也可以留有變化和新的學習位置。",
+        "en": "Mochi planned a paper strengths gallery with sections labelled clever, kind and leader. Sunny suggested displaying actions instead: someone clarified a complex request, someone checked a list accurately, and someone gave a quieter peer choices about participation. Each exhibit included context, the actual action and support needed, without permanently placing a person in one section. One person could have several different exhibits and drafts still being tried. Today's gallery used fictional examples, not students' names or private reflections. Reaching this page did not mark earlier lessons complete. Appreciation could be specific and warm while leaving space for change and further learning."
+      },
+      "concept": {
+        "zh": "用情境、行動和影響描述優勢；保留支持、界線和探索新角色的可能。",
+        "en": "Describe strengths through context, action and effect. Keep support, boundaries and new roles possible."
+      },
+      "games": [
+        {
+          "type": "match",
+          "question": {
+            "zh": "替優勢展品配上準確說明。",
+            "en": "Match exhibits to accurate descriptions."
+          },
+          "items": [
+            {
+              "left": {
+                "zh": "人物問清楚兩段衝突指示。",
+                "en": "A character clarifies conflicting instructions."
+              },
+              "right": {
+                "zh": "幫小組建立共同理解",
+                "en": "Helps build shared understanding"
+              }
+            },
+            {
+              "left": {
+                "zh": "人物標示清單尚未確認的數量。",
+                "en": "A character marks an unconfirmed item count."
+              },
+              "right": {
+                "zh": "讓記錄更可靠",
+                "en": "Makes the record more reliable"
+              }
+            },
+            {
+              "left": {
+                "zh": "人物先問同伴想如何參與。",
+                "en": "A character asks how a peer wants to participate."
+              },
+              "right": {
+                "zh": "讓合作保留選擇",
+                "en": "Keeps choice within cooperation"
+              }
+            }
+          ],
+          "explanation": {
+            "zh": "描述的是這一次的行動和作用，不是判定誰永遠比別人好。",
+            "en": "These describe particular actions and effects, not who is permanently better than others."
+          }
+        },
+        {
+          "type": "choice",
+          "question": {
+            "zh": "哪個展覽標籤最符合這個階段？",
+            "en": "Which gallery label fits this stage?"
+          },
+          "options": [
+            {
+              "zh": "她這次整理了步驟，幫新手找到起點。",
+              "en": "She organised the steps this time and helped a beginner start."
+            },
+            {
+              "zh": "他天生只能做幕後工作。",
+              "en": "He is born to do only backstage work."
+            },
+            {
+              "zh": "被讚賞的人以後不能拒絕幫忙。",
+              "en": "Anyone praised can never decline helping again."
+            }
+          ],
+          "feedback": [
+            {
+              "zh": "有情境、行動和影響，也保留之後的變化。",
+              "en": "It includes context, action and effect while allowing later change."
+            },
+            {
+              "zh": "一次角色不能限制整個人的學習方向。",
+              "en": "One role cannot restrict a person's learning directions."
+            },
+            {
+              "zh": "欣賞不能變成無限工作責任。",
+              "en": "Appreciation must not become an unlimited work obligation."
+            }
+          ]
+        }
+      ],
+      "reflection": {
+        "question": {
+          "zh": "你想在虛構展覽中突出甚麼？",
+          "en": "What would you highlight in a fictional gallery?"
+        },
+        "options": [
+          {
+            "zh": "具體做過的行動",
+            "en": "Specific actions"
+          },
+          {
+            "zh": "支持與合作的部分",
+            "en": "Support and cooperation"
+          },
+          {
+            "zh": "仍想試的新位置",
+            "en": "A new role to explore"
+          }
+        ]
+      },
+      "action": [
+        {
+          "zh": "畫兩件虛構行動展品，不使用同學姓名。",
+          "en": "Draw two fictional action exhibits without classmates' names."
+        },
+        {
+          "zh": "為每件寫情境、行動和影響，補一項支持。",
+          "en": "Add context, action, effect and one source of support."
+        },
+        {
+          "zh": "留一個未命名的新展位，代表仍可探索。",
+          "en": "Leave an unnamed exhibit space for future exploration."
+        }
+      ],
+      "home": {
+        "zh": "輪流替虛構人物寫具體欣賞，檢查有沒有不小心加上固定身份或無限責任。",
+        "en": "Take turns writing specific appreciation for fictional characters, checking for fixed identities or unlimited obligations."
+      }
+    }
+  ]
+}

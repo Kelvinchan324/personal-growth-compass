@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="QTS 成長羅盤 — 280天互動式個人成長學習平台原型" />
+    <title>QTS 成長羅盤</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="daily.css" />
+    <link rel="stylesheet" href="static-demo.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-a"></div>
+    <div class="ambient ambient-b"></div>
+
+    <header class="topbar">
+      <button class="brand" data-nav="home" aria-label="回到首頁">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span>
+          <strong>QTS 成長羅盤</strong>
+          <small>GROWTH COMPASS</small>
+        </span>
+      </button>
+
+      <nav class="desktop-nav" aria-label="主要導覽">
+        <button data-nav="journey">成長旅程</button>
+        <button data-nav="wellbeing">探索與自評</button>
+        <button data-nav="profile">我的羅盤</button>
+        <button data-nav="gallery">成就圖鑑</button>
+        <button data-nav="companions">旅程伙伴</button>
+      </nav>
+
+      <div class="top-actions">
+        <button class="language-toggle" id="language-toggle" aria-label="切換語言">中 / EN</button>
+        <button class="avatar" data-nav="account" aria-label="學生或家長登入">K</button>
+      </div>
+    </header>
+
+    <main id="app" tabindex="-1"></main>
+
+    <nav class="mobile-nav" aria-label="流動版導覽">
+      <button data-nav="home"><span>⌂</span>首頁</button>
+      <button data-nav="journey"><span>◎</span>旅程</button>
+      <button data-nav="profile"><span>◇</span>羅盤</button>
+      <button data-nav="wellbeing"><span>✦</span>自評</button>
+    </nav>
+
+    <template id="home-template">
+      <section class="hero shell">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span>每日 8–12 分鐘 · 280天成長旅程</div>
+          <h1>每天認識自己<br /><em>多一點。</em></h1>
+          <p>透過生活故事、互動遊戲、行動任務和個人反思，逐步建立情緒覺察、同理溝通與面對困難的能力。</p>
+          <div class="hero-actions">
+            <button class="button primary" data-start-day>開始今天的任務 <span>→</span></button>
+            <button class="button ghost" data-nav="journey">查看完整旅程</button>
+          </div>
+          <div class="privacy-note"><span>✓</span>這是成長反思，不是成績或心理診斷。個人答案只保存在這部裝置。</div>
+        </div>
+
+        <div class="hero-visual" aria-label="學生成長羅盤預覽">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="compass-core">
+            <span class="core-kicker">目前旅程</span>
+            <strong>情緒覺察</strong>
+            <div class="core-day">DAY <b>01</b></div>
+          </div>
+          <div class="float-card card-a"><span>◉</span><div><small>今日發現</small><strong>身體會先說話</strong></div></div>
+          <div class="float-card card-b"><span>+1</span><div><small>成長能量</small><strong>新的情緒詞卡</strong></div></div>
+          <div class="float-card card-c"><span>✦</span><div><small>即將解鎖</small><strong>情緒觀察員</strong></div></div>
+        </div>
+      </section>
+
+      <section class="dashboard shell">
+        <div class="section-heading compact">
+          <div><span class="section-kicker">TODAY</span><h2>今日成長任務</h2></div>
+          <span class="date-chip">第 1 / 280 天</span>
+        </div>
+        <article class="today-card">
+          <div class="today-number">01</div>
+          <div class="today-content">
+            <div class="stage-pill teal">階段一 · 情緒覺察</div>
+            <h3>我現在到底是甚麼感受？</h3>
+            <p>從身體訊號和生活情境出發，練習找出較準確的情緒詞。</p>
+            <div class="task-meta"><span>◷ 約 9 分鐘</span><span>▦ 2 個互動遊戲</span><span>◇ 1 個生活任務</span></div>
+          </div>
+          <button class="round-arrow" data-start-day aria-label="開始第一天">→</button>
+        </article>
+      </section>
+
+      <section class="shell overview-section">
+        <div class="section-heading">
+          <div><span class="section-kicker">YOUR JOURNEY</span><h2>七個階段，建立自己的成長羅盤</h2></div>
+          <button class="text-link" data-nav="journey">查看280天地圖 →</button>
+        </div>
+        <div class="stage-grid" id="home-stage-grid"></div>
+      </section>
+
+      <section class="shell method-section">
+        <div class="method-intro">
+          <span class="section-kicker">HOW IT WORKS</span>
+          <h2>不是答題拿分，<br />而是每天多一個選擇。</h2>
+          <p>每一天都以一個真實生活情境開始。你可以閱讀、選擇、嘗試，再記錄甚麼方法真正適合自己。</p>
+        </div>
+        <div class="method-steps">
+          <div><b>01</b><span>閱讀情境</span><small>從校園、家庭和朋友間的故事出發</small></div>
+          <div><b>02</b><span>互動選擇</span><small>比較不同回應可能帶來的結果</small></div>
+          <div><b>03</b><span>生活行動</span><small>把一個小策略帶回真實生活</small></div>
+          <div><b>04</b><span>成長記錄</span><small>累積屬於自己的策略和成長證據</small></div>
+        </div>
+      </section>
+    </template>
+
+    <template id="journey-template">
+      <section class="page-hero shell small-hero">
+        <div><span class="section-kicker">280-DAY JOURNEY</span><h1>你的成長旅程</h1><p>七個階段，由認識感受開始，逐步學習溝通、合作、面對挫折和建立習慣。</p></div>
+        <div class="overall-progress"><div><strong id="overall-percent">0%</strong><span>整體進度</span></div><div class="progress-track"><span id="overall-bar"></span></div><small><b id="days-completed">0</b> / 280 天已完成</small></div>
+      </section>
+      <section class="shell journey-list" id="journey-list"></section>
+    </template>
+
+    <template id="lesson-template">
+      <section class="lesson-shell shell">
+        <div class="lesson-topline">
+          <button class="back-button" data-nav="home">← 返回首頁</button>
+          <div class="lesson-progress"><span id="lesson-step-label">步驟 1 / 5</span><div><b id="lesson-progress-bar"></b></div></div>
+          <span aria-hidden="true">✦</span>
+        </div>
+        <div id="lesson-stage"></div>
+      </section>
+    </template>
+
+    <template id="profile-template">
+      <section class="page-hero shell small-hero profile-hero">
+        <div><span class="section-kicker">MY COMPASS</span><h1>我的成長羅盤</h1><p>它顯示你目前較常使用的策略，不是分數，也不會把你固定成某一種人。</p></div>
+        <div class="profile-level"><span>LV. 1</span><strong>剛起步的探索者</strong><small>完成更多生活任務，讓羅盤慢慢顯示你的方向。</small></div>
+      </section>
+      <section class="shell profile-layout">
+        <div class="radar-card">
+          <div class="radar" id="radar-chart"></div>
+          <p>完成更多任務後，各個成長方向會逐漸展開。</p>
+        </div>
+        <div class="profile-details">
+          <span class="section-kicker">CURRENT SIGNAL</span>
+          <h2>你正在練習觀察自己</h2>
+          <p>你剛開始留意情緒與身體訊號之間的關係。下一步，可以試着用更準確的詞描述當刻感受。</p>
+          <div class="strategy-list">
+            <div><span>01</span><p><b>停一停</b><small>先留意身體發生甚麼事</small></p></div>
+            <div><span>02</span><p><b>找一個詞</b><small>選擇最接近當刻感受的情緒詞</small></p></div>
+            <div><span>03</span><p><b>說出原因</b><small>嘗試把感受與事件連起來</small></p></div>
+          </div>
+        </div>
+      </section>
+      <section class="shell dimension-grid" id="dimension-grid"></section>
+    </template>
+
+    <template id="gallery-template">
+      <section class="page-hero shell small-hero">
+        <div><span class="section-kicker">ACHIEVEMENT GALLERY</span><h1>成就圖鑑</h1><p>每項成就代表你曾經練習過的策略與行動，不是與同學比較的排名。</p></div>
+        <div class="collection-count"><strong id="unlocked-count">0</strong><span>/ 11 已發現</span></div>
+      </section>
+      <section class="shell badge-grid" id="badge-grid"></section>
+    </template>
+
+    <script src="static-demo.js"></script>
+    <script src="app.js"></script>
+    <script src="accounts.js"></script>
+    <script src="wellbeing.js"></script>
+    <script src="social.js"></script>
+    <script src="companions.js"></script>
+    <script src="daily-utils.js"></script>
+    <script src="daily.js"></script>
+  </body>
+</html>
