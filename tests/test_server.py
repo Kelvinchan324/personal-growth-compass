@@ -5,9 +5,11 @@ import threading
 import unittest
 import urllib.error
 import urllib.request
+import sys
 from pathlib import Path
 from http.server import ThreadingHTTPServer
-import server
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from backend import server
 
 class AccountsTest(unittest.TestCase):
     @classmethod
@@ -71,7 +73,7 @@ class AccountsTest(unittest.TestCase):
         self.assertEqual(len(self.request(student, '/api/me')[1]['students'][0]['lessons']), 1)
 
     def test_daily_all_authored_games_roundtrip(self):
-        from daily import LESSONS
+        from backend.daily import LESSONS
         student=self.client();self.login(student,'QTS-2402','student')
         own=self.request(student,'/api/me')[1]['students'][0]
         sid=own['id'];previous={r['day'] for r in own['lessons']}
@@ -93,7 +95,7 @@ class AccountsTest(unittest.TestCase):
                 db.executemany('DELETE FROM lessons WHERE student_id=? AND day=?',[(sid,day) for day in LESSONS if day not in previous])
 
     def test_daily_lesson_catalog_and_private_discoveries(self):
-        from daily import LESSONS
+        from backend.daily import LESSONS
         self.assertEqual(set(LESSONS),set(range(1,281)))
         for unit in range(7):
             self.assertTrue(set(range(unit*40+1,unit*40+41)).issubset(LESSONS))
@@ -153,7 +155,7 @@ class AccountsTest(unittest.TestCase):
 
     def test_daily_pick_cards_validation_and_all_pairs(self):
         from itertools import combinations
-        from daily import LESSONS
+        from backend.daily import LESSONS
         student,parent=self.client(),self.client()
         self.login(student,'QTS-2402','student');self.login(parent,'PARENT-2402','parent')
         before=self.request(student,'/api/me')[1]['students'][0]
@@ -273,7 +275,7 @@ class AccountsTest(unittest.TestCase):
                 for table in ['companion_choices','companion_practice','companion_settings']:
                     db.execute(f'DELETE FROM {table} WHERE student_id=?',(uid,))
                 if inserted:db.execute('DELETE FROM activity_runs WHERE id=?',(inserted,))
-        story=json.loads((server.ROOT/'companions.json').read_text(encoding='utf-8'))
+        story=json.loads((server.CONTENT_DIR/'companions.json').read_text(encoding='utf-8'))
         self.assertEqual([c['id'] for c in story['chapters']],list(range(1,8)))
         self.assertEqual({e['route'] for e in story['endings']},{'care','explore','create'})
         for chapter in story['chapters']:

@@ -4,11 +4,13 @@ Run with the same Python as server.py. QTS-2401 starts at 39/280 (days1–39),
 QTS-2402 at279/280 (days1–279); their linked parents remain preview-only.
 Sample password: growth. Ctrl+C shuts down and removes this synthetic database.
 """
+import sys
 import tempfile
 from datetime import datetime, timezone
 from http.server import ThreadingHTTPServer
 from pathlib import Path
-import server
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from backend import server
 
 
 def main():

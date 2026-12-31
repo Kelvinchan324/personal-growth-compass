@@ -1,9 +1,10 @@
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
-const {matches,normalise,nextInUnit,coverage,createDraftBook}=require('./daily-utils.js');
-const manifest=JSON.parse(fs.readFileSync(path.join(__dirname,'daily-lessons.json'),'utf8'));
-const lessons=manifest.files.flatMap(file=>JSON.parse(fs.readFileSync(path.join(__dirname,file),'utf8')).lessons);
+const {matches,normalise,nextInUnit,coverage,createDraftBook}=require('../web/js/daily-utils.js');
+const contentDir=path.join(__dirname,'..','content');
+const manifest=JSON.parse(fs.readFileSync(path.join(contentDir,'daily-lessons.json'),'utf8'));
+const lessons=manifest.files.flatMap(file=>JSON.parse(fs.readFileSync(path.join(contentDir,file),'utf8')).lessons);
 assert.equal(new Set(lessons.map(l=>l.day)).size,lessons.length,'Unique lesson days');
 assert.deepEqual(coverage(lessons),{available:280,total:280,complete:true});
 for(let unit=1;unit<=7;unit++)assert.deepEqual(coverage(lessons,unit),{available:40,total:40,complete:true});

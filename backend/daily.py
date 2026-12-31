@@ -3,14 +3,14 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path(__file__).parent
-CATALOG = json.loads((ROOT / 'daily-lessons.json').read_text(encoding='utf-8'))
+CONTENT_DIR = Path(__file__).resolve().parent.parent / 'content'
+CATALOG = json.loads((CONTENT_DIR / 'daily-lessons.json').read_text(encoding='utf-8'))
 ALLOWED_FILES = {f'daily-unit-{i}.json' for i in range(1,8)}
 if len(CATALOG['files']) != 7 or set(CATALOG['files']) != ALLOWED_FILES:
     raise ValueError('Daily catalogue must list the seven known unit files')
 LESSONS = {}
 for filename in CATALOG['files']:
-    unit = json.loads((ROOT / filename).read_text(encoding='utf-8'))
+    unit = json.loads((CONTENT_DIR / filename).read_text(encoding='utf-8'))
     expected_unit = int(filename.removeprefix('daily-unit-').removesuffix('.json'))
     if unit['unit'] != expected_unit:
         raise ValueError('Daily unit does not match its filename')

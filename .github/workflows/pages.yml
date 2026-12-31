@@ -28,10 +28,11 @@ jobs:
         shell: bash
         run: |
           mkdir -p _site
-          cp index.html styles.css daily.css static-demo.css _site/
-          cp app.js accounts.js wellbeing.js social.js companions.js daily.js daily-utils.js static-demo.js _site/
-          cp activities.json life-planning.json companions.json daily-lessons.json daily-unit-*.json _site/
-          cp family.svg wellbeing.svg _site/
+          cp web/index.html _site/
+          cp web/styles/*.css _site/
+          cp web/js/*.js _site/
+          cp web/assets/*.svg _site/
+          cp content/*.json _site/
           touch _site/.nojekyll
 
       - name: Configure Pages
